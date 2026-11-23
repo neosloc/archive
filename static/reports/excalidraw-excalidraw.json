@@ -4,21 +4,21 @@
   "url": "https://github.com/excalidraw/excalidraw",
   "slug": "excalidraw-excalidraw",
   "host": "github.com",
-  "commit": "82190fb28f58070b34b4017e70c0e2e83701a8e3",
-  "committed_at": "2026-11-15T17:23:19+01:00",
-  "evaluated_at": "2026-11-16T12:47:43+00:00",
+  "commit": "9c2e462ec23e54c4cf0493328840d6a27191c674",
+  "committed_at": "2026-11-21T19:23:03+01:00",
+  "evaluated_at": "2026-11-23T14:41:24+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/excalidraw/excalidraw",
   "inventory": {
-   "files": 1336,
-   "source_files": 548,
-   "source_tokens": 1168437,
+   "files": 1341,
+   "source_files": 549,
+   "source_tokens": 1170181,
    "languages": {
-    "typescript": 1136831,
-    "javascript": 31606
+    "typescript": 1138130,
+    "javascript": 32051
    },
    "git": true
   },
@@ -932,6 +932,10 @@
           "detail": "1 match"
          },
          {
+          "path": "scripts/locales-coverage-description.js",
+          "detail": "1 match"
+         },
+         {
           "path": "scripts/stats/perf.mjs",
           "detail": "1 match"
          },
@@ -1267,13 +1271,13 @@
      }
     ],
     "metrics": {
-     "source_files": 548,
-     "source_tokens": 1168437,
-     "test_files": 163,
-     "test_tokens": 593203,
+     "source_files": 549,
+     "source_tokens": 1170181,
+     "test_files": 166,
+     "test_tokens": 598168,
      "test_ratio": 0.51,
      "modules": 80,
-     "modules_within_budget": 0.93,
+     "modules_within_budget": 0.91,
      "oversized_files": [
       "packages/excalidraw/components/App.tsx",
       "packages/excalidraw/subset/woff2/woff2-bindings.ts",
@@ -1288,16 +1292,17 @@
       "packages/excalidraw/renderer/interactiveScene.ts",
       "packages/excalidraw/types.ts",
       "packages/excalidraw/components/App.selectionTool.ts",
-      "packages/element/src/bounds.ts"
+      "packages/element/src/bounds.ts",
+      "packages/excalidraw/wysiwyg/textWysiwyg.tsx"
      ],
      "largest_module": {
       "path": "packages/excalidraw/components",
-      "tokens": 288556
+      "tokens": 288374
      },
      "typed_ratio": 0.97,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 2112,
+     "import_edges": 2113,
      "import_graph": true,
      "max_fan_out": 210,
      "import_cycles": 6,
@@ -1497,12 +1502,12 @@
       "packages/excalidraw/wysiwyg/textWysiwyg.tsx"
      ],
      "languages": {
-      "typescript": 1136831,
-      "javascript": 31606
+      "typescript": 1138130,
+      "javascript": 32051
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (93% of modules fit 32k tokens; 14 files over 12k)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (91% of modules fit 32k tokens; 15 files over 12k)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -1523,7 +1528,7 @@
          },
          {
           "path": "excalidraw-app/tests/LanguageList.test.tsx",
-          "detail": "163 test files"
+          "detail": "166 test files"
          }
         ],
         "note": ""
@@ -1595,7 +1600,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "93% of modules fit 32k tokens; 14 files over 12k"
+        "note": "91% of modules fit 32k tokens; 15 files over 12k"
        },
        {
         "level": 4,
@@ -1618,17 +1623,17 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 50.7,
+   "retrofit_person_days": 50.9,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 2.2,
     "events": 4.3,
-    "identity": 8.6,
+    "identity": 8.7,
     "ergonomics": 9.7,
     "embeddability": 0.0,
     "extensibility": 13.0,
     "observability": 4.3,
-    "legibility": 8.6
+    "legibility": 8.7
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
@@ -1640,11 +1645,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 126.51,
+   "ksloc": 126.63,
    "classic": {
-    "person_months": 386.75,
+    "person_months": 387.16,
     "schedule_months": 24.1,
-    "cost": 4353734
+    "cost": 4358287
    },
    "capture": {
     "tests": 1.0,
@@ -1653,21 +1658,21 @@
     "capture": 0.78
    },
    "agent_factor": 0.2,
-   "reproduce_pm": 76.96,
+   "reproduce_pm": 77.04,
    "history": {
-    "commits": 4119,
-    "fix_commits": 1301,
+    "commits": 4128,
+    "fix_commits": 1305,
     "authors": 402,
-    "age_months": 82.4,
-    "months_since_last": 0.0
+    "age_months": 82.6,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 46.61,
-   "rediscover_pm": 10.26,
-   "replacement_pm": 87.22,
+   "knowledge_pm": 46.74,
+   "rediscover_pm": 10.28,
+   "replacement_pm": 87.33,
    "leverage": 0.96,
    "obsolescence": 0.95,
-   "value_pm": 79.41,
-   "value_cost": 893883,
+   "value_pm": 79.5,
+   "value_cost": 894989,
    "knowledge_at_risk": 0.12,
    "assumptions": {
     "salary": 56286,
@@ -1681,26 +1686,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 496.0739,
+   "make_buy_ratio": 497.2166,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 69122.35,
+   "break_even_price_per_year": 69281.9,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 5362036,
-     "input": 134050900,
-     "cached_input": 113943265
+     "output": 5382278,
+     "input": 134556950,
+     "cached_input": 114373407
     },
-    "final_tokens": 1787345,
-    "model_cost": 210.46,
-    "agent_hours": 59.58,
-    "human_days": 266.94,
-    "review_days": 51.48,
-    "rediscover_days": 215.46,
-    "calendar_days": 266.94,
-    "build_cost": 143300.63,
-    "yearly_cost": 21495.09,
-    "total_cost": 207785.91
+    "final_tokens": 1794092,
+    "model_cost": 211.25,
+    "agent_hours": 59.8,
+    "human_days": 267.55,
+    "review_days": 51.67,
+    "rediscover_days": 215.88,
+    "calendar_days": 267.55,
+    "build_cost": 143630.73,
+    "yearly_cost": 21544.61,
+    "total_cost": 208264.56
    },
    "buy": {
     "via": {

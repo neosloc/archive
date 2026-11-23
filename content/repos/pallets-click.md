@@ -1,7 +1,7 @@
 {
  "title": "pallets/click",
  "slug": "pallets-click",
- "date": "2026-11-16T12:46:17+00:00",
+ "date": "2026-11-23T14:40:22+00:00",
  "repo_url": "https://github.com/pallets/click",
  "index": 1.43,
  "assessed": 7,
@@ -9,13 +9,13 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 229.7306,
+ "make_buy_ratio": 229.7289,
  "languages": [
   "python",
   "shell"
  ],
- "cocomo_cost": 288895,
- "cocomo_pm": 25.66,
- "value_cost": 84293,
+ "cocomo_cost": 288768,
+ "cocomo_pm": 25.65,
+ "value_cost": 84291,
  "value_pm": 7.49
 }

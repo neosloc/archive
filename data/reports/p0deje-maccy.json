@@ -4,16 +4,16 @@
   "url": "https://github.com/p0deje/Maccy",
   "slug": "p0deje-maccy",
   "host": "github.com",
-  "commit": "f0b571e32e4031d7b91ba811f50d0f33e8e5548b",
-  "committed_at": "2026-10-26T12:41:30-07:00",
-  "evaluated_at": "2026-11-02T12:28:19+00:00",
+  "commit": "e24f9977a30536093956a0e088178bb572dc1286",
+  "committed_at": "2026-11-22T15:00:24-08:00",
+  "evaluated_at": "2026-11-23T14:42:17+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/p0deje/Maccy",
   "inventory": {
-   "files": 562,
+   "files": 563,
    "source_files": 120,
    "source_tokens": 69884,
    "languages": {
@@ -440,6 +440,10 @@
          {
           "path": "README.md",
           "detail": "3 matches"
+         },
+         {
+          "path": "README.zh-CN.md",
+          "detail": "3 matches"
          }
         ],
         "note": ""
@@ -714,26 +718,26 @@
    "capture": {
     "tests": 0.62,
     "contract": 0.5,
-    "docs": 0.21,
-    "capture": 0.49
+    "docs": 0.3,
+    "capture": 0.51
    },
-   "agent_factor": 0.33,
-   "reproduce_pm": 6.88,
+   "agent_factor": 0.32,
+   "reproduce_pm": 6.69,
    "history": {
-    "commits": 1150,
+    "commits": 1152,
     "fix_commits": 195,
-    "authors": 100,
-    "age_months": 104.8,
-    "months_since_last": 0.2
+    "authors": 102,
+    "age_months": 105.7,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 9.65,
-   "rediscover_pm": 4.92,
-   "replacement_pm": 11.8,
+   "knowledge_pm": 9.66,
+   "rediscover_pm": 4.73,
+   "replacement_pm": 11.42,
    "leverage": 0.84,
    "obsolescence": 0.9,
-   "value_pm": 8.96,
-   "value_cost": 100865,
-   "knowledge_at_risk": 0.42,
+   "value_pm": 8.67,
+   "value_cost": 97651,
+   "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -746,26 +750,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 88.2199,
+   "make_buy_ratio": 84.8685,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 27453.36,
+   "break_even_price_per_year": 26398.47,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 284766,
-     "input": 7119150,
-     "cached_input": 6051277
+     "output": 284346,
+     "input": 7108650,
+     "cached_input": 6042352
     },
-    "final_tokens": 94922,
-    "model_cost": 11.18,
+    "final_tokens": 94782,
+    "model_cost": 11.16,
     "agent_hours": 3.16,
-    "human_days": 107.15,
-    "review_days": 3.83,
-    "rediscover_days": 103.32,
-    "calendar_days": 107.15,
-    "build_cost": 57451.28,
-    "yearly_cost": 8617.69,
-    "total_cost": 83304.36
+    "human_days": 103.08,
+    "review_days": 3.75,
+    "rediscover_days": 99.33,
+    "calendar_days": 103.08,
+    "build_cost": 55268.76,
+    "yearly_cost": 8290.31,
+    "total_cost": 80139.7
    },
    "buy": {
     "via": {

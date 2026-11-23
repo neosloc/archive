@@ -4,9 +4,9 @@
   "url": "https://github.com/sinatra/sinatra",
   "slug": "sinatra-sinatra",
   "host": "github.com",
-  "commit": "cb22afd7902b566b6eaba6c4ea89739494a65d12",
-  "committed_at": "2026-07-20T11:59:21+02:00",
-  "evaluated_at": "2026-10-07T14:29:45+00:00",
+  "commit": "2e3f79139154b8bfdaad7ad516f35dcb0e70446a",
+  "committed_at": "2026-11-18T15:04:29+01:00",
+  "evaluated_at": "2026-11-23T14:42:25+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 292,
    "source_files": 60,
-   "source_tokens": 64685,
+   "source_tokens": 65082,
    "languages": {
-    "ruby": 64685
+    "ruby": 65082
    },
    "git": true
   },
@@ -234,10 +234,10 @@
     ],
     "metrics": {
      "source_files": 60,
-     "source_tokens": 64685,
+     "source_tokens": 65082,
      "test_files": 84,
-     "test_tokens": 104426,
-     "test_ratio": 1.61,
+     "test_tokens": 105440,
+     "test_ratio": 1.62,
      "modules": 11,
      "modules_within_budget": 1.0,
      "oversized_files": [
@@ -245,7 +245,7 @@
      ],
      "largest_module": {
       "path": "sinatra-contrib/lib/sinatra",
-      "tokens": 23226
+      "tokens": 23402
      },
      "typed_ratio": 0.0,
      "python_functions": 0,
@@ -256,7 +256,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "ruby": 64685
+      "ruby": 65082
      }
     },
     "gaps": [
@@ -345,11 +345,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 4.86,
+   "ksloc": 4.87,
    "classic": {
-    "person_months": 12.62,
+    "person_months": 12.65,
     "schedule_months": 6.6,
-    "cost": 142074
+    "cost": 142443
    },
    "capture": {
     "tests": 1.0,
@@ -358,21 +358,21 @@
     "capture": 0.75
    },
    "agent_factor": 0.21,
-   "reproduce_pm": 2.68,
+   "reproduce_pm": 2.69,
    "history": {
-    "commits": 3723,
+    "commits": 3739,
     "fix_commits": 686,
-    "authors": 541,
-    "age_months": 226.3,
-    "months_since_last": 2.6
+    "authors": 542,
+    "age_months": 230.3,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 32.34,
-   "rediscover_pm": 8.08,
-   "replacement_pm": 10.77,
+   "knowledge_pm": 32.42,
+   "rediscover_pm": 8.1,
+   "replacement_pm": 10.79,
    "leverage": 0.79,
    "obsolescence": 0.9,
-   "value_pm": 7.67,
-   "value_cost": 86349,
+   "value_pm": 7.69,
+   "value_cost": 86565,
    "knowledge_at_risk": 0.75,
    "assumptions": {
     "salary": 56286,
@@ -386,26 +386,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 91.3971,
+   "make_buy_ratio": 91.3813,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 44803.44,
+   "break_even_price_per_year": 44921.99,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 512184,
-     "input": 12804600,
-     "cached_input": 10883910
+     "output": 516447,
+     "input": 12911175,
+     "cached_input": 10974498
     },
-    "final_tokens": 170728,
-    "model_cost": 20.1,
-    "agent_hours": 5.69,
-    "human_days": 174.8,
-    "review_days": 5.12,
-    "rediscover_days": 169.68,
-    "calendar_days": 174.8,
-    "build_cost": 93722.22,
-    "yearly_cost": 14058.33,
-    "total_cost": 135897.21
+    "final_tokens": 172149,
+    "model_cost": 20.27,
+    "agent_hours": 5.74,
+    "human_days": 175.26,
+    "review_days": 5.16,
+    "rediscover_days": 170.1,
+    "calendar_days": 175.26,
+    "build_cost": 93970.37,
+    "yearly_cost": 14095.56,
+    "total_cost": 136257.04
    },
    "buy": {
     "via": {
@@ -414,21 +414,21 @@
     },
     "adoption_minutes": {
      "install": 60,
-     "first_use": 1220.8,
-     "total": 1280.8
+     "first_use": 1224.54,
+     "total": 1284.54
     },
     "tokens": {
-     "output": 160099,
-     "input": 4002475,
-     "cached_input": 3402103
+     "output": 160567,
+     "input": 4014175,
+     "cached_input": 3412048
     },
-    "model_cost": 6.28,
+    "model_cost": 6.3,
     "upgrade_minutes_per_year": 15,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 1436.63,
+    "fixed_cost": 1440.83,
     "yearly_cost": 16.75,
-    "total_cost": 1486.89
+    "total_cost": 1491.08
    },
    "assumptions": {
     "day_rate": 536.05,

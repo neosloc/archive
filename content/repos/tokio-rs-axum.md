@@ -1,7 +1,7 @@
 {
  "title": "tokio-rs/axum",
  "slug": "tokio-rs-axum",
- "date": "2026-11-16T12:48:37+00:00",
+ "date": "2026-11-23T14:42:04+00:00",
  "repo_url": "https://github.com/tokio-rs/axum",
  "index": 1.4,
  "assessed": 10,
@@ -11,13 +11,13 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 130.4522,
+ "make_buy_ratio": 130.6703,
  "languages": [
   "rust",
   "javascript"
  ],
- "cocomo_cost": 694848,
- "cocomo_pm": 61.72,
- "value_cost": 221707,
- "value_pm": 19.69
+ "cocomo_cost": 696073,
+ "cocomo_pm": 61.83,
+ "value_cost": 222049,
+ "value_pm": 19.73
 }

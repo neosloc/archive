@@ -4,9 +4,9 @@
   "url": "https://github.com/serde-rs/serde",
   "slug": "serde-rs-serde",
   "host": "github.com",
-  "commit": "e306b0c7c40ad21d5bdf52bcd20da513904682ae",
-  "committed_at": "2026-11-15T21:08:42-08:00",
-  "evaluated_at": "2026-11-16T12:48:45+00:00",
+  "commit": "5dfc8b0089fb17aa43bf51182ab36cffee453a3c",
+  "committed_at": "2026-11-22T19:48:14-08:00",
+  "evaluated_at": "2026-11-23T14:42:10+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -774,19 +774,19 @@
    "agent_factor": 0.21,
    "reproduce_pm": 10.77,
    "history": {
-    "commits": 3546,
+    "commits": 3547,
     "fix_commits": 376,
     "authors": 216,
-    "age_months": 150.0,
+    "age_months": 150.2,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 25.25,
+   "knowledge_pm": 25.26,
    "rediscover_pm": 6.31,
    "replacement_pm": 17.08,
    "leverage": 0.93,
    "obsolescence": 0.95,
    "value_pm": 15.07,
-   "value_cost": 169626,
+   "value_cost": 169638,
    "knowledge_at_risk": 0.37,
    "assumptions": {
     "salary": 56286,

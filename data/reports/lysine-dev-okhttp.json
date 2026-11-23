@@ -4,9 +4,9 @@
   "url": "https://github.com/lysine-dev/okhttp",
   "slug": "lysine-dev-okhttp",
   "host": "github.com",
-  "commit": "1bd972a016c1a9c0c9921185412963ce4248a123",
-  "committed_at": "2026-11-15T12:03:21Z",
-  "evaluated_at": "2026-11-16T12:49:10+00:00",
+  "commit": "ee0a7ea1b14d2ea924055d291a22c2a3a7ac97cc",
+  "committed_at": "2026-11-23T08:44:40Z",
+  "evaluated_at": "2026-11-23T14:42:28+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 844,
    "source_files": 359,
-   "source_tokens": 480916,
+   "source_tokens": 481073,
    "languages": {
-    "kotlin": 478696,
+    "kotlin": 478853,
     "java": 1460,
     "shell": 760
    },
@@ -242,9 +242,9 @@
     ],
     "metrics": {
      "source_files": 359,
-     "source_tokens": 480916,
+     "source_tokens": 481073,
      "test_files": 217,
-     "test_tokens": 632990,
+     "test_tokens": 633342,
      "test_ratio": 1.32,
      "modules": 92,
      "modules_within_budget": 0.97,
@@ -265,7 +265,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "kotlin": 478696,
+      "kotlin": 478853,
       "java": 1460,
       "shell": 760
      }
@@ -373,11 +373,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 38.29,
+   "ksloc": 38.31,
    "classic": {
-    "person_months": 110.27,
+    "person_months": 110.32,
     "schedule_months": 14.9,
-    "cost": 1241381
+    "cost": 1241858
    },
    "capture": {
     "tests": 1.0,
@@ -386,21 +386,21 @@
     "capture": 0.75
    },
    "agent_factor": 0.21,
-   "reproduce_pm": 23.43,
+   "reproduce_pm": 23.44,
    "history": {
-    "commits": 4646,
-    "fix_commits": 514,
-    "authors": 377,
-    "age_months": 185.7,
+    "commits": 4659,
+    "fix_commits": 515,
+    "authors": 378,
+    "age_months": 186.0,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 33.51,
-   "rediscover_pm": 8.38,
-   "replacement_pm": 31.81,
+   "knowledge_pm": 33.59,
+   "rediscover_pm": 8.4,
+   "replacement_pm": 31.84,
    "leverage": 0.83,
    "obsolescence": 0.95,
-   "value_pm": 25.18,
-   "value_cost": 283496,
+   "value_pm": 25.21,
+   "value_cost": 283766,
    "knowledge_at_risk": 0.26,
    "assumptions": {
     "salary": 56286,
@@ -414,26 +414,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 42.3835,
+   "make_buy_ratio": 42.4647,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 53126.42,
+   "break_even_price_per_year": 53239.05,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3377786,
-     "input": 84444650,
-     "cached_input": 71777952
+     "output": 3379325,
+     "input": 84483125,
+     "cached_input": 71810656
     },
-    "final_tokens": 1125928,
-    "model_cost": 132.58,
-    "agent_hours": 37.53,
-    "human_days": 209.76,
-    "review_days": 33.78,
-    "rediscover_days": 175.98,
-    "calendar_days": 209.76,
-    "build_cost": 112572.78,
-    "yearly_cost": 16885.92,
-    "total_cost": 163230.54
+    "final_tokens": 1126441,
+    "model_cost": 132.64,
+    "agent_hours": 37.55,
+    "human_days": 210.19,
+    "review_days": 33.79,
+    "rediscover_days": 176.4,
+    "calendar_days": 210.19,
+    "build_cost": 112806.23,
+    "yearly_cost": 16920.93,
+    "total_cost": 163569.04
    },
    "buy": {
     "via": {
@@ -442,21 +442,21 @@
     },
     "adoption_minutes": {
      "install": 60,
-     "first_use": 3328.71,
-     "total": 3388.71
+     "first_use": 3329.25,
+     "total": 3389.25
     },
     "tokens": {
-     "output": 423588,
-     "input": 10589700,
-     "cached_input": 9001245
+     "output": 423656,
+     "input": 10591400,
+     "cached_input": 9002690
     },
     "model_cost": 16.63,
     "upgrade_minutes_per_year": 15,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 3801.02,
+    "fixed_cost": 3801.63,
     "yearly_cost": 16.75,
-    "total_cost": 3851.28
+    "total_cost": 3851.88
    },
    "assumptions": {
     "day_rate": 536.05,

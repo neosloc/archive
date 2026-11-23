@@ -4,21 +4,21 @@
   "url": "https://github.com/fastify/fastify",
   "slug": "fastify-fastify",
   "host": "github.com",
-  "commit": "467972380963813755ac99f68fae228e30ac748f",
-  "committed_at": "2026-11-15T23:36:52+01:00",
-  "evaluated_at": "2026-11-16T12:46:30+00:00",
+  "commit": "eb0875825a3924abc8283cfaaaf8ea7a00cd22a4",
+  "committed_at": "2026-11-23T14:11:38+01:00",
+  "evaluated_at": "2026-11-23T14:40:30+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/fastify/fastify",
   "inventory": {
-   "files": 392,
+   "files": 393,
    "source_files": 53,
-   "source_tokens": 114644,
+   "source_tokens": 117143,
    "languages": {
-    "javascript": 74568,
-    "typescript": 39849,
+    "javascript": 76642,
+    "typescript": 40274,
     "shell": 227
    },
    "git": true
@@ -998,10 +998,10 @@
     ],
     "metrics": {
      "source_files": 53,
-     "source_tokens": 114644,
-     "test_files": 228,
-     "test_tokens": 453255,
-     "test_ratio": 3.95,
+     "source_tokens": 117143,
+     "test_files": 229,
+     "test_tokens": 459640,
+     "test_ratio": 3.92,
      "modules": 6,
      "modules_within_budget": 0.67,
      "oversized_files": [
@@ -1009,12 +1009,12 @@
      ],
      "largest_module": {
       "path": "lib",
-      "tokens": 63445
+      "tokens": 65515
      },
-     "typed_ratio": 0.35,
+     "typed_ratio": 0.34,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 115,
+     "import_edges": 116,
      "import_graph": true,
      "max_fan_out": 18,
      "import_cycles": 1,
@@ -1028,13 +1028,13 @@
       "lib/route.js"
      ],
      "languages": {
-      "javascript": 74568,
-      "typescript": 39849,
+      "javascript": 76642,
+      "typescript": 40274,
       "shell": 227
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (67% of modules fit 32k tokens; 1 files over 12k; 35% of code is typed (< 70%))"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (67% of modules fit 32k tokens; 1 files over 12k; 34% of code is typed (< 70%))"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -1055,7 +1055,7 @@
          },
          {
           "path": "test/404s.test.js",
-          "detail": "228 test files"
+          "detail": "229 test files"
          }
         ],
         "note": ""
@@ -1159,7 +1159,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "67% of modules fit 32k tokens; 1 files over 12k; 35% of code is typed (< 70%)"
+        "note": "67% of modules fit 32k tokens; 1 files over 12k; 34% of code is typed (< 70%)"
        },
        {
         "level": 4,
@@ -1182,13 +1182,13 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 15.6,
+   "retrofit_person_days": 15.7,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 1.4,
     "events": 2.7,
     "identity": 2.7,
-    "ergonomics": 2.0,
+    "ergonomics": 2.1,
     "embeddability": 0.7,
     "extensibility": 2.7,
     "observability": 0.7,
@@ -1204,11 +1204,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 10.34,
+   "ksloc": 10.42,
    "classic": {
-    "person_months": 27.9,
+    "person_months": 28.11,
     "schedule_months": 8.9,
-    "cost": 314034
+    "cost": 316425
    },
    "capture": {
     "tests": 1.0,
@@ -1217,22 +1217,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 3.54,
+   "reproduce_pm": 3.57,
    "history": {
-    "commits": 4494,
-    "fix_commits": 895,
-    "authors": 968,
-    "age_months": 121.6,
+    "commits": 4498,
+    "fix_commits": 897,
+    "authors": 969,
+    "age_months": 121.8,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 40.37,
-   "rediscover_pm": 2.42,
-   "replacement_pm": 5.97,
+   "knowledge_pm": 40.43,
+   "rediscover_pm": 2.43,
+   "replacement_pm": 6.0,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 5.35,
-   "value_cost": 60248,
-   "knowledge_at_risk": 0.41,
+   "value_pm": 5.38,
+   "value_cost": 60557,
+   "knowledge_at_risk": 0.4,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -1245,26 +1245,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 59.484,
+   "make_buy_ratio": 59.8682,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 16221.78,
+   "break_even_price_per_year": 16328.34,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1705760,
-     "input": 42644000,
-     "cached_input": 36247400
+     "output": 1732457,
+     "input": 43311425,
+     "cached_input": 36814711
     },
-    "final_tokens": 568586,
-    "model_cost": 66.95,
-    "agent_hours": 18.95,
-    "human_days": 63.56,
-    "review_days": 12.74,
-    "rediscover_days": 50.82,
-    "calendar_days": 63.56,
-    "build_cost": 34136.18,
-    "yearly_cost": 5120.43,
-    "total_cost": 49497.46
+    "final_tokens": 577485,
+    "model_cost": 68.0,
+    "agent_hours": 19.25,
+    "human_days": 63.97,
+    "review_days": 12.94,
+    "rediscover_days": 51.03,
+    "calendar_days": 63.97,
+    "build_cost": 34356.65,
+    "yearly_cost": 5153.5,
+    "total_cost": 49817.14
    },
    "buy": {
     "via": {

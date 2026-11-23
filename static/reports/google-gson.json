@@ -4,9 +4,9 @@
   "url": "https://github.com/google/gson",
   "slug": "google-gson",
   "host": "github.com",
-  "commit": "6c06cbc679fc088fbc36117c9e45244b6b1fe9c4",
-  "committed_at": "2026-11-15T18:28:23-08:00",
-  "evaluated_at": "2026-11-16T12:49:01+00:00",
+  "commit": "d9b5079eaa4567219771bba6d04289cf45c7589b",
+  "committed_at": "2026-11-21T17:14:14-08:00",
+  "evaluated_at": "2026-11-23T14:42:20+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 317,
    "source_files": 123,
-   "source_tokens": 212242,
+   "source_tokens": 213135,
    "languages": {
-    "java": 212242
+    "java": 213135
    },
    "git": true
   },
@@ -234,10 +234,10 @@
     ],
     "metrics": {
      "source_files": 123,
-     "source_tokens": 212242,
+     "source_tokens": 213135,
      "test_files": 145,
-     "test_tokens": 302110,
-     "test_ratio": 1.42,
+     "test_tokens": 306436,
+     "test_ratio": 1.44,
      "modules": 18,
      "modules_within_budget": 0.89,
      "oversized_files": [
@@ -247,7 +247,7 @@
      ],
      "largest_module": {
       "path": "gson/src/main/java/com/google/gson",
-      "tokens": 63562
+      "tokens": 63876
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -258,7 +258,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "java": 212242
+      "java": 213135
      }
     },
     "gaps": [
@@ -331,10 +331,10 @@
     "embeddability",
     "observability"
    ],
-   "retrofit_person_days": 29.5,
+   "retrofit_person_days": 29.6,
    "retrofit_by_dimension": {
     "interface": 13.3,
-    "extensibility": 8.8,
+    "extensibility": 8.9,
     "legibility": 7.4
    },
    "wrappability": "expensive retrofit",
@@ -347,11 +347,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 13.37,
+   "ksloc": 13.44,
    "classic": {
-    "person_months": 36.53,
+    "person_months": 36.73,
     "schedule_months": 9.8,
-    "cost": 411225
+    "cost": 413486
    },
    "capture": {
     "tests": 1.0,
@@ -360,21 +360,21 @@
     "capture": 0.68
    },
    "agent_factor": 0.24,
-   "reproduce_pm": 8.91,
+   "reproduce_pm": 8.96,
    "history": {
-    "commits": 2127,
-    "fix_commits": 319,
-    "authors": 206,
-    "age_months": 218.5,
-    "months_since_last": 0.0
+    "commits": 2135,
+    "fix_commits": 320,
+    "authors": 209,
+    "age_months": 218.7,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 17.02,
-   "rediscover_pm": 5.44,
-   "replacement_pm": 14.36,
+   "knowledge_pm": 17.08,
+   "rediscover_pm": 5.46,
+   "replacement_pm": 14.43,
    "leverage": 0.79,
    "obsolescence": 0.9,
-   "value_pm": 10.23,
-   "value_cost": 115163,
+   "value_pm": 10.28,
+   "value_cost": 115710,
    "knowledge_at_risk": 0.38,
    "assumptions": {
     "salary": 56286,
@@ -388,26 +388,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 39.3272,
+   "make_buy_ratio": 39.4256,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 33190.83,
+   "break_even_price_per_year": 33342.8,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1563431,
-     "input": 39085775,
-     "cached_input": 33222908
+     "output": 1579173,
+     "input": 39479325,
+     "cached_input": 33557426
     },
-    "final_tokens": 521143,
-    "model_cost": 61.36,
-    "agent_hours": 17.37,
-    "human_days": 131.33,
-    "review_days": 17.09,
-    "rediscover_days": 114.24,
-    "calendar_days": 131.33,
-    "build_cost": 70462.38,
-    "yearly_cost": 10569.36,
-    "total_cost": 102170.45
+    "final_tokens": 526391,
+    "model_cost": 61.98,
+    "agent_hours": 17.55,
+    "human_days": 131.93,
+    "review_days": 17.27,
+    "rediscover_days": 114.66,
+    "calendar_days": 131.93,
+    "build_cost": 70780.41,
+    "yearly_cost": 10617.06,
+    "total_cost": 102631.59
    },
    "buy": {
     "via": {
@@ -416,21 +416,21 @@
     },
     "adoption_minutes": {
      "install": 60,
-     "first_use": 2211.35,
-     "total": 2271.35
+     "first_use": 2215.99,
+     "total": 2275.99
     },
     "tokens": {
-     "output": 283918,
-     "input": 7097950,
-     "cached_input": 6033257
+     "output": 284499,
+     "input": 7112475,
+     "cached_input": 6045603
     },
-    "model_cost": 11.14,
+    "model_cost": 11.17,
     "upgrade_minutes_per_year": 15,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 2547.71,
+    "fixed_cost": 2552.92,
     "yearly_cost": 16.75,
-    "total_cost": 2597.96
+    "total_cost": 2603.17
    },
    "assumptions": {
     "day_rate": 536.05,

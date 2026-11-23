@@ -209,6 +209,27 @@
    },
    "verdict": "buy",
    "make_buy_ratio": 999.7581
+  },
+  {
+   "evaluated_at": "2026-11-23T14:43:02+00:00",
+   "commit": "099bcb60a1c4af514f8b8b936a870492744e98fd",
+   "neosloc": "0.8.0",
+   "index": 0.29,
+   "assessed": 7,
+   "levels": {
+    "interface": 0,
+    "stability": 1,
+    "events": null,
+    "identity": null,
+    "portability": null,
+    "ergonomics": 0,
+    "embeddability": 0,
+    "extensibility": 1,
+    "observability": 0,
+    "legibility": 0
+   },
+   "verdict": "buy",
+   "make_buy_ratio": 1003.885
   }
  ]
 }

@@ -4,9 +4,9 @@
   "url": "https://github.com/encode/httpx",
   "slug": "encode-httpx",
   "host": "github.com",
-  "commit": "b5addb64f0161ff6bfe94c124ef76f6a1fba5254",
-  "committed_at": "2026-02-23T10:40:42+00:00",
-  "evaluated_at": "2026-10-07T14:27:22+00:00",
+  "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+  "committed_at": "2026-11-16T19:43:14Z",
+  "evaluated_at": "2026-11-23T14:40:21+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 125,
    "source_files": 23,
-   "source_tokens": 71079,
+   "source_tokens": 71078,
    "languages": {
-    "python": 71079
+    "python": 71078
    },
    "git": true
   },
@@ -852,7 +852,7 @@
     ],
     "metrics": {
      "source_files": 23,
-     "source_tokens": 71079,
+     "source_tokens": 71078,
      "test_files": 37,
      "test_tokens": 71332,
      "test_ratio": 1.0,
@@ -863,7 +863,7 @@
      ],
      "largest_module": {
       "path": "httpx",
-      "tokens": 63996
+      "tokens": 63995
      },
      "typed_ratio": 1.0,
      "python_functions": 446,
@@ -874,7 +874,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "python": 71079
+      "python": 71078
      }
     },
     "gaps": [
@@ -991,13 +991,13 @@
    "agent_factor": 0.1,
    "reproduce_pm": 1.83,
    "history": {
-    "commits": 1482,
+    "commits": 1486,
     "fix_commits": 146,
-    "authors": 259,
-    "age_months": 82.7,
-    "months_since_last": 7.4
+    "authors": 260,
+    "age_months": 91.4,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 10.33,
+   "knowledge_pm": 10.35,
    "rediscover_pm": 0.0,
    "replacement_pm": 1.83,
    "leverage": 0.98,
@@ -1017,26 +1017,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 62.4833,
+   "make_buy_ratio": 62.4829,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 734.11,
+   "break_even_price_per_year": 734.1,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 427233,
-     "input": 10680825,
-     "cached_input": 9078701
+     "output": 427230,
+     "input": 10680750,
+     "cached_input": 9078637
     },
-    "final_tokens": 142411,
+    "final_tokens": 142410,
     "model_cost": 16.77,
     "agent_hours": 4.75,
     "human_days": 2.85,
     "review_days": 2.85,
     "rediscover_days": 0.0,
     "calendar_days": 2.85,
-    "build_cost": 1543.55,
+    "build_cost": 1543.54,
     "yearly_cost": 231.53,
-    "total_cost": 2238.15
+    "total_cost": 2238.13
    },
    "buy": {
     "via": {

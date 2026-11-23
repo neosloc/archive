@@ -4,20 +4,20 @@
   "url": "https://github.com/honojs/hono",
   "slug": "honojs-hono",
   "host": "github.com",
-  "commit": "399e7c92071b4f717f532087ff67cd2843ffd01b",
-  "committed_at": "2026-11-16T21:38:00+09:00",
-  "evaluated_at": "2026-11-16T12:46:44+00:00",
+  "commit": "9075031ea46533ae3b6e5b6c11f8333d67a7d6c2",
+  "committed_at": "2026-11-23T18:54:40+09:00",
+  "evaluated_at": "2026-11-23T14:40:40+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/honojs/hono",
   "inventory": {
-   "files": 573,
+   "files": 574,
    "source_files": 242,
-   "source_tokens": 221479,
+   "source_tokens": 222607,
    "languages": {
-    "typescript": 221479
+    "typescript": 222607
    },
    "git": true
   },
@@ -311,7 +311,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "461 semver tags, latest v4.13.18",
+      "detail": "464 semver tags, latest v4.13.21",
       "path": null,
       "weight": 1
      }
@@ -335,7 +335,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "461 semver tags, latest v4.13.18"
+          "detail": "464 semver tags, latest v4.13.21"
          }
         ],
         "note": ""
@@ -1428,10 +1428,10 @@
     ],
     "metrics": {
      "source_files": 242,
-     "source_tokens": 221479,
+     "source_tokens": 222607,
      "test_files": 164,
-     "test_tokens": 517888,
-     "test_ratio": 2.34,
+     "test_tokens": 522501,
+     "test_ratio": 2.35,
      "modules": 91,
      "modules_within_budget": 0.99,
      "oversized_files": [
@@ -1459,7 +1459,7 @@
       "src/utils/mount.ts"
      ],
      "languages": {
-      "typescript": 221479
+      "typescript": 222607
      }
     },
     "gaps": [
@@ -1516,6 +1516,10 @@
           "detail": ""
          },
          {
+          "path": ".github/workflows/perf.yml",
+          "detail": ""
+         },
+         {
           "path": ".github/workflows/release.yml",
           "detail": ""
          },
@@ -1555,7 +1559,7 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 20.7,
+   "retrofit_person_days": 20.8,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 1.9,
@@ -1563,7 +1567,7 @@
     "identity": 3.8,
     "ergonomics": 0.0,
     "embeddability": 0.9,
-    "extensibility": 5.6,
+    "extensibility": 5.7,
     "observability": 2.8,
     "legibility": 3.8
    },
@@ -1577,11 +1581,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 21.79,
+   "ksloc": 21.87,
    "classic": {
-    "person_months": 61.01,
+    "person_months": 61.25,
     "schedule_months": 11.9,
-    "cost": 686837
+    "cost": 689551
    },
    "capture": {
     "tests": 1.0,
@@ -1590,21 +1594,21 @@
     "capture": 0.73
    },
    "agent_factor": 0.22,
-   "reproduce_pm": 13.51,
+   "reproduce_pm": 13.57,
    "history": {
-    "commits": 2854,
-    "fix_commits": 938,
+    "commits": 2876,
+    "fix_commits": 951,
     "authors": 397,
-    "age_months": 59.1,
+    "age_months": 59.3,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 33.03,
-   "rediscover_pm": 8.92,
-   "replacement_pm": 22.43,
+   "knowledge_pm": 33.4,
+   "rediscover_pm": 9.02,
+   "replacement_pm": 22.59,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 20.13,
-   "value_cost": 226573,
+   "value_pm": 20.26,
+   "value_cost": 228121,
    "knowledge_at_risk": 0.4,
    "assumptions": {
     "salary": 56286,
@@ -1618,26 +1622,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 196.5704,
+   "make_buy_ratio": 198.6992,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 54245.57,
+   "break_even_price_per_year": 54836.04,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 2236040,
-     "input": 55901000,
-     "cached_input": 47515850
+     "output": 2253355,
+     "input": 56333875,
+     "cached_input": 47883793
     },
-    "final_tokens": 745346,
-    "model_cost": 87.76,
-    "agent_hours": 24.84,
-    "human_days": 210.28,
-    "review_days": 22.96,
-    "rediscover_days": 187.32,
-    "calendar_days": 210.28,
-    "build_cost": 112806.08,
-    "yearly_cost": 16920.91,
-    "total_cost": 163568.82
+    "final_tokens": 751118,
+    "model_cost": 88.44,
+    "agent_hours": 25.04,
+    "human_days": 212.55,
+    "review_days": 23.13,
+    "rediscover_days": 189.42,
+    "calendar_days": 212.55,
+    "build_cost": 114027.75,
+    "yearly_cost": 17104.16,
+    "total_cost": 165340.24
    },
    "buy": {
     "via": {

@@ -1,7 +1,7 @@
 {
  "title": "Leaflet/Leaflet",
  "slug": "leaflet-leaflet",
- "date": "2026-11-16T12:46:55+00:00",
+ "date": "2026-11-23T14:40:48+00:00",
  "repo_url": "https://github.com/Leaflet/Leaflet",
  "index": 1.29,
  "assessed": 7,
@@ -9,13 +9,13 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 165.8374,
+ "make_buy_ratio": 166.3455,
  "languages": [
   "javascript",
   "typescript"
  ],
- "cocomo_cost": 391065,
- "cocomo_pm": 34.74,
- "value_cost": 82084,
- "value_pm": 7.29
+ "cocomo_cost": 393159,
+ "cocomo_pm": 34.93,
+ "value_cost": 82457,
+ "value_pm": 7.32
 }

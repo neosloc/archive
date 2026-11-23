@@ -4,20 +4,20 @@
   "url": "https://github.com/nats-io/nats-server",
   "slug": "nats-io-nats-server",
   "host": "github.com",
-  "commit": "6993500ca20a02d1f42be713ceac3887b3bf819c",
-  "committed_at": "2026-11-13T14:32:18Z",
-  "evaluated_at": "2026-11-16T12:48:59+00:00",
+  "commit": "302f713377df3f8c8090da4f027b99acb9ad67ef",
+  "committed_at": "2026-11-23T14:03:30Z",
+  "evaluated_at": "2026-11-23T14:42:20+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/nats-io/nats-server",
   "inventory": {
-   "files": 601,
+   "files": 600,
    "source_files": 130,
-   "source_tokens": 1176318,
+   "source_tokens": 1182051,
    "languages": {
-    "go": 1173776,
+    "go": 1179509,
     "shell": 2542
    },
    "git": true
@@ -1461,10 +1461,10 @@
     ],
     "metrics": {
      "source_files": 130,
-     "source_tokens": 1176318,
+     "source_tokens": 1182051,
      "test_files": 135,
-     "test_tokens": 2477192,
-     "test_ratio": 2.11,
+     "test_tokens": 2512096,
+     "test_ratio": 2.13,
      "modules": 21,
      "modules_within_budget": 0.95,
      "oversized_files": [
@@ -1493,7 +1493,7 @@
      ],
      "largest_module": {
       "path": "server",
-      "tokens": 1102098
+      "tokens": 1107831
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -1504,7 +1504,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 1173776,
+      "go": 1179509,
       "shell": 2542
      }
     },
@@ -1644,11 +1644,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 115.59,
+   "ksloc": 115.99,
    "classic": {
-    "person_months": 351.79,
+    "person_months": 353.06,
     "schedule_months": 23.2,
-    "cost": 3960116
+    "cost": 3974434
    },
    "capture": {
     "tests": 1.0,
@@ -1657,21 +1657,21 @@
     "capture": 0.7
    },
    "agent_factor": 0.24,
-   "reproduce_pm": 82.67,
+   "reproduce_pm": 82.97,
    "history": {
-    "commits": 8812,
-    "fix_commits": 2600,
-    "authors": 301,
-    "age_months": 168.4,
-    "months_since_last": 0.1
+    "commits": 8873,
+    "fix_commits": 2641,
+    "authors": 306,
+    "age_months": 168.8,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 96.06,
-   "rediscover_pm": 28.82,
-   "replacement_pm": 111.49,
+   "knowledge_pm": 97.19,
+   "rediscover_pm": 29.16,
+   "replacement_pm": 112.12,
    "leverage": 0.96,
    "obsolescence": 0.95,
-   "value_pm": 101.5,
-   "value_cost": 1142607,
+   "value_pm": 102.08,
+   "value_cost": 1149129,
    "knowledge_at_risk": 0.26,
    "assumptions": {
     "salary": 56286,
@@ -1685,26 +1685,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 688.4122,
+   "make_buy_ratio": 696.4507,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 187327.04,
+   "break_even_price_per_year": 189517.61,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 11066398,
-     "input": 276659950,
-     "cached_input": 235160957
+     "output": 11188825,
+     "input": 279720625,
+     "cached_input": 237762531
     },
-    "final_tokens": 3688799,
-    "model_cost": 434.36,
-    "agent_hours": 122.96,
-    "human_days": 723.26,
-    "review_days": 118.04,
-    "rediscover_days": 605.22,
-    "calendar_days": 723.26,
-    "build_cost": 388137.01,
-    "yearly_cost": 58220.55,
-    "total_cost": 562798.66
+    "final_tokens": 3729608,
+    "model_cost": 439.16,
+    "agent_hours": 124.32,
+    "human_days": 731.71,
+    "review_days": 119.35,
+    "rediscover_days": 612.36,
+    "calendar_days": 731.71,
+    "build_cost": 392669.21,
+    "yearly_cost": 58900.38,
+    "total_cost": 569370.35
    },
    "buy": {
     "via": {

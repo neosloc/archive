@@ -4,9 +4,9 @@
   "url": "https://github.com/alacritty/alacritty",
   "slug": "alacritty-alacritty",
   "host": "github.com",
-  "commit": "aa5d942f46c40184a3f214830ff5f7989f4733a1",
-  "committed_at": "2026-11-06T22:34:25+01:00",
-  "evaluated_at": "2026-11-09T12:55:07+00:00",
+  "commit": "791efff6d74c66bee390c259e322626ca93aadb6",
+  "committed_at": "2026-11-18T16:50:57+01:00",
+  "evaluated_at": "2026-11-23T14:42:16+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -1150,19 +1150,19 @@
    "agent_factor": 0.38,
    "reproduce_pm": 25.24,
    "history": {
-    "commits": 2459,
+    "commits": 2460,
     "fix_commits": 773,
-    "authors": 499,
-    "age_months": 128.5,
-    "months_since_last": 0.1
+    "authors": 500,
+    "age_months": 128.9,
+    "months_since_last": 0.2
    },
    "knowledge_pm": 27.76,
    "rediscover_pm": 17.49,
-   "replacement_pm": 42.72,
+   "replacement_pm": 42.73,
    "leverage": 0.95,
    "obsolescence": 0.95,
    "value_pm": 38.69,
-   "value_cost": 435488,
+   "value_cost": 435520,
    "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,

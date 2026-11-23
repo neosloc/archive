@@ -4,21 +4,21 @@
   "url": "https://github.com/marktext/marktext",
   "slug": "marktext-marktext",
   "host": "github.com",
-  "commit": "10363a3af3f934ad068fa356628d9ca1bb802e17",
-  "committed_at": "2026-11-14T10:27:31+08:00",
-  "evaluated_at": "2026-11-16T12:48:14+00:00",
+  "commit": "95a14e5c9b3049c465eeb8b01ac94bb7678cc845",
+  "committed_at": "2026-11-23T17:39:49+08:00",
+  "evaluated_at": "2026-11-23T14:41:48+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/marktext/marktext",
   "inventory": {
-   "files": 2105,
-   "source_files": 694,
-   "source_tokens": 874637,
+   "files": 2108,
+   "source_files": 695,
+   "source_tokens": 877082,
    "languages": {
-    "typescript": 748410,
-    "vue": 105893,
+    "typescript": 750854,
+    "vue": 105894,
     "javascript": 19198,
     "python": 1136
    },
@@ -539,7 +539,7 @@
     ],
     "metrics": {},
     "gaps": [
-     "[library] L1 Errors are specific exception types, and library code never calls sys.exit. (library code exits the process: packages/desktop/src/main/exceptionHandler.ts, scripts/thirdPartyChecker.ts)",
+     "[library] L1 Errors are specific exception types, and library code never calls sys.exit. (library code exits the process: packages/desktop/src/main/exceptionHandler.ts, scripts/thirdPartyChecker.ts, scripts/minify-locales.ts)",
      "[desktop] L3 Documented exit statuses distinguish error classes, and headless output is machine-readable (JSON). (exit statuses aren't documented)"
     ],
     "question": "Can an automated caller use it without guessing, and recover from failure?",
@@ -555,7 +555,7 @@
         "text": "Errors are specific exception types, and library code never calls sys.exit.",
         "met": false,
         "evidence": [],
-        "note": "library code exits the process: packages/desktop/src/main/exceptionHandler.ts, scripts/thirdPartyChecker.ts"
+        "note": "library code exits the process: packages/desktop/src/main/exceptionHandler.ts, scripts/thirdPartyChecker.ts, scripts/minify-locales.ts"
        },
        {
         "level": 2,
@@ -899,6 +899,10 @@
          {
           "path": "packages/website/scripts/build-docs-index.ts",
           "detail": "1 match"
+         },
+         {
+          "path": "scripts/minify-locales.ts",
+          "detail": "1 match"
          }
         ],
         "note": ""
@@ -919,6 +923,10 @@
          },
          {
           "path": "packages/desktop/src/renderer/src/codeMirror/loadmode.ts",
+          "detail": "3 matches"
+         },
+         {
+          "path": "scripts/minify-locales.ts",
           "detail": "3 matches"
          },
          {
@@ -1027,6 +1035,10 @@
          },
          {
           "path": "packages/website/scripts/build-docs-index.ts",
+          "detail": "1 match"
+         },
+         {
+          "path": "scripts/minify-locales.ts",
           "detail": "1 match"
          }
         ],
@@ -1682,10 +1694,10 @@
      }
     ],
     "metrics": {
-     "source_files": 694,
-     "source_tokens": 874637,
-     "test_files": 866,
-     "test_tokens": 1123770,
+     "source_files": 695,
+     "source_tokens": 877082,
+     "test_files": 867,
+     "test_tokens": 1124714,
      "test_ratio": 1.28,
      "modules": 177,
      "modules_within_budget": 0.99,
@@ -1880,8 +1892,8 @@
       "packages/muya/src/utils/turndownService/index.ts"
      ],
      "languages": {
-      "typescript": 748410,
-      "vue": 105893,
+      "typescript": 750854,
+      "vue": 105894,
       "javascript": 19198,
       "python": 1136
      }
@@ -1908,7 +1920,7 @@
          },
          {
           "path": "packages/desktop/test/e2e/all-blocks-roundtrip.spec.ts",
-          "detail": "866 test files"
+          "detail": "867 test files"
          }
         ],
         "note": ""
@@ -2033,11 +2045,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 94.99,
+   "ksloc": 95.22,
    "classic": {
-    "person_months": 286.27,
+    "person_months": 286.99,
     "schedule_months": 21.5,
-    "cost": 3222649
+    "cost": 3230664
    },
    "capture": {
     "tests": 1.0,
@@ -2046,21 +2058,21 @@
     "capture": 0.92
    },
    "agent_factor": 0.14,
-   "reproduce_pm": 38.93,
+   "reproduce_pm": 39.03,
    "history": {
-    "commits": 2430,
-    "fix_commits": 1118,
-    "authors": 234,
-    "age_months": 108.0,
-    "months_since_last": 0.1
+    "commits": 2434,
+    "fix_commits": 1120,
+    "authors": 235,
+    "age_months": 108.3,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 34.51,
-   "rediscover_pm": 2.76,
-   "replacement_pm": 41.69,
+   "knowledge_pm": 34.57,
+   "rediscover_pm": 2.77,
+   "replacement_pm": 41.8,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 42.09,
-   "value_cost": 473759,
+   "value_pm": 42.19,
+   "value_cost": 474914,
    "knowledge_at_risk": 0.07,
    "assumptions": {
     "salary": 56286,
@@ -2074,26 +2086,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 100.8655,
+   "make_buy_ratio": 101.1441,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26915.7,
+   "break_even_price_per_year": 26990.79,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 6016212,
-     "input": 150405300,
-     "cached_input": 127844505
+     "output": 6026437,
+     "input": 150660925,
+     "cached_input": 128061786
     },
-    "final_tokens": 2005404,
-    "model_cost": 236.14,
-    "agent_hours": 66.85,
-    "human_days": 104.49,
-    "review_days": 46.53,
-    "rediscover_days": 57.96,
-    "calendar_days": 104.49,
-    "build_cost": 56245.27,
-    "yearly_cost": 8436.79,
-    "total_cost": 81555.65
+    "final_tokens": 2008812,
+    "model_cost": 236.54,
+    "agent_hours": 66.96,
+    "human_days": 104.77,
+    "review_days": 46.6,
+    "rediscover_days": 58.17,
+    "calendar_days": 104.77,
+    "build_cost": 56400.63,
+    "yearly_cost": 8460.1,
+    "total_cost": 81780.92
    },
    "buy": {
     "via": {

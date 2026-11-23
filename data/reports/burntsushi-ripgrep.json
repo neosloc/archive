@@ -4,20 +4,20 @@
   "url": "https://github.com/BurntSushi/ripgrep",
   "slug": "burntsushi-ripgrep",
   "host": "github.com",
-  "commit": "178cc027e283fd965cb72d0a7395b219eada170c",
-  "committed_at": "2026-11-09T15:53:12-05:00",
-  "evaluated_at": "2026-11-16T12:48:37+00:00",
+  "commit": "4a51093f78bfbef86d89275f4916fd6b6039fe9e",
+  "committed_at": "2026-11-22T18:03:56-05:00",
+  "evaluated_at": "2026-11-23T14:42:06+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/BurntSushi/ripgrep",
   "inventory": {
-   "files": 225,
-   "source_files": 88,
-   "source_tokens": 417891,
+   "files": 230,
+   "source_files": 89,
+   "source_tokens": 438869,
    "languages": {
-    "rust": 416789,
+    "rust": 437767,
     "shell": 853,
     "ruby": 201,
     "lua": 48
@@ -326,7 +326,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "79 semver tags, latest 15.2.0",
+      "detail": "80 semver tags, latest 16.0.0",
       "path": null,
       "weight": 1
      },
@@ -366,7 +366,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "79 semver tags, latest 15.2.0"
+          "detail": "80 semver tags, latest 16.0.0"
          }
         ],
         "note": ""
@@ -594,33 +594,44 @@
    {
     "key": "embeddability",
     "title": "Embeddability",
-    "level": 2,
-    "rationale": "[cli] Installable as a package that provides the command.",
+    "level": 4,
+    "rationale": "[library] Optional features behind extras/features.",
     "evidence": [
      {
-      "signal": "L1 runnable",
-      "detail": "cargo bin",
-      "path": "Cargo.toml",
+      "signal": "L1 importable",
+      "detail": "Rust library crate",
+      "path": "crates/cli/src/lib.rs",
       "weight": 1
      },
      {
       "signal": "L2 installable",
-      "detail": "cargo bin",
+      "detail": "package manifest",
+      "path": "crates/cli/src/lib.rs",
+      "weight": 1
+     },
+     {
+      "signal": "L3 published-minimal",
+      "detail": "1 match",
+      "path": ".github/workflows/publish.yml",
+      "weight": 1
+     },
+     {
+      "signal": "L4 optional-features",
+      "detail": "1 match",
       "path": "Cargo.toml",
       "weight": 1
      }
     ],
     "metrics": {},
     "gaps": [
-     "[cli] L3 Published to a public registry and run non-interactively in CI. (not published to a registry)",
-     "[library] L3 Published to a public registry, with at most 10 runtime dependencies. (not published to a registry)"
+     "[cli] L4 Also shipped as a container image or a single binary. (no container image or binary)"
     ],
     "question": "Can another system run and compose it without a human?",
-    "best_surface": "cli",
+    "best_surface": "library",
     "surfaces": {
      "cli": {
-      "level": 2,
-      "first_missing": "published",
+      "level": 3,
+      "first_missing": "container-or-binary",
       "requirements": [
        {
         "level": 1,
@@ -660,9 +671,26 @@
         "level": 3,
         "id": "published",
         "text": "Published to a public registry and run non-interactively in CI.",
-        "met": false,
-        "evidence": [],
-        "note": "not published to a registry"
+        "met": true,
+        "evidence": [
+         {
+          "path": ".github/workflows/publish.yml",
+          "detail": "1 match"
+         },
+         {
+          "path": ".github/workflows/ci.yml",
+          "detail": "8 matches"
+         },
+         {
+          "path": ".github/workflows/publish.yml",
+          "detail": "5 matches"
+         },
+         {
+          "path": ".github/workflows/release.yml",
+          "detail": "1 match"
+         }
+        ],
+        "note": ""
        },
        {
         "level": 4,
@@ -675,8 +703,8 @@
       ]
      },
      "library": {
-      "level": 2,
-      "first_missing": "published-minimal",
+      "level": 4,
+      "first_missing": null,
       "requirements": [
        {
         "level": 1,
@@ -772,9 +800,18 @@
         "level": 3,
         "id": "published-minimal",
         "text": "Published to a public registry, with at most 10 runtime dependencies.",
-        "met": false,
-        "evidence": [],
-        "note": "not published to a registry"
+        "met": true,
+        "evidence": [
+         {
+          "path": ".github/workflows/publish.yml",
+          "detail": "1 match"
+         },
+         {
+          "path": null,
+          "detail": "unknown number of runtime dependencies"
+         }
+        ],
+        "note": ""
        },
        {
         "level": 4,
@@ -812,7 +849,7 @@
       ]
      }
     },
-    "level_name": "partial",
+    "level_name": "exemplary",
     "applicable": true
    },
    {
@@ -978,7 +1015,7 @@
          },
          {
           "path": "crates/cli/src/decompress.rs",
-          "detail": "2 matches"
+          "detail": "3 matches"
          },
          {
           "path": "crates/core/flags/config.rs",
@@ -1081,10 +1118,10 @@
      }
     ],
     "metrics": {
-     "source_files": 88,
-     "source_tokens": 417891,
-     "test_files": 15,
-     "test_tokens": 52267,
+     "source_files": 89,
+     "source_tokens": 438869,
+     "test_files": 17,
+     "test_tokens": 58027,
      "test_ratio": 0.13,
      "modules": 21,
      "modules_within_budget": 0.86,
@@ -1093,14 +1130,14 @@
       "crates/printer/src/standard.rs",
       "crates/ignore/src/walk.rs",
       "crates/globset/src/glob.rs",
-      "crates/ignore/src/dir.rs",
       "crates/core/flags/hiargs.rs",
-      "crates/ignore/src/incremental.rs",
-      "crates/searcher/src/searcher/glue.rs"
+      "crates/ignore/src/dir.rs",
+      "crates/searcher/src/searcher/glue.rs",
+      "crates/ignore/src/incremental.rs"
      ],
      "largest_module": {
       "path": "crates/core/flags",
-      "tokens": 88287
+      "tokens": 93644
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -1111,7 +1148,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 416789,
+      "rust": 437767,
       "shell": 853,
       "ruby": 201,
       "lua": 48
@@ -1139,7 +1176,7 @@
          },
          {
           "path": "crates/ignore/tests/gitignore_matched_path_or_any_parents_tests.rs",
-          "detail": "15 test files"
+          "detail": "17 test files"
          }
         ],
         "note": ""
@@ -1152,6 +1189,10 @@
         "evidence": [
          {
           "path": ".github/workflows/ci.yml",
+          "detail": ""
+         },
+         {
+          "path": ".github/workflows/publish.yml",
           "detail": ""
          },
          {
@@ -1189,61 +1230,61 @@
    }
   ],
   "estimate": {
-   "integrability_index": 2.14,
+   "integrability_index": 2.43,
    "assessed_dimensions": 7,
    "not_applicable": [
     "events",
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 18.8,
+   "retrofit_person_days": 17.8,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.0,
-    "ergonomics": 1.9,
-    "embeddability": 1.3,
-    "extensibility": 7.8,
+    "ergonomics": 2.0,
+    "embeddability": 0.0,
+    "extensibility": 7.9,
     "observability": 2.6,
-    "legibility": 5.2
+    "legibility": 5.3
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.29,
+    "size_factor": 1.32,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 34.2,
+   "ksloc": 35.91,
    "classic": {
-    "person_months": 97.94,
-    "schedule_months": 14.3,
-    "cost": 1102476
+    "person_months": 103.09,
+    "schedule_months": 14.6,
+    "cost": 1160495
    },
    "capture": {
     "tests": 0.26,
     "contract": 1.0,
-    "docs": 0.99,
-    "capture": 0.63
+    "docs": 0.96,
+    "capture": 0.62
    },
    "agent_factor": 0.27,
-   "reproduce_pm": 26.1,
+   "reproduce_pm": 27.94,
    "history": {
-    "commits": 2242,
-    "fix_commits": 302,
-    "authors": 503,
-    "age_months": 128.4,
-    "months_since_last": 0.2
+    "commits": 2318,
+    "fix_commits": 329,
+    "authors": 555,
+    "age_months": 128.8,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 17.25,
-   "rediscover_pm": 6.38,
-   "replacement_pm": 32.48,
-   "leverage": 1.02,
+   "knowledge_pm": 18.17,
+   "rediscover_pm": 6.9,
+   "replacement_pm": 34.84,
+   "leverage": 1.05,
    "obsolescence": 0.95,
-   "value_pm": 31.41,
-   "value_cost": 353579,
+   "value_pm": 34.87,
+   "value_cost": 392571,
    "knowledge_at_risk": 0.2,
    "assumptions": {
     "salary": 56286,
@@ -1257,49 +1298,49 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 3331.8534,
+   "make_buy_ratio": 6402.3263,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 39770.3,
+   "break_even_price_per_year": 42924.11,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1676160,
-     "input": 41904000,
-     "cached_input": 35618400
+     "output": 1761620,
+     "input": 44040500,
+     "cached_input": 37434425
     },
-    "final_tokens": 558720,
-    "model_cost": 65.79,
-    "agent_hours": 18.62,
-    "human_days": 153.42,
-    "review_days": 19.44,
-    "rediscover_days": 133.98,
-    "calendar_days": 153.42,
-    "build_cost": 82308.07,
-    "yearly_cost": 12346.21,
-    "total_cost": 119346.71
+    "final_tokens": 587206,
+    "model_cost": 69.14,
+    "agent_hours": 19.57,
+    "human_days": 165.57,
+    "review_days": 20.67,
+    "rediscover_days": 144.9,
+    "calendar_days": 165.57,
+    "build_cost": 88822.37,
+    "yearly_cost": 13323.36,
+    "total_cost": 128792.44
    },
    "buy": {
     "via": {
-     "install": "cli",
+     "install": "library",
      "use": "library"
     },
     "adoption_minutes": {
-     "install": 15,
+     "install": 1,
      "first_use": 2.0,
-     "total": 17.0
+     "total": 3.0
     },
     "tokens": {
-     "output": 2125,
-     "input": 53125,
-     "cached_input": 45156
+     "output": 375,
+     "input": 9375,
+     "cached_input": 7968
     },
-    "model_cost": 0.08,
+    "model_cost": 0.01,
     "upgrade_minutes_per_year": 5,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 19.07,
+    "fixed_cost": 3.37,
     "yearly_cost": 5.58,
-    "total_cost": 35.82
+    "total_cost": 20.12
    },
    "assumptions": {
     "day_rate": 536.05,

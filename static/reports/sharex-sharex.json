@@ -4,20 +4,20 @@
   "url": "https://github.com/ShareX/ShareX",
   "slug": "sharex-sharex",
   "host": "github.com",
-  "commit": "4d8b4cca4ca5a8c460b9a9bda2d450b7c3a31c2f",
-  "committed_at": "2026-11-16T12:07:40+03:00",
-  "evaluated_at": "2026-11-16T12:50:02+00:00",
+  "commit": "099bcb60a1c4af514f8b8b936a870492744e98fd",
+  "committed_at": "2026-11-22T14:34:23+03:00",
+  "evaluated_at": "2026-11-23T14:43:02+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/ShareX/ShareX",
   "inventory": {
-   "files": 3108,
-   "source_files": 1467,
-   "source_tokens": 2899730,
+   "files": 3110,
+   "source_files": 1469,
+   "source_tokens": 2917908,
    "languages": {
-    "csharp": 2899730
+    "csharp": 2917908
    },
    "git": true
   },
@@ -514,8 +514,8 @@
     "rationale": "Not yet: A README and some tests.",
     "evidence": [],
     "metrics": {
-     "source_files": 1467,
-     "source_tokens": 2899730,
+     "source_files": 1469,
+     "source_tokens": 2917908,
      "test_files": 0,
      "test_tokens": 0,
      "test_ratio": 0.0,
@@ -525,9 +525,9 @@
       "ShareX.HelpersLib/Native/NativeEnums.cs",
       "ShareX/TaskHelpers.cs",
       "ShareX/Presentation/TaskSettings/TaskSettingsPageBuilder.cs",
-      "ShareX.ImageEditor/Presentation/Views/EditorView.axaml.cs",
       "ShareX/Presentation/MainWindow/MainWindow.axaml.cs",
       "ShareX.ScreenCaptureLib/Presentation/RegionCapture/RegionCaptureWindow.axaml.cs",
+      "ShareX.ImageEditor/Presentation/Views/EditorView.axaml.cs",
       "ShareX.HelpersLib/Helpers/SkiaImageHelpers.Operations.cs",
       "ShareX.ImageEditor/Presentation/Controllers/EditorInputController.cs",
       "ShareX.ImageEditor/Presentation/Controllers/EditorSelectionController.cs",
@@ -552,7 +552,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "csharp": 2899730
+      "csharp": 2917908
      }
     },
     "gaps": [
@@ -612,31 +612,31 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 257.9,
+   "retrofit_person_days": 258.8,
    "retrofit_by_dimension": {
-    "interface": 76.6,
-    "stability": 17.0,
-    "ergonomics": 38.3,
-    "embeddability": 25.5,
-    "extensibility": 34.1,
-    "observability": 25.5,
-    "legibility": 40.9
+    "interface": 76.9,
+    "stability": 17.1,
+    "ergonomics": 38.4,
+    "embeddability": 25.6,
+    "extensibility": 34.2,
+    "observability": 25.6,
+    "legibility": 41.0
    },
    "wrappability": "replace or wrap externally",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 3.41,
+    "size_factor": 3.42,
     "legibility_multiplier": 2.5,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 233.37,
+   "ksloc": 234.81,
    "classic": {
-    "person_months": 735.64,
-    "schedule_months": 30.7,
-    "cost": 8281228
+    "person_months": 740.4,
+    "schedule_months": 30.8,
+    "cost": 8334815
    },
    "capture": {
     "tests": 0.0,
@@ -645,21 +645,21 @@
     "capture": 0.04
    },
    "agent_factor": 0.53,
-   "reproduce_pm": 391.36,
+   "reproduce_pm": 393.89,
    "history": {
-    "commits": 9167,
-    "fix_commits": 1420,
-    "authors": 325,
-    "age_months": 157.2,
-    "months_since_last": 0.0
+    "commits": 9197,
+    "fix_commits": 1427,
+    "authors": 326,
+    "age_months": 157.4,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 74.23,
-   "rediscover_pm": 71.27,
-   "replacement_pm": 462.63,
+   "knowledge_pm": 74.53,
+   "rediscover_pm": 71.54,
+   "replacement_pm": 465.44,
    "leverage": 0.79,
    "obsolescence": 0.85,
-   "value_pm": 308.97,
-   "value_cost": 3478110,
+   "value_pm": 310.84,
+   "value_cost": 3499242,
    "knowledge_at_risk": 0.15,
    "assumptions": {
     "salary": 56286,
@@ -673,26 +673,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 999.7581,
+   "make_buy_ratio": 1003.885,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 448802.76,
+   "break_even_price_per_year": 450657.21,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 12144069,
-     "input": 303601725,
-     "cached_input": 258061466
+     "output": 12220198,
+     "input": 305504950,
+     "cached_input": 259679207
     },
-    "final_tokens": 4048023,
-    "model_cost": 476.65,
-    "agent_hours": 134.93,
-    "human_days": 1733.07,
-    "review_days": 236.4,
-    "rediscover_days": 1496.67,
-    "calendar_days": 1733.07,
-    "build_cost": 929487.14,
-    "yearly_cost": 139423.07,
-    "total_cost": 1347756.35
+    "final_tokens": 4073399,
+    "model_cost": 479.64,
+    "agent_hours": 135.78,
+    "human_days": 1740.23,
+    "review_days": 237.89,
+    "rediscover_days": 1502.34,
+    "calendar_days": 1740.23,
+    "build_cost": 933323.93,
+    "yearly_cost": 139998.59,
+    "total_cost": 1353319.7
    },
    "buy": {
     "via": {

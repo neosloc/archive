@@ -4,20 +4,20 @@
   "url": "https://github.com/junegunn/fzf",
   "slug": "junegunn-fzf",
   "host": "github.com",
-  "commit": "4499615fe9c06c0651aa5650e5d0d0a5face99a8",
-  "committed_at": "2026-11-12T10:51:45+09:00",
-  "evaluated_at": "2026-11-16T12:47:48+00:00",
+  "commit": "9a0705815cc690552ac5e2c0a6b51fd4ed3e831a",
+  "committed_at": "2026-11-22T20:24:38+09:00",
+  "evaluated_at": "2026-11-23T14:41:28+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/junegunn/fzf",
   "inventory": {
-   "files": 164,
+   "files": 163,
    "source_files": 61,
-   "source_tokens": 183493,
+   "source_tokens": 183514,
    "languages": {
-    "go": 181943,
+    "go": 181964,
     "shell": 1550
    },
    "git": true
@@ -1046,9 +1046,9 @@
     ],
     "metrics": {
      "source_files": 61,
-     "source_tokens": 183493,
+     "source_tokens": 183514,
      "test_files": 43,
-     "test_tokens": 137383,
+     "test_tokens": 137489,
      "test_ratio": 0.75,
      "modules": 8,
      "modules_within_budget": 0.75,
@@ -1069,7 +1069,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 181943,
+      "go": 181964,
       "shell": 1550
      }
     },
@@ -1200,7 +1200,7 @@
    "classic": {
     "person_months": 64.6,
     "schedule_months": 12.2,
-    "cost": 727167
+    "cost": 727234
    },
    "capture": {
     "tests": 1.0,
@@ -1211,19 +1211,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 8.2,
    "history": {
-    "commits": 3665,
-    "fix_commits": 741,
-    "authors": 349,
-    "age_months": 156.6,
-    "months_since_last": 0.1
+    "commits": 3670,
+    "fix_commits": 742,
+    "authors": 350,
+    "age_months": 157.0,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 33.15,
+   "knowledge_pm": 33.19,
    "rediscover_pm": 1.99,
-   "replacement_pm": 10.19,
+   "replacement_pm": 10.2,
    "leverage": 1.02,
    "obsolescence": 0.95,
-   "value_pm": 9.83,
-   "value_cost": 110704,
+   "value_pm": 9.84,
+   "value_cost": 110741,
    "knowledge_at_risk": 0.2,
    "assumptions": {
     "salary": 56286,
@@ -1237,26 +1237,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 92.0495,
+   "make_buy_ratio": 92.0549,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 12576.19,
+   "break_even_price_per_year": 12576.93,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 965930,
-     "input": 24148250,
-     "cached_input": 20526012
+     "output": 966312,
+     "input": 24157800,
+     "cached_input": 20534130
     },
-    "final_tokens": 321976,
-    "model_cost": 37.91,
-    "agent_hours": 10.73,
-    "human_days": 49.0,
-    "review_days": 7.21,
+    "final_tokens": 322104,
+    "model_cost": 37.93,
+    "agent_hours": 10.74,
+    "human_days": 49.01,
+    "review_days": 7.22,
     "rediscover_days": 41.79,
-    "calendar_days": 49.0,
-    "build_cost": 26305.47,
-    "yearly_cost": 3945.82,
-    "total_cost": 38142.93
+    "calendar_days": 49.01,
+    "build_cost": 26307.01,
+    "yearly_cost": 3946.05,
+    "total_cost": 38145.17
    },
    "buy": {
     "via": {

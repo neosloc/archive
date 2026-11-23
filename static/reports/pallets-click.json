@@ -4,9 +4,9 @@
   "url": "https://github.com/pallets/click",
   "slug": "pallets-click",
   "host": "github.com",
-  "commit": "e38188e9e205005d5af5f9e59df51904c984586a",
-  "committed_at": "2026-11-12T08:38:08-08:00",
-  "evaluated_at": "2026-11-16T12:46:17+00:00",
+  "commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "committed_at": "2026-11-16T09:03:40-08:00",
+  "evaluated_at": "2026-11-23T14:40:22+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 179,
    "source_files": 18,
-   "source_tokens": 112489,
+   "source_tokens": 112448,
    "languages": {
-    "python": 112448,
+    "python": 112407,
     "shell": 41
    },
    "git": true
@@ -602,9 +602,9 @@
     ],
     "metrics": {
      "source_files": 18,
-     "source_tokens": 112489,
+     "source_tokens": 112448,
      "test_files": 59,
-     "test_tokens": 131588,
+     "test_tokens": 131607,
      "test_ratio": 1.17,
      "modules": 2,
      "modules_within_budget": 0.5,
@@ -613,11 +613,11 @@
      ],
      "largest_module": {
       "path": "src/click",
-      "tokens": 112448
+      "tokens": 112407
      },
      "typed_ratio": 1.0,
-     "python_functions": 588,
-     "python_annotated": 588,
+     "python_functions": 586,
+     "python_annotated": 586,
      "import_edges": 52,
      "import_graph": true,
      "max_fan_out": 8,
@@ -630,7 +630,7 @@
       "src/click/utils.py"
      ],
      "languages": {
-      "python": 112448,
+      "python": 112407,
       "shell": 41
      }
     },
@@ -751,9 +751,9 @@
   "value": {
    "ksloc": 9.55,
    "classic": {
-    "person_months": 25.66,
+    "person_months": 25.65,
     "schedule_months": 8.6,
-    "cost": 288895
+    "cost": 288768
    },
    "capture": {
     "tests": 1.0,
@@ -764,19 +764,19 @@
    "agent_factor": 0.19,
    "reproduce_pm": 4.76,
    "history": {
-    "commits": 2188,
+    "commits": 2190,
     "fix_commits": 434,
     "authors": 468,
-    "age_months": 150.6,
-    "months_since_last": 0.1
+    "age_months": 150.8,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 19.62,
+   "knowledge_pm": 19.63,
    "rediscover_pm": 3.73,
    "replacement_pm": 8.49,
    "leverage": 0.93,
    "obsolescence": 0.95,
    "value_pm": 7.49,
-   "value_cost": 84293,
+   "value_cost": 84291,
    "knowledge_at_risk": 0.44,
    "assumptions": {
     "salary": 56286,
@@ -790,26 +790,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 229.7306,
+   "make_buy_ratio": 229.7289,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 21973.09,
+   "break_even_price_per_year": 21972.93,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 738642,
-     "input": 18466050,
-     "cached_input": 15696142
+     "output": 738574,
+     "input": 18464350,
+     "cached_input": 15694697
     },
-    "final_tokens": 246214,
+    "final_tokens": 246191,
     "model_cost": 28.99,
     "agent_hours": 8.21,
-    "human_days": 85.13,
-    "review_days": 6.8,
+    "human_days": 85.12,
+    "review_days": 6.79,
     "rediscover_days": 78.33,
-    "calendar_days": 85.13,
-    "build_cost": 45660.32,
-    "yearly_cost": 6849.05,
-    "total_cost": 66207.47
+    "calendar_days": 85.12,
+    "build_cost": 45659.98,
+    "yearly_cost": 6849.0,
+    "total_cost": 66206.97
    },
    "buy": {
     "via": {

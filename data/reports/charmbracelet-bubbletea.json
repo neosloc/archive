@@ -4,20 +4,20 @@
   "url": "https://github.com/charmbracelet/bubbletea",
   "slug": "charmbracelet-bubbletea",
   "host": "github.com",
-  "commit": "6b30ecf3280d88d949dcc916bb91fc5e9d56f667",
-  "committed_at": "2026-11-12T17:45:21+04:00",
-  "evaluated_at": "2026-11-16T12:47:51+00:00",
+  "commit": "585149e50e7c3f1002db5d0fc3912c44bbc6ef92",
+  "committed_at": "2026-11-20T19:01:53+04:00",
+  "evaluated_at": "2026-11-23T14:41:30+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/charmbracelet/bubbletea",
   "inventory": {
-   "files": 238,
+   "files": 240,
    "source_files": 38,
-   "source_tokens": 36280,
+   "source_tokens": 38617,
    "languages": {
-    "go": 36280
+    "go": 38617
    },
    "git": true
   },
@@ -141,7 +141,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "110 semver tags, latest v2.1.1",
+      "detail": "111 semver tags, latest v2.1.2",
       "path": null,
       "weight": 1
      }
@@ -165,7 +165,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "110 semver tags, latest v2.1.1"
+          "detail": "111 semver tags, latest v2.1.2"
          }
         ],
         "note": ""
@@ -526,16 +526,18 @@
     ],
     "metrics": {
      "source_files": 38,
-     "source_tokens": 36280,
-     "test_files": 14,
-     "test_tokens": 18210,
-     "test_ratio": 0.5,
+     "source_tokens": 38617,
+     "test_files": 16,
+     "test_tokens": 25254,
+     "test_ratio": 0.65,
      "modules": 3,
      "modules_within_budget": 0.67,
-     "oversized_files": [],
+     "oversized_files": [
+      "tea.go"
+     ],
      "largest_module": {
       "path": ".",
-      "tokens": 35516
+      "tokens": 37853
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -546,11 +548,11 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 36280
+      "go": 38617
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (67% of modules fit 32k tokens; 0 files over 12k)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (67% of modules fit 32k tokens; 1 files over 12k)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -571,7 +573,7 @@
          },
          {
           "path": "commands_test.go",
-          "detail": "14 test files"
+          "detail": "16 test files"
          }
         ],
         "note": ""
@@ -623,7 +625,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "67% of modules fit 32k tokens; 0 files over 12k"
+        "note": "67% of modules fit 32k tokens; 1 files over 12k"
        },
        {
         "level": 4,
@@ -668,11 +670,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 2.76,
+   "ksloc": 2.91,
    "classic": {
-    "person_months": 6.96,
-    "schedule_months": 5.2,
-    "cost": 78331
+    "person_months": 7.37,
+    "schedule_months": 5.3,
+    "cost": 82963
    },
    "capture": {
     "tests": 1.0,
@@ -681,22 +683,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 0.88,
+   "reproduce_pm": 0.94,
    "history": {
-    "commits": 1817,
-    "fix_commits": 550,
-    "authors": 190,
-    "age_months": 82.1,
+    "commits": 1826,
+    "fix_commits": 558,
+    "authors": 194,
+    "age_months": 82.3,
     "months_since_last": 0.1
    },
-   "knowledge_pm": 20.09,
-   "rediscover_pm": 1.21,
-   "replacement_pm": 2.09,
+   "knowledge_pm": 20.29,
+   "rediscover_pm": 1.22,
+   "replacement_pm": 2.15,
    "leverage": 0.91,
    "obsolescence": 0.95,
-   "value_pm": 1.81,
-   "value_cost": 20344,
-   "knowledge_at_risk": 0.58,
+   "value_pm": 1.86,
+   "value_cost": 20973,
+   "knowledge_at_risk": 0.57,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -709,26 +711,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 25.3351,
+   "make_buy_ratio": 25.7368,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 6631.57,
+   "break_even_price_per_year": 6741.04,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 164123,
-     "input": 4103075,
-     "cached_input": 3487613
+     "output": 192308,
+     "input": 4807700,
+     "cached_input": 4086545
     },
-    "final_tokens": 54707,
-    "model_cost": 6.44,
-    "agent_hours": 1.82,
-    "human_days": 26.64,
-    "review_days": 1.23,
-    "rediscover_days": 25.41,
-    "calendar_days": 26.64,
-    "build_cost": 14284.31,
-    "yearly_cost": 2142.65,
-    "total_cost": 20712.25
+    "final_tokens": 64102,
+    "model_cost": 7.55,
+    "agent_hours": 2.14,
+    "human_days": 27.06,
+    "review_days": 1.44,
+    "rediscover_days": 25.62,
+    "calendar_days": 27.06,
+    "build_cost": 14510.8,
+    "yearly_cost": 2176.62,
+    "total_cost": 21040.66
    },
    "buy": {
     "via": {

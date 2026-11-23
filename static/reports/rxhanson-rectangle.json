@@ -4,20 +4,20 @@
   "url": "https://github.com/rxhanson/Rectangle",
   "slug": "rxhanson-rectangle",
   "host": "github.com",
-  "commit": "875182d2690e4b8fdf485467b31a3233d630581f",
-  "committed_at": "2026-11-10T21:22:21-05:00",
-  "evaluated_at": "2026-11-16T12:48:59+00:00",
+  "commit": "adbc8a0560367a6c0a56b2e8ae6f39a24740ab14",
+  "committed_at": "2026-11-20T16:08:54-05:00",
+  "evaluated_at": "2026-11-23T14:42:19+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/rxhanson/Rectangle",
   "inventory": {
-   "files": 488,
-   "source_files": 216,
-   "source_tokens": 321483,
+   "files": 498,
+   "source_files": 220,
+   "source_tokens": 329026,
    "languages": {
-    "swift": 321431,
+    "swift": 328974,
     "c": 52
    },
    "git": true
@@ -120,7 +120,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "110 semver tags, latest v2.0.4",
+      "detail": "111 semver tags, latest v2.0.5",
       "path": null,
       "weight": 1
      }
@@ -144,7 +144,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "110 semver tags, latest v2.0.4"
+          "detail": "111 semver tags, latest v2.0.5"
          }
         ],
         "note": ""
@@ -307,7 +307,7 @@
      },
      {
       "signal": "L4 managed-settings",
-      "detail": "82 matches",
+      "detail": "83 matches",
       "path": "TerminalCommands.md",
       "weight": 1
      }
@@ -376,7 +376,7 @@
         "evidence": [
          {
           "path": "TerminalCommands.md",
-          "detail": "82 matches"
+          "detail": "83 matches"
          },
          {
           "path": "README.md",
@@ -531,11 +531,11 @@
      }
     ],
     "metrics": {
-     "source_files": 216,
-     "source_tokens": 321483,
-     "test_files": 6,
-     "test_tokens": 161455,
-     "test_ratio": 0.5,
+     "source_files": 220,
+     "source_tokens": 329026,
+     "test_files": 20,
+     "test_tokens": 173186,
+     "test_ratio": 0.53,
      "modules": 20,
      "modules_within_budget": 0.85,
      "oversized_files": [
@@ -546,7 +546,7 @@
      ],
      "largest_module": {
       "path": "Rectangle/WindowCalculation",
-      "tokens": 71013
+      "tokens": 72505
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -557,7 +557,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 321431,
+      "swift": 328974,
       "c": 52
      }
     },
@@ -582,8 +582,8 @@
           "detail": ""
          },
          {
-          "path": "RectangleTests/CooperativeResizeExecutionTests.swift",
-          "detail": "6 test files"
+          "path": "RectangleTests/BandTilingTests.swift",
+          "detail": "20 test files"
          }
         ],
         "note": ""
@@ -627,54 +627,54 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 46.3,
+   "retrofit_person_days": 46.9,
    "retrofit_by_dimension": {
-    "interface": 10.9,
-    "stability": 3.6,
-    "ergonomics": 8.2,
+    "interface": 11.0,
+    "stability": 3.7,
+    "ergonomics": 8.3,
     "embeddability": 0.0,
-    "extensibility": 10.9,
-    "observability": 3.6,
-    "legibility": 9.1
+    "extensibility": 11.0,
+    "observability": 3.7,
+    "legibility": 9.2
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.13,
+    "size_factor": 1.15,
     "legibility_multiplier": 1.6,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 23.79,
+   "ksloc": 24.15,
    "classic": {
-    "person_months": 66.89,
-    "schedule_months": 12.3,
-    "cost": 752972
+    "person_months": 67.98,
+    "schedule_months": 12.4,
+    "cost": 765209
    },
    "capture": {
     "tests": 1.0,
     "contract": 0.25,
-    "docs": 0.3,
+    "docs": 0.29,
     "capture": 0.64
    },
    "agent_factor": 0.26,
-   "reproduce_pm": 17.52,
+   "reproduce_pm": 17.81,
    "history": {
-    "commits": 1257,
-    "fix_commits": 174,
-    "authors": 211,
-    "age_months": 88.7,
-    "months_since_last": 0.2
+    "commits": 1279,
+    "fix_commits": 177,
+    "authors": 214,
+    "age_months": 89.0,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 9.77,
-   "rediscover_pm": 3.52,
-   "replacement_pm": 21.04,
+   "knowledge_pm": 9.93,
+   "rediscover_pm": 3.58,
+   "replacement_pm": 21.39,
    "leverage": 0.89,
    "obsolescence": 0.9,
-   "value_pm": 16.91,
-   "value_cost": 190328,
+   "value_pm": 17.19,
+   "value_cost": 193458,
    "knowledge_at_risk": 0.17,
    "assumptions": {
     "salary": 56286,
@@ -688,26 +688,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 87.1541,
+   "make_buy_ratio": 89.0081,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23316.84,
+   "break_even_price_per_year": 23818.61,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1483534,
-     "input": 37088350,
-     "cached_input": 31525097
+     "output": 1542170,
+     "input": 38554250,
+     "cached_input": 32771112
     },
-    "final_tokens": 494511,
-    "model_cost": 58.23,
-    "agent_hours": 16.48,
-    "human_days": 90.93,
-    "review_days": 17.01,
-    "rediscover_days": 73.92,
-    "calendar_days": 90.93,
-    "build_cost": 48801.68,
-    "yearly_cost": 7320.25,
-    "total_cost": 70762.43
+    "final_tokens": 514056,
+    "model_cost": 60.53,
+    "agent_hours": 17.14,
+    "human_days": 92.86,
+    "review_days": 17.68,
+    "rediscover_days": 75.18,
+    "calendar_days": 92.86,
+    "build_cost": 49839.82,
+    "yearly_cost": 7475.97,
+    "total_cost": 72267.74
    },
    "buy": {
     "via": {
