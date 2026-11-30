@@ -4,20 +4,20 @@
   "url": "https://github.com/sharkdp/bat",
   "slug": "sharkdp-bat",
   "host": "github.com",
-  "commit": "4bd5c5b602950ea8fe62ea16d851d6a26eccfb76",
-  "committed_at": "2026-11-22T22:49:47+02:00",
-  "evaluated_at": "2026-11-23T14:41:55+00:00",
+  "commit": "c47644f027f726615eb239e249178e13bc21c3d2",
+  "committed_at": "2026-11-29T19:17:03+02:00",
+  "evaluated_at": "2026-11-30T15:30:13+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/sharkdp/bat",
   "inventory": {
-   "files": 915,
+   "files": 918,
    "source_files": 43,
-   "source_tokens": 109447,
+   "source_tokens": 114367,
    "languages": {
-    "rust": 107412,
+    "rust": 112332,
     "shell": 2035
    },
    "git": true
@@ -142,7 +142,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "43 semver tags, latest v0.26.1",
+      "detail": "44 semver tags, latest v0.27.0",
       "path": null,
       "weight": 1
      },
@@ -182,7 +182,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "43 semver tags, latest v0.26.1"
+          "detail": "44 semver tags, latest v0.27.0"
          }
         ],
         "note": ""
@@ -543,16 +543,16 @@
     ],
     "metrics": {
      "source_files": 43,
-     "source_tokens": 109447,
+     "source_tokens": 114367,
      "test_files": 89,
-     "test_tokens": 349530,
-     "test_ratio": 3.19,
+     "test_tokens": 351973,
+     "test_ratio": 3.08,
      "modules": 7,
      "modules_within_budget": 0.86,
      "oversized_files": [],
      "largest_module": {
       "path": "src",
-      "tokens": 77119
+      "tokens": 81710
      },
      "typed_ratio": 0.98,
      "python_functions": 0,
@@ -563,7 +563,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 107412,
+      "rust": 112332,
       "shell": 2035
      }
     },
@@ -646,31 +646,31 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 12.3,
+   "retrofit_person_days": 12.5,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.0,
     "ergonomics": 3.0,
     "embeddability": 0.7,
-    "extensibility": 4.0,
+    "extensibility": 4.1,
     "observability": 2.0,
-    "legibility": 2.6
+    "legibility": 2.7
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.66,
+    "size_factor": 0.68,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 9.93,
+   "ksloc": 10.35,
    "classic": {
-    "person_months": 26.73,
-    "schedule_months": 8.7,
-    "cost": 300879
+    "person_months": 27.93,
+    "schedule_months": 8.9,
+    "cost": 314416
    },
    "capture": {
     "tests": 1.0,
@@ -679,22 +679,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 3.39,
+   "reproduce_pm": 3.55,
    "history": {
-    "commits": 3584,
-    "fix_commits": 444,
-    "authors": 543,
-    "age_months": 103.0,
-    "months_since_last": 0.1
+    "commits": 3617,
+    "fix_commits": 449,
+    "authors": 552,
+    "age_months": 103.3,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 26.8,
-   "rediscover_pm": 1.61,
-   "replacement_pm": 5.0,
+   "knowledge_pm": 27.07,
+   "rediscover_pm": 1.62,
+   "replacement_pm": 5.17,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 4.5,
-   "value_cost": 50632,
-   "knowledge_at_risk": 0.32,
+   "value_pm": 4.65,
+   "value_cost": 52338,
+   "knowledge_at_risk": 0.31,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -707,26 +707,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 767.0913,
+   "make_buy_ratio": 773.6369,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 11438.58,
+   "break_even_price_per_year": 11536.32,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1378901,
-     "input": 34472525,
-     "cached_input": 29301646
+     "output": 1401078,
+     "input": 35026950,
+     "cached_input": 29772907
     },
-    "final_tokens": 459633,
-    "model_cost": 54.12,
-    "agent_hours": 15.32,
-    "human_days": 44.11,
-    "review_days": 10.3,
-    "rediscover_days": 33.81,
-    "calendar_days": 44.11,
-    "build_cost": 23696.93,
-    "yearly_cost": 3554.54,
-    "total_cost": 34360.55
+    "final_tokens": 467026,
+    "model_cost": 54.99,
+    "agent_hours": 15.57,
+    "human_days": 44.48,
+    "review_days": 10.46,
+    "rediscover_days": 34.02,
+    "calendar_days": 44.48,
+    "build_cost": 23899.13,
+    "yearly_cost": 3584.87,
+    "total_cost": 34653.74
    },
    "buy": {
     "via": {

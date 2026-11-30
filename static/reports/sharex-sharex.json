@@ -4,9 +4,9 @@
   "url": "https://github.com/ShareX/ShareX",
   "slug": "sharex-sharex",
   "host": "github.com",
-  "commit": "099bcb60a1c4af514f8b8b936a870492744e98fd",
-  "committed_at": "2026-11-22T14:34:23+03:00",
-  "evaluated_at": "2026-11-23T14:43:02+00:00",
+  "commit": "9a806cad31da045b8d474f406a2ddc20280a86df",
+  "committed_at": "2026-11-30T03:33:47+03:00",
+  "evaluated_at": "2026-11-30T15:31:41+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 3110,
    "source_files": 1469,
-   "source_tokens": 2917908,
+   "source_tokens": 2921180,
    "languages": {
-    "csharp": 2917908
+    "csharp": 2921180
    },
    "git": true
   },
@@ -124,7 +124,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "99 semver tags, latest v22.4.0",
+      "detail": "100 semver tags, latest v22.5.0",
       "path": null,
       "weight": 1
      }
@@ -148,7 +148,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "99 semver tags, latest v22.4.0"
+          "detail": "100 semver tags, latest v22.5.0"
          }
         ],
         "note": ""
@@ -515,7 +515,7 @@
     "evidence": [],
     "metrics": {
      "source_files": 1469,
-     "source_tokens": 2917908,
+     "source_tokens": 2921180,
      "test_files": 0,
      "test_tokens": 0,
      "test_ratio": 0.0,
@@ -537,6 +537,7 @@
       "ShareX.PhotoEditor/Imaging/Filters.cs",
       "ShareX/Presentation/ApplicationSettings/ApplicationSettingsViewModel.cs",
       "ShareX.UploadersLib/Presentation/DestinationSettings/DestinationSettingsPageBuilder.cs",
+      "ShareX.HistoryLib/Views/ImageHistoryWindow.axaml.cs",
       "ShareX.ImageEditor/Presentation/ViewModels/MainViewModel.cs"
      ],
      "largest_module": {
@@ -552,7 +553,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "csharp": 2917908
+      "csharp": 2921180
      }
     },
     "gaps": [
@@ -587,7 +588,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "87% of modules fit 32k tokens; 16 files over 12k; test/source token ratio 0.00 < 0.3"
+        "note": "87% of modules fit 32k tokens; 17 files over 12k; test/source token ratio 0.00 < 0.3"
        },
        {
         "level": 4,
@@ -612,11 +613,11 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 258.8,
+   "retrofit_person_days": 258.9,
    "retrofit_by_dimension": {
     "interface": 76.9,
     "stability": 17.1,
-    "ergonomics": 38.4,
+    "ergonomics": 38.5,
     "embeddability": 25.6,
     "extensibility": 34.2,
     "observability": 25.6,
@@ -632,11 +633,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 234.81,
+   "ksloc": 235.03,
    "classic": {
-    "person_months": 740.4,
+    "person_months": 741.11,
     "schedule_months": 30.8,
-    "cost": 8334815
+    "cost": 8342829
    },
    "capture": {
     "tests": 0.0,
@@ -645,21 +646,21 @@
     "capture": 0.04
    },
    "agent_factor": 0.53,
-   "reproduce_pm": 393.89,
+   "reproduce_pm": 394.27,
    "history": {
-    "commits": 9197,
-    "fix_commits": 1427,
-    "authors": 326,
-    "age_months": 157.4,
-    "months_since_last": 0.1
+    "commits": 9209,
+    "fix_commits": 1429,
+    "authors": 327,
+    "age_months": 157.7,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 74.53,
-   "rediscover_pm": 71.54,
-   "replacement_pm": 465.44,
+   "knowledge_pm": 74.62,
+   "rediscover_pm": 71.64,
+   "replacement_pm": 465.91,
    "leverage": 0.79,
    "obsolescence": 0.85,
-   "value_pm": 310.84,
-   "value_cost": 3499242,
+   "value_pm": 311.16,
+   "value_cost": 3502811,
    "knowledge_at_risk": 0.15,
    "assumptions": {
     "salary": 56286,
@@ -673,26 +674,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 1003.885,
+   "make_buy_ratio": 1005.2502,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 450657.21,
+   "break_even_price_per_year": 451270.67,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 12220198,
-     "input": 305504950,
-     "cached_input": 259679207
+     "output": 12233901,
+     "input": 305847525,
+     "cached_input": 259970396
     },
-    "final_tokens": 4073399,
-    "model_cost": 479.64,
-    "agent_hours": 135.78,
-    "human_days": 1740.23,
-    "review_days": 237.89,
-    "rediscover_days": 1502.34,
-    "calendar_days": 1740.23,
-    "build_cost": 933323.93,
-    "yearly_cost": 139998.59,
-    "total_cost": 1353319.7
+    "final_tokens": 4077967,
+    "model_cost": 480.18,
+    "agent_hours": 135.93,
+    "human_days": 1742.59,
+    "review_days": 238.15,
+    "rediscover_days": 1504.44,
+    "calendar_days": 1742.59,
+    "build_cost": 934593.16,
+    "yearly_cost": 140188.97,
+    "total_cost": 1355160.09
    },
    "buy": {
     "via": {

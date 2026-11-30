@@ -4,21 +4,21 @@
   "url": "https://github.com/pydantic/pydantic",
   "slug": "pydantic-pydantic",
   "host": "github.com",
-  "commit": "51764787c1874a87417a817afd5c0038e961b53f",
-  "committed_at": "2026-11-23T10:15:18Z",
-  "evaluated_at": "2026-11-23T14:41:04+00:00",
+  "commit": "d9c7ac50cf3b1c6c273179eabe656252fdae60e3",
+  "committed_at": "2026-11-29T17:10:41+01:00",
+  "evaluated_at": "2026-11-30T15:29:25+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/pydantic/pydantic",
   "inventory": {
-   "files": 3584,
+   "files": 3589,
    "source_files": 211,
-   "source_tokens": 812650,
+   "source_tokens": 812787,
    "languages": {
-    "python": 467844,
-    "rust": 343427,
+    "python": 467879,
+    "rust": 343529,
     "javascript": 1092,
     "shell": 287
    },
@@ -827,15 +827,15 @@
      {
       "signal": "L2 ci-pinned",
       "detail": "",
-      "path": ".github/workflows/ci.yml",
+      "path": ".github/workflows/backport.yml",
       "weight": 1
      }
     ],
     "metrics": {
      "source_files": 211,
-     "source_tokens": 812650,
+     "source_tokens": 812787,
      "test_files": 3098,
-     "test_tokens": 1692718,
+     "test_tokens": 1693245,
      "test_ratio": 2.08,
      "modules": 20,
      "modules_within_budget": 0.6,
@@ -852,7 +852,7 @@
      ],
      "largest_module": {
       "path": "pydantic",
-      "tokens": 177932
+      "tokens": 177967
      },
      "typed_ratio": 0.99,
      "python_functions": 1352,
@@ -890,8 +890,8 @@
       "pydantic/types.py"
      ],
      "languages": {
-      "python": 467844,
-      "rust": 343427,
+      "python": 467879,
+      "rust": 343529,
       "javascript": 1092,
       "shell": 287
      }
@@ -929,6 +929,10 @@
         "text": "CI runs the tests; applications pin dependencies (libraries and zero-dependency projects are exempt).",
         "met": true,
         "evidence": [
+         {
+          "path": ".github/workflows/backport.yml",
+          "detail": ""
+         },
          {
           "path": ".github/workflows/ci.yml",
           "detail": ""
@@ -1023,11 +1027,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 67.19,
+   "ksloc": 67.21,
    "classic": {
-    "person_months": 199.03,
+    "person_months": 199.06,
     "schedule_months": 18.7,
-    "cost": 2240467
+    "cost": 2240888
    },
    "capture": {
     "tests": 1.0,
@@ -1036,21 +1040,21 @@
     "capture": 1.0
    },
    "agent_factor": 0.1,
-   "reproduce_pm": 19.9,
+   "reproduce_pm": 19.91,
    "history": {
-    "commits": 5945,
-    "fix_commits": 1260,
-    "authors": 857,
-    "age_months": 114.7,
+    "commits": 5968,
+    "fix_commits": 1263,
+    "authors": 862,
+    "age_months": 114.9,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 54.92,
+   "knowledge_pm": 55.1,
    "rediscover_pm": 0.0,
-   "replacement_pm": 19.9,
+   "replacement_pm": 19.91,
    "leverage": 0.95,
    "obsolescence": 0.95,
    "value_pm": 18.02,
-   "value_cost": 202867,
+   "value_cost": 202905,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -1064,26 +1068,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 379.0619,
+   "make_buy_ratio": 379.1624,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 13090.26,
+   "break_even_price_per_year": 13093.74,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 7516104,
-     "input": 187902600,
-     "cached_input": 159717210
+     "output": 7518096,
+     "input": 187952400,
+     "cached_input": 159759540
     },
-    "final_tokens": 2505368,
-    "model_cost": 295.01,
-    "agent_hours": 83.51,
-    "human_days": 50.11,
-    "review_days": 50.11,
+    "final_tokens": 2506032,
+    "model_cost": 295.09,
+    "agent_hours": 83.53,
+    "human_days": 50.12,
+    "review_days": 50.12,
     "rediscover_days": 0.0,
-    "calendar_days": 50.11,
-    "build_cost": 27154.94,
-    "yearly_cost": 4073.24,
-    "total_cost": 39374.66
+    "calendar_days": 50.12,
+    "build_cost": 27162.14,
+    "yearly_cost": 4074.32,
+    "total_cost": 39385.1
    },
    "buy": {
     "via": {

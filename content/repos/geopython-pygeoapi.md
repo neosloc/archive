@@ -1,7 +1,7 @@
 {
  "title": "geopython/pygeoapi",
  "slug": "geopython-pygeoapi",
- "date": "2026-11-23T14:40:29+00:00",
+ "date": "2026-11-30T15:28:44+00:00",
  "repo_url": "https://github.com/geopython/pygeoapi",
  "index": 1.3,
  "assessed": 10,

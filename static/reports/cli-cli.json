@@ -4,20 +4,20 @@
   "url": "https://github.com/cli/cli",
   "slug": "cli-cli",
   "host": "github.com",
-  "commit": "7346a9cbb0d3aaad21d6c90fdf7ba8df7d07e208",
-  "committed_at": "2026-11-23T13:45:22+01:00",
-  "evaluated_at": "2026-11-23T14:41:50+00:00",
+  "commit": "aec38089147ae38264668843fa6126022c56a0e4",
+  "committed_at": "2026-11-26T13:38:29-06:00",
+  "evaluated_at": "2026-11-30T15:30:10+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/cli/cli",
   "inventory": {
-   "files": 1697,
-   "source_files": 692,
-   "source_tokens": 1087678,
+   "files": 1703,
+   "source_files": 694,
+   "source_tokens": 1095873,
    "languages": {
-    "go": 981115,
+    "go": 989310,
     "javascript": 42801,
     "typescript": 36537,
     "shell": 27225
@@ -400,7 +400,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "212 semver tags, latest v2.105.0",
+      "detail": "213 semver tags, latest v2.106.0",
       "path": null,
       "weight": 1
      }
@@ -424,7 +424,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "212 semver tags, latest v2.105.0"
+          "detail": "213 semver tags, latest v2.106.0"
          }
         ],
         "note": ""
@@ -2488,11 +2488,11 @@
      }
     ],
     "metrics": {
-     "source_files": 692,
-     "source_tokens": 1087678,
-     "test_files": 489,
-     "test_tokens": 1534513,
-     "test_ratio": 1.41,
+     "source_files": 694,
+     "source_tokens": 1095873,
+     "test_files": 492,
+     "test_tokens": 1558574,
+     "test_ratio": 1.42,
      "modules": 346,
      "modules_within_budget": 0.99,
      "oversized_files": [
@@ -2513,7 +2513,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 981115,
+      "go": 989310,
       "javascript": 42801,
       "typescript": 36537,
       "shell": 27225
@@ -2541,7 +2541,7 @@
          },
          {
           "path": ".github/codeql/tests/unsanitized-response-to-terminal/hits_base64_after_json.go",
-          "detail": "489 test files"
+          "detail": "492 test files"
          }
         ],
         "note": ""
@@ -2653,7 +2653,7 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 31.3,
+   "retrofit_person_days": 31.5,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 4.2,
@@ -2661,9 +2661,9 @@
     "identity": 0.0,
     "ergonomics": 0.0,
     "embeddability": 0.0,
-    "extensibility": 12.5,
+    "extensibility": 12.6,
     "observability": 2.1,
-    "legibility": 8.3
+    "legibility": 8.4
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
@@ -2675,11 +2675,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 113.91,
+   "ksloc": 114.5,
    "classic": {
-    "person_months": 346.42,
+    "person_months": 348.31,
     "schedule_months": 23.1,
-    "cost": 3899703
+    "cost": 3920987
    },
    "capture": {
     "tests": 1.0,
@@ -2688,21 +2688,21 @@
     "capture": 0.97
    },
    "agent_factor": 0.11,
-   "reproduce_pm": 39.32,
+   "reproduce_pm": 39.53,
    "history": {
-    "commits": 9277,
-    "fix_commits": 1298,
-    "authors": 726,
-    "age_months": 85.7,
-    "months_since_last": 0.0
+    "commits": 9316,
+    "fix_commits": 1305,
+    "authors": 727,
+    "age_months": 85.8,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 72.34,
-   "rediscover_pm": 2.17,
-   "replacement_pm": 41.49,
+   "knowledge_pm": 72.68,
+   "rediscover_pm": 2.18,
+   "replacement_pm": 41.71,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 41.6,
-   "value_cost": 468346,
+   "value_pm": 41.83,
+   "value_cost": 470882,
    "knowledge_at_risk": 0.05,
    "assumptions": {
     "salary": 56286,
@@ -2716,26 +2716,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 98.0027,
+   "make_buy_ratio": 98.8704,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26107.83,
+   "break_even_price_per_year": 26341.38,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 7876362,
-     "input": 196909050,
-     "cached_input": 167372692
+     "output": 7973203,
+     "input": 199330075,
+     "cached_input": 169430563
     },
-    "final_tokens": 2625454,
-    "model_cost": 309.15,
-    "agent_hours": 87.52,
-    "human_days": 101.23,
-    "review_days": 55.66,
-    "rediscover_days": 45.57,
-    "calendar_days": 101.23,
-    "build_cost": 54573.05,
-    "yearly_cost": 8185.96,
-    "total_cost": 79130.92
+    "final_tokens": 2657734,
+    "model_cost": 312.95,
+    "agent_hours": 88.59,
+    "human_days": 102.12,
+    "review_days": 56.34,
+    "rediscover_days": 45.78,
+    "calendar_days": 102.12,
+    "build_cost": 55056.26,
+    "yearly_cost": 8258.44,
+    "total_cost": 79831.58
    },
    "buy": {
     "via": {

@@ -4,9 +4,9 @@
   "url": "https://github.com/geopython/pygeoapi",
   "slug": "geopython-pygeoapi",
   "host": "github.com",
-  "commit": "a7a9a37b257dc062d5f7833c1c9eb577fa2b8ee6",
-  "committed_at": "2026-11-23T03:02:19-05:00",
-  "evaluated_at": "2026-11-23T14:40:29+00:00",
+  "commit": "3a2f601b7107b2aef651aa1c7f6d7017a4451f49",
+  "committed_at": "2026-11-26T16:14:21-05:00",
+  "evaluated_at": "2026-11-30T15:28:44+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -1838,13 +1838,13 @@
    "agent_factor": 0.1,
    "reproduce_pm": 6.66,
    "history": {
-    "commits": 1547,
+    "commits": 1548,
     "fix_commits": 370,
     "authors": 148,
-    "age_months": 105.2,
-    "months_since_last": 0.0
+    "age_months": 105.3,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 15.13,
+   "knowledge_pm": 15.14,
    "rediscover_pm": 0.0,
    "replacement_pm": 6.66,
    "leverage": 0.91,

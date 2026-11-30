@@ -4,20 +4,20 @@
   "url": "https://github.com/charmbracelet/bubbletea",
   "slug": "charmbracelet-bubbletea",
   "host": "github.com",
-  "commit": "585149e50e7c3f1002db5d0fc3912c44bbc6ef92",
-  "committed_at": "2026-11-20T19:01:53+04:00",
-  "evaluated_at": "2026-11-23T14:41:30+00:00",
+  "commit": "61462ec8dab90dc853fcbe9de2c1316db4b1e8dc",
+  "committed_at": "2026-11-30T15:59:43+04:00",
+  "evaluated_at": "2026-11-30T15:29:52+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/charmbracelet/bubbletea",
   "inventory": {
-   "files": 240,
-   "source_files": 38,
-   "source_tokens": 38617,
+   "files": 245,
+   "source_files": 39,
+   "source_tokens": 39902,
    "languages": {
-    "go": 38617
+    "go": 39902
    },
    "git": true
   },
@@ -141,7 +141,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "111 semver tags, latest v2.1.2",
+      "detail": "114 semver tags, latest v1.3.11",
       "path": null,
       "weight": 1
      }
@@ -165,7 +165,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "111 semver tags, latest v2.1.2"
+          "detail": "114 semver tags, latest v1.3.11"
          }
         ],
         "note": ""
@@ -525,11 +525,11 @@
      }
     ],
     "metrics": {
-     "source_files": 38,
-     "source_tokens": 38617,
-     "test_files": 16,
-     "test_tokens": 25254,
-     "test_ratio": 0.65,
+     "source_files": 39,
+     "source_tokens": 39902,
+     "test_files": 19,
+     "test_tokens": 27052,
+     "test_ratio": 0.68,
      "modules": 3,
      "modules_within_budget": 0.67,
      "oversized_files": [
@@ -537,7 +537,7 @@
      ],
      "largest_module": {
       "path": ".",
-      "tokens": 37853
+      "tokens": 39138
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -548,7 +548,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 38617
+      "go": 39902
      }
     },
     "gaps": [
@@ -573,7 +573,7 @@
          },
          {
           "path": "commands_test.go",
-          "detail": "16 test files"
+          "detail": "19 test files"
          }
         ],
         "note": ""
@@ -670,11 +670,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 2.91,
+   "ksloc": 2.98,
    "classic": {
-    "person_months": 7.37,
-    "schedule_months": 5.3,
-    "cost": 82963
+    "person_months": 7.55,
+    "schedule_months": 5.4,
+    "cost": 85029
    },
    "capture": {
     "tests": 1.0,
@@ -683,22 +683,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 0.94,
+   "reproduce_pm": 0.96,
    "history": {
-    "commits": 1826,
+    "commits": 1832,
     "fix_commits": 558,
-    "authors": 194,
-    "age_months": 82.3,
-    "months_since_last": 0.1
+    "authors": 195,
+    "age_months": 82.6,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 20.29,
+   "knowledge_pm": 20.32,
    "rediscover_pm": 1.22,
-   "replacement_pm": 2.15,
+   "replacement_pm": 2.18,
    "leverage": 0.91,
    "obsolescence": 0.95,
-   "value_pm": 1.86,
-   "value_cost": 20973,
-   "knowledge_at_risk": 0.57,
+   "value_pm": 1.88,
+   "value_cost": 21217,
+   "knowledge_at_risk": 0.56,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -711,26 +711,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 25.7368,
+   "make_buy_ratio": 25.8033,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 6741.04,
+   "break_even_price_per_year": 6759.16,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 192308,
-     "input": 4807700,
-     "cached_input": 4086545
+     "output": 201580,
+     "input": 5039500,
+     "cached_input": 4283575
     },
-    "final_tokens": 64102,
-    "model_cost": 7.55,
-    "agent_hours": 2.14,
-    "human_days": 27.06,
-    "review_days": 1.44,
+    "final_tokens": 67193,
+    "model_cost": 7.91,
+    "agent_hours": 2.24,
+    "human_days": 27.13,
+    "review_days": 1.51,
     "rediscover_days": 25.62,
-    "calendar_days": 27.06,
-    "build_cost": 14510.8,
-    "yearly_cost": 2176.62,
-    "total_cost": 21040.66
+    "calendar_days": 27.13,
+    "build_cost": 14548.27,
+    "yearly_cost": 2182.24,
+    "total_cost": 21095.0
    },
    "buy": {
     "via": {

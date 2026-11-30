@@ -4,9 +4,9 @@
   "url": "https://github.com/axios/axios",
   "slug": "axios-axios",
   "host": "github.com",
-  "commit": "9f0f4ddfe72b4c06afafe1a658e6ee53d35b5760",
-  "committed_at": "2026-11-18T07:08:24+02:00",
-  "evaluated_at": "2026-11-23T14:40:34+00:00",
+  "commit": "a1383048173f3f790a3ec5d35dccad653b241bd4",
+  "committed_at": "2026-11-28T20:57:32+02:00",
+  "evaluated_at": "2026-11-30T15:28:45+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -1025,19 +1025,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 2.68,
    "history": {
-    "commits": 2082,
+    "commits": 2089,
     "fix_commits": 520,
-    "authors": 710,
-    "age_months": 147.0,
-    "months_since_last": 0.2
+    "authors": 715,
+    "age_months": 147.3,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 20.81,
+   "knowledge_pm": 20.84,
    "rediscover_pm": 1.25,
-   "replacement_pm": 3.92,
+   "replacement_pm": 3.93,
    "leverage": 0.92,
    "obsolescence": 0.95,
    "value_pm": 3.42,
-   "value_cost": 38474,
+   "value_cost": 38495,
    "knowledge_at_risk": 0.32,
    "assumptions": {
     "salary": 56286,

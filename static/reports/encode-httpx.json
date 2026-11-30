@@ -4,9 +4,9 @@
   "url": "https://github.com/encode/httpx",
   "slug": "encode-httpx",
   "host": "github.com",
-  "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
-  "committed_at": "2026-11-16T19:43:14Z",
-  "evaluated_at": "2026-11-23T14:40:21+00:00",
+  "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "committed_at": "2026-11-26T15:49:11Z",
+  "evaluated_at": "2026-11-30T15:28:32+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 125,
    "source_files": 23,
-   "source_tokens": 71078,
+   "source_tokens": 71079,
    "languages": {
-    "python": 71078
+    "python": 71079
    },
    "git": true
   },
@@ -205,7 +205,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "88 semver tags, latest 0.28.1",
+      "detail": "89 semver tags, latest 0.29.0",
       "path": null,
       "weight": 1
      },
@@ -245,7 +245,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "88 semver tags, latest 0.28.1"
+          "detail": "89 semver tags, latest 0.29.0"
          }
         ],
         "note": ""
@@ -852,7 +852,7 @@
     ],
     "metrics": {
      "source_files": 23,
-     "source_tokens": 71078,
+     "source_tokens": 71079,
      "test_files": 37,
      "test_tokens": 71332,
      "test_ratio": 1.0,
@@ -863,7 +863,7 @@
      ],
      "largest_module": {
       "path": "httpx",
-      "tokens": 63995
+      "tokens": 63996
      },
      "typed_ratio": 1.0,
      "python_functions": 446,
@@ -874,7 +874,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "python": 71078
+      "python": 71079
      }
     },
     "gaps": [
@@ -991,13 +991,13 @@
    "agent_factor": 0.1,
    "reproduce_pm": 1.83,
    "history": {
-    "commits": 1486,
-    "fix_commits": 146,
-    "authors": 260,
-    "age_months": 91.4,
-    "months_since_last": 0.2
+    "commits": 1488,
+    "fix_commits": 147,
+    "authors": 261,
+    "age_months": 91.8,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 10.35,
+   "knowledge_pm": 10.38,
    "rediscover_pm": 0.0,
    "replacement_pm": 1.83,
    "leverage": 0.98,
@@ -1017,26 +1017,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 62.4829,
+   "make_buy_ratio": 62.4833,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 734.1,
+   "break_even_price_per_year": 734.11,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 427230,
-     "input": 10680750,
-     "cached_input": 9078637
+     "output": 427233,
+     "input": 10680825,
+     "cached_input": 9078701
     },
-    "final_tokens": 142410,
+    "final_tokens": 142411,
     "model_cost": 16.77,
     "agent_hours": 4.75,
     "human_days": 2.85,
     "review_days": 2.85,
     "rediscover_days": 0.0,
     "calendar_days": 2.85,
-    "build_cost": 1543.54,
+    "build_cost": 1543.55,
     "yearly_cost": 231.53,
-    "total_cost": 2238.13
+    "total_cost": 2238.15
    },
    "buy": {
     "via": {

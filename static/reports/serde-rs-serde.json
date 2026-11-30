@@ -4,9 +4,9 @@
   "url": "https://github.com/serde-rs/serde",
   "slug": "serde-rs-serde",
   "host": "github.com",
-  "commit": "5dfc8b0089fb17aa43bf51182ab36cffee453a3c",
-  "committed_at": "2026-11-22T19:48:14-08:00",
-  "evaluated_at": "2026-11-23T14:42:10+00:00",
+  "commit": "5be4690236e16d8a16d80f76703e59091ac3be2e",
+  "committed_at": "2026-11-24T07:10:57Z",
+  "evaluated_at": "2026-11-30T15:30:33+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 359,
    "source_files": 58,
-   "source_tokens": 214007,
+   "source_tokens": 213988,
    "languages": {
-    "rust": 214007
+    "rust": 213988
    },
    "git": true
   },
@@ -634,7 +634,7 @@
     ],
     "metrics": {
      "source_files": 58,
-     "source_tokens": 214007,
+     "source_tokens": 213988,
      "test_files": 150,
      "test_tokens": 97493,
      "test_ratio": 0.46,
@@ -661,7 +661,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 214007
+      "rust": 213988
      }
     },
     "gaps": [
@@ -774,19 +774,19 @@
    "agent_factor": 0.21,
    "reproduce_pm": 10.77,
    "history": {
-    "commits": 3547,
+    "commits": 3548,
     "fix_commits": 376,
-    "authors": 216,
-    "age_months": 150.2,
-    "months_since_last": 0.0
+    "authors": 217,
+    "age_months": 150.3,
+    "months_since_last": 0.2
    },
    "knowledge_pm": 25.26,
-   "rediscover_pm": 6.31,
+   "rediscover_pm": 6.32,
    "replacement_pm": 17.08,
    "leverage": 0.93,
    "obsolescence": 0.95,
    "value_pm": 15.07,
-   "value_cost": 169638,
+   "value_cost": 169651,
    "knowledge_at_risk": 0.37,
    "assumptions": {
     "salary": 56286,
@@ -800,26 +800,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 134.1672,
+   "make_buy_ratio": 134.3649,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 36538.4,
+   "break_even_price_per_year": 36592.66,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 950550,
-     "input": 23763750,
-     "cached_input": 20199187
+     "output": 950492,
+     "input": 23762300,
+     "cached_input": 20197955
     },
-    "final_tokens": 316850,
+    "final_tokens": 316830,
     "model_cost": 37.31,
     "agent_hours": 10.56,
-    "human_days": 142.02,
-    "review_days": 9.51,
-    "rediscover_days": 132.51,
-    "calendar_days": 142.02,
-    "build_cost": 76164.38,
-    "yearly_cost": 11424.66,
-    "total_cost": 110438.35
+    "human_days": 142.22,
+    "review_days": 9.5,
+    "rediscover_days": 132.72,
+    "calendar_days": 142.22,
+    "build_cost": 76276.64,
+    "yearly_cost": 11441.5,
+    "total_cost": 110601.12
    },
    "buy": {
     "via": {

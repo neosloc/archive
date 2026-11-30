@@ -4,20 +4,20 @@
   "url": "https://github.com/Leaflet/Leaflet",
   "slug": "leaflet-leaflet",
   "host": "github.com",
-  "commit": "6d5b3bea118afe0f158c16688abc117b2627848a",
-  "committed_at": "2026-11-22T21:09:20+02:00",
-  "evaluated_at": "2026-11-23T14:40:48+00:00",
+  "commit": "2ffcca678c465334106089f31c8710292a158191",
+  "committed_at": "2026-11-30T14:38:02+02:00",
+  "evaluated_at": "2026-11-30T15:28:59+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/Leaflet/Leaflet",
   "inventory": {
-   "files": 890,
+   "files": 892,
    "source_files": 77,
-   "source_tokens": 165588,
+   "source_tokens": 165676,
    "languages": {
-    "javascript": 159041,
+    "javascript": 159129,
     "typescript": 6547
    },
    "git": true
@@ -584,9 +584,9 @@
     ],
     "metrics": {
      "source_files": 77,
-     "source_tokens": 165588,
+     "source_tokens": 165676,
      "test_files": 61,
-     "test_tokens": 161101,
+     "test_tokens": 161355,
      "test_ratio": 0.97,
      "modules": 16,
      "modules_within_budget": 1.0,
@@ -633,7 +633,7 @@
       "src/map/handler/TapHoldHandler.js"
      ],
      "languages": {
-      "javascript": 159041,
+      "javascript": 159129,
       "typescript": 6547
      }
     },
@@ -740,7 +740,7 @@
    "classic": {
     "person_months": 34.93,
     "schedule_months": 9.6,
-    "cost": 393159
+    "cost": 393191
    },
    "capture": {
     "tests": 1.0,
@@ -751,19 +751,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 4.44,
    "history": {
-    "commits": 7104,
-    "fix_commits": 1583,
-    "authors": 1083,
-    "age_months": 194.7,
+    "commits": 7111,
+    "fix_commits": 1584,
+    "authors": 1087,
+    "age_months": 194.9,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 67.18,
+   "knowledge_pm": 67.23,
    "rediscover_pm": 4.03,
    "replacement_pm": 8.47,
    "leverage": 0.91,
    "obsolescence": 0.95,
-   "value_pm": 7.32,
-   "value_cost": 82457,
+   "value_pm": 7.33,
+   "value_cost": 82493,
    "knowledge_at_risk": 0.48,
    "assumptions": {
     "salary": 56286,
@@ -777,26 +777,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 166.3455,
+   "make_buy_ratio": 166.3595,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23703.79,
+   "break_even_price_per_year": 23705.8,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 983047,
-     "input": 24576175,
-     "cached_input": 20889748
+     "output": 984075,
+     "input": 24601875,
+     "cached_input": 20911593
     },
-    "final_tokens": 327682,
-    "model_cost": 38.58,
-    "agent_hours": 10.92,
-    "human_days": 91.97,
-    "review_days": 7.34,
+    "final_tokens": 328025,
+    "model_cost": 38.62,
+    "agent_hours": 10.93,
+    "human_days": 91.98,
+    "review_days": 7.35,
     "rediscover_days": 84.63,
-    "calendar_days": 91.97,
-    "build_cost": 49338.93,
-    "yearly_cost": 7400.84,
-    "total_cost": 71541.45
+    "calendar_days": 91.98,
+    "build_cost": 49343.08,
+    "yearly_cost": 7401.46,
+    "total_cost": 71547.47
    },
    "buy": {
     "via": {

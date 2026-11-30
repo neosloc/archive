@@ -4,9 +4,9 @@
   "url": "https://github.com/clap-rs/clap",
   "slug": "clap-rs-clap",
   "host": "github.com",
-  "commit": "487474f013d3e0cbffc911934575f7ebcc72a6d4",
-  "committed_at": "2026-11-19T19:40:48-06:00",
-  "evaluated_at": "2026-11-23T14:42:04+00:00",
+  "commit": "f733b73a1ca3d815aa76681b96838adfab16f6a1",
+  "committed_at": "2026-11-26T14:53:17-06:00",
+  "evaluated_at": "2026-11-30T15:30:26+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 643,
    "source_files": 123,
-   "source_tokens": 357882,
+   "source_tokens": 357872,
    "languages": {
-    "rust": 357625,
+    "rust": 357615,
     "python": 257
    },
    "git": true
@@ -287,7 +287,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "372 semver tags, latest v4.6.9",
+      "detail": "373 semver tags, latest v4.6.10",
       "path": null,
       "weight": 1
      },
@@ -327,7 +327,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "372 semver tags, latest v4.6.9"
+          "detail": "373 semver tags, latest v4.6.10"
          }
         ],
         "note": ""
@@ -780,9 +780,9 @@
     ],
     "metrics": {
      "source_files": 123,
-     "source_tokens": 357882,
+     "source_tokens": 357872,
      "test_files": 142,
-     "test_tokens": 257340,
+     "test_tokens": 257445,
      "test_ratio": 0.72,
      "modules": 27,
      "modules_within_budget": 0.96,
@@ -807,7 +807,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 357625,
+      "rust": 357615,
       "python": 257
      }
     },
@@ -936,9 +936,9 @@
   "value": {
    "ksloc": 23.99,
    "classic": {
-    "person_months": 67.5,
+    "person_months": 67.49,
     "schedule_months": 12.4,
-    "cost": 759821
+    "cost": 759755
    },
    "capture": {
     "tests": 1.0,
@@ -949,19 +949,19 @@
    "agent_factor": 0.1,
    "reproduce_pm": 6.75,
    "history": {
-    "commits": 6966,
-    "fix_commits": 1833,
-    "authors": 628,
-    "age_months": 140.8,
-    "months_since_last": 0.1
+    "commits": 6971,
+    "fix_commits": 1834,
+    "authors": 631,
+    "age_months": 140.9,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 71.49,
+   "knowledge_pm": 71.53,
    "rediscover_pm": 0.0,
    "replacement_pm": 6.75,
    "leverage": 0.98,
    "obsolescence": 0.95,
    "value_pm": 6.3,
-   "value_cost": 70894,
+   "value_cost": 70888,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -975,26 +975,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 269.9309,
+   "make_buy_ratio": 269.9726,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 3211.03,
+   "break_even_price_per_year": 3211.52,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1845666,
-     "input": 46141650,
-     "cached_input": 39220402
+     "output": 1845951,
+     "input": 46148775,
+     "cached_input": 39226458
     },
-    "final_tokens": 615222,
-    "model_cost": 72.44,
+    "final_tokens": 615317,
+    "model_cost": 72.45,
     "agent_hours": 20.51,
-    "human_days": 12.3,
-    "review_days": 12.3,
+    "human_days": 12.31,
+    "review_days": 12.31,
     "rediscover_days": 0.0,
-    "calendar_days": 12.3,
-    "build_cost": 6668.21,
-    "yearly_cost": 1000.23,
-    "total_cost": 9668.9
+    "calendar_days": 12.31,
+    "build_cost": 6669.24,
+    "yearly_cost": 1000.39,
+    "total_cost": 9670.39
    },
    "buy": {
     "via": {

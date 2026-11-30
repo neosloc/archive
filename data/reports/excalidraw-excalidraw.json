@@ -4,21 +4,21 @@
   "url": "https://github.com/excalidraw/excalidraw",
   "slug": "excalidraw-excalidraw",
   "host": "github.com",
-  "commit": "9c2e462ec23e54c4cf0493328840d6a27191c674",
-  "committed_at": "2026-11-21T19:23:03+01:00",
-  "evaluated_at": "2026-11-23T14:41:24+00:00",
+  "commit": "a0d99e7191a5a0c6c08268c7a3742a36bb5c0fe6",
+  "committed_at": "2026-11-28T22:41:26+01:00",
+  "evaluated_at": "2026-11-30T15:29:54+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/excalidraw/excalidraw",
   "inventory": {
-   "files": 1341,
-   "source_files": 549,
-   "source_tokens": 1170181,
+   "files": 1351,
+   "source_files": 550,
+   "source_tokens": 1174822,
    "languages": {
-    "typescript": 1138130,
-    "javascript": 32051
+    "typescript": 1141928,
+    "javascript": 32894
    },
    "git": true
   },
@@ -928,6 +928,10 @@
           "detail": "7 matches"
          },
          {
+          "path": ".github/assets/banner/render.mjs",
+          "detail": "1 match"
+         },
+         {
           "path": "dev-docs/docusaurus.config.js",
           "detail": "1 match"
          },
@@ -1271,12 +1275,12 @@
      }
     ],
     "metrics": {
-     "source_files": 549,
-     "source_tokens": 1170181,
-     "test_files": 166,
-     "test_tokens": 598168,
-     "test_ratio": 0.51,
-     "modules": 80,
+     "source_files": 550,
+     "source_tokens": 1174822,
+     "test_files": 167,
+     "test_tokens": 606858,
+     "test_ratio": 0.52,
+     "modules": 81,
      "modules_within_budget": 0.91,
      "oversized_files": [
       "packages/excalidraw/components/App.tsx",
@@ -1289,15 +1293,15 @@
       "packages/excalidraw/actions/actionProperties.tsx",
       "packages/element/src/elbowArrow.ts",
       "packages/element/src/bucketFill.ts",
-      "packages/excalidraw/renderer/interactiveScene.ts",
       "packages/excalidraw/types.ts",
+      "packages/excalidraw/renderer/interactiveScene.ts",
       "packages/excalidraw/components/App.selectionTool.ts",
       "packages/element/src/bounds.ts",
       "packages/excalidraw/wysiwyg/textWysiwyg.tsx"
      ],
      "largest_module": {
       "path": "packages/excalidraw/components",
-      "tokens": 288374
+      "tokens": 291012
      },
      "typed_ratio": 0.97,
      "python_functions": 0,
@@ -1502,8 +1506,8 @@
       "packages/excalidraw/wysiwyg/textWysiwyg.tsx"
      ],
      "languages": {
-      "typescript": 1138130,
-      "javascript": 32051
+      "typescript": 1141928,
+      "javascript": 32894
      }
     },
     "gaps": [
@@ -1528,7 +1532,7 @@
          },
          {
           "path": "excalidraw-app/tests/LanguageList.test.tsx",
-          "detail": "166 test files"
+          "detail": "167 test files"
          }
         ],
         "note": ""
@@ -1623,13 +1627,13 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 50.9,
+   "retrofit_person_days": 51.0,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 2.2,
     "events": 4.3,
     "identity": 8.7,
-    "ergonomics": 9.7,
+    "ergonomics": 9.8,
     "embeddability": 0.0,
     "extensibility": 13.0,
     "observability": 4.3,
@@ -1638,18 +1642,18 @@
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 2.16,
+    "size_factor": 2.17,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 126.63,
+   "ksloc": 126.98,
    "classic": {
-    "person_months": 387.16,
+    "person_months": 388.26,
     "schedule_months": 24.1,
-    "cost": 4358287
+    "cost": 4370756
    },
    "capture": {
     "tests": 1.0,
@@ -1658,21 +1662,21 @@
     "capture": 0.78
    },
    "agent_factor": 0.2,
-   "reproduce_pm": 77.04,
+   "reproduce_pm": 77.26,
    "history": {
-    "commits": 4128,
-    "fix_commits": 1305,
+    "commits": 4136,
+    "fix_commits": 1309,
     "authors": 402,
-    "age_months": 82.6,
+    "age_months": 82.9,
     "months_since_last": 0.1
    },
-   "knowledge_pm": 46.74,
-   "rediscover_pm": 10.28,
-   "replacement_pm": 87.33,
+   "knowledge_pm": 46.86,
+   "rediscover_pm": 10.31,
+   "replacement_pm": 87.57,
    "leverage": 0.96,
    "obsolescence": 0.95,
-   "value_pm": 79.5,
-   "value_cost": 894989,
+   "value_pm": 79.73,
+   "value_cost": 897519,
    "knowledge_at_risk": 0.12,
    "assumptions": {
     "salary": 56286,
@@ -1686,26 +1690,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 497.2166,
+   "make_buy_ratio": 499.1091,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 69281.9,
+   "break_even_price_per_year": 69546.12,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 5382278,
-     "input": 134556950,
-     "cached_input": 114373407
+     "output": 5422578,
+     "input": 135564450,
+     "cached_input": 115229782
     },
-    "final_tokens": 1794092,
-    "model_cost": 211.25,
-    "agent_hours": 59.8,
-    "human_days": 267.55,
-    "review_days": 51.67,
-    "rediscover_days": 215.88,
-    "calendar_days": 267.55,
-    "build_cost": 143630.73,
-    "yearly_cost": 21544.61,
-    "total_cost": 208264.56
+    "final_tokens": 1807526,
+    "model_cost": 212.84,
+    "agent_hours": 60.25,
+    "human_days": 268.57,
+    "review_days": 52.06,
+    "rediscover_days": 216.51,
+    "calendar_days": 268.57,
+    "build_cost": 144177.4,
+    "yearly_cost": 21626.61,
+    "total_cost": 209057.24
    },
    "buy": {
     "via": {

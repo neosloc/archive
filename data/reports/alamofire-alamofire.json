@@ -4,9 +4,9 @@
   "url": "https://github.com/Alamofire/Alamofire",
   "slug": "alamofire-alamofire",
   "host": "github.com",
-  "commit": "dea4bab91767a971d6e112bc955c6a82295589b7",
-  "committed_at": "2026-11-13T22:41:37-05:00",
-  "evaluated_at": "2026-11-16T12:48:52+00:00",
+  "commit": "d0c82bba2866cf4e62da6e7f49c2b7f0f050c9ca",
+  "committed_at": "2026-11-27T08:14:43-05:00",
+  "evaluated_at": "2026-11-30T15:30:41+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 571,
    "source_files": 56,
-   "source_tokens": 210768,
+   "source_tokens": 210767,
    "languages": {
-    "swift": 210768
+    "swift": 210767
    },
    "git": true
   },
@@ -799,7 +799,7 @@
     ],
     "metrics": {
      "source_files": 56,
-     "source_tokens": 210768,
+     "source_tokens": 210767,
      "test_files": 45,
      "test_tokens": 243493,
      "test_ratio": 1.16,
@@ -813,7 +813,7 @@
      ],
      "largest_module": {
       "path": "Source/Core",
-      "tokens": 99062
+      "tokens": 99061
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -824,7 +824,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 210768
+      "swift": 210767
      }
     },
     "gaps": [
@@ -937,13 +937,13 @@
    "agent_factor": 0.1,
    "reproduce_pm": 2.61,
    "history": {
-    "commits": 1530,
-    "fix_commits": 266,
-    "authors": 294,
-    "age_months": 147.5,
+    "commits": 1532,
+    "fix_commits": 267,
+    "authors": 295,
+    "age_months": 147.9,
     "months_since_last": 0.1
    },
-   "knowledge_pm": 12.97,
+   "knowledge_pm": 13.0,
    "rediscover_pm": 0.0,
    "replacement_pm": 2.61,
    "leverage": 1.0,
@@ -963,26 +963,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 336.1503,
+   "make_buy_ratio": 336.1496,
    "horizon_years": 3.0,
    "break_even_price_per_year": 2372.66,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1362783,
-     "input": 34069575,
-     "cached_input": 28959138
+     "output": 1362780,
+     "input": 34069500,
+     "cached_input": 28959075
     },
-    "final_tokens": 454261,
+    "final_tokens": 454260,
     "model_cost": 53.49,
     "agent_hours": 15.14,
     "human_days": 9.09,
     "review_days": 9.09,
     "rediscover_days": 0.0,
     "calendar_days": 9.09,
-    "build_cost": 4923.6,
+    "build_cost": 4923.59,
     "yearly_cost": 738.54,
-    "total_cost": 7139.22
+    "total_cost": 7139.2
    },
    "buy": {
     "via": {

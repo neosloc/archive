@@ -4,9 +4,9 @@
   "url": "https://github.com/caddyserver/caddy",
   "slug": "caddyserver-caddy",
   "host": "github.com",
-  "commit": "edcdfa0ed88f7dcc1c53720d25218fde9d63eb1e",
-  "committed_at": "2026-11-19T17:04:44+10:00",
-  "evaluated_at": "2026-11-23T14:41:43+00:00",
+  "commit": "679806f92d49e5b494200f2e90a93f228203a418",
+  "committed_at": "2026-11-24T07:49:19Z",
+  "evaluated_at": "2026-11-30T15:29:50+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -2569,19 +2569,19 @@
    "agent_factor": 0.23,
    "reproduce_pm": 33.59,
    "history": {
-    "commits": 2875,
-    "fix_commits": 577,
-    "authors": 508,
-    "age_months": 91.8,
-    "months_since_last": 0.1
+    "commits": 2876,
+    "fix_commits": 578,
+    "authors": 509,
+    "age_months": 92.0,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 25.91,
+   "knowledge_pm": 25.94,
    "rediscover_pm": 7.26,
-   "replacement_pm": 40.84,
+   "replacement_pm": 40.85,
    "leverage": 0.94,
    "obsolescence": 0.95,
    "value_pm": 36.65,
-   "value_cost": 412529,
+   "value_cost": 412600,
    "knowledge_at_risk": 0.18,
    "assumptions": {
     "salary": 56286,

@@ -4,20 +4,20 @@
   "url": "https://github.com/rxhanson/Rectangle",
   "slug": "rxhanson-rectangle",
   "host": "github.com",
-  "commit": "adbc8a0560367a6c0a56b2e8ae6f39a24740ab14",
-  "committed_at": "2026-11-20T16:08:54-05:00",
-  "evaluated_at": "2026-11-23T14:42:19+00:00",
+  "commit": "634b790c16c004e5a6bb9dc26424a486bed05fd3",
+  "committed_at": "2026-11-29T16:30:12-05:00",
+  "evaluated_at": "2026-11-30T15:30:43+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/rxhanson/Rectangle",
   "inventory": {
-   "files": 498,
-   "source_files": 220,
-   "source_tokens": 329026,
+   "files": 501,
+   "source_files": 222,
+   "source_tokens": 331489,
    "languages": {
-    "swift": 328974,
+    "swift": 331437,
     "c": 52
    },
    "git": true
@@ -531,11 +531,11 @@
      }
     ],
     "metrics": {
-     "source_files": 220,
-     "source_tokens": 329026,
-     "test_files": 20,
-     "test_tokens": 173186,
-     "test_ratio": 0.53,
+     "source_files": 222,
+     "source_tokens": 331489,
+     "test_files": 21,
+     "test_tokens": 179233,
+     "test_ratio": 0.54,
      "modules": 20,
      "modules_within_budget": 0.85,
      "oversized_files": [
@@ -557,7 +557,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 328974,
+      "swift": 331437,
       "c": 52
      }
     },
@@ -583,7 +583,7 @@
          },
          {
           "path": "RectangleTests/BandTilingTests.swift",
-          "detail": "20 test files"
+          "detail": "21 test files"
          }
         ],
         "note": ""
@@ -627,13 +627,13 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 46.9,
+   "retrofit_person_days": 47.1,
    "retrofit_by_dimension": {
-    "interface": 11.0,
+    "interface": 11.1,
     "stability": 3.7,
     "ergonomics": 8.3,
     "embeddability": 0.0,
-    "extensibility": 11.0,
+    "extensibility": 11.1,
     "observability": 3.7,
     "legibility": 9.2
    },
@@ -647,11 +647,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 24.15,
+   "ksloc": 24.34,
    "classic": {
-    "person_months": 67.98,
-    "schedule_months": 12.4,
-    "cost": 765209
+    "person_months": 68.54,
+    "schedule_months": 12.5,
+    "cost": 771531
    },
    "capture": {
     "tests": 1.0,
@@ -660,21 +660,21 @@
     "capture": 0.64
    },
    "agent_factor": 0.26,
-   "reproduce_pm": 17.81,
+   "reproduce_pm": 17.96,
    "history": {
-    "commits": 1279,
+    "commits": 1280,
     "fix_commits": 177,
     "authors": 214,
-    "age_months": 89.0,
-    "months_since_last": 0.1
+    "age_months": 89.3,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 9.93,
+   "knowledge_pm": 9.94,
    "rediscover_pm": 3.58,
-   "replacement_pm": 21.39,
+   "replacement_pm": 21.53,
    "leverage": 0.89,
    "obsolescence": 0.9,
-   "value_pm": 17.19,
-   "value_cost": 193458,
+   "value_pm": 17.3,
+   "value_cost": 194805,
    "knowledge_at_risk": 0.17,
    "assumptions": {
     "salary": 56286,
@@ -688,26 +688,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 89.0081,
+   "make_buy_ratio": 89.2931,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23818.61,
+   "break_even_price_per_year": 23895.73,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1542170,
-     "input": 38554250,
-     "cached_input": 32771112
+     "output": 1567966,
+     "input": 39199150,
+     "cached_input": 33319277
     },
-    "final_tokens": 514056,
-    "model_cost": 60.53,
-    "agent_hours": 17.14,
-    "human_days": 92.86,
-    "review_days": 17.68,
+    "final_tokens": 522655,
+    "model_cost": 61.54,
+    "agent_hours": 17.42,
+    "human_days": 93.16,
+    "review_days": 17.98,
     "rediscover_days": 75.18,
-    "calendar_days": 92.86,
-    "build_cost": 49839.82,
-    "yearly_cost": 7475.97,
-    "total_cost": 72267.74
+    "calendar_days": 93.16,
+    "build_cost": 49999.39,
+    "yearly_cost": 7499.91,
+    "total_cost": 72499.12
    },
    "buy": {
     "via": {

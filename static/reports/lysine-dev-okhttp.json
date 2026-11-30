@@ -4,16 +4,16 @@
   "url": "https://github.com/lysine-dev/okhttp",
   "slug": "lysine-dev-okhttp",
   "host": "github.com",
-  "commit": "ee0a7ea1b14d2ea924055d291a22c2a3a7ac97cc",
-  "committed_at": "2026-11-23T08:44:40Z",
-  "evaluated_at": "2026-11-23T14:42:28+00:00",
+  "commit": "e563c406d38759614fc7095331d87934c9f69eba",
+  "committed_at": "2026-11-30T00:50:00-05:00",
+  "evaluated_at": "2026-11-30T15:30:57+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/lysine-dev/okhttp",
   "inventory": {
-   "files": 844,
+   "files": 845,
    "source_files": 359,
    "source_tokens": 481073,
    "languages": {
@@ -388,19 +388,19 @@
    "agent_factor": 0.21,
    "reproduce_pm": 23.44,
    "history": {
-    "commits": 4659,
+    "commits": 4669,
     "fix_commits": 515,
     "authors": 378,
-    "age_months": 186.0,
+    "age_months": 186.2,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 33.59,
-   "rediscover_pm": 8.4,
-   "replacement_pm": 31.84,
+   "knowledge_pm": 33.64,
+   "rediscover_pm": 8.41,
+   "replacement_pm": 31.85,
    "leverage": 0.83,
    "obsolescence": 0.95,
-   "value_pm": 25.21,
-   "value_cost": 283766,
+   "value_pm": 25.22,
+   "value_cost": 283877,
    "knowledge_at_risk": 0.26,
    "assumptions": {
     "salary": 56286,
@@ -414,9 +414,9 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 42.4647,
+   "make_buy_ratio": 42.5071,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 53239.05,
+   "break_even_price_per_year": 53293.46,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
@@ -427,13 +427,13 @@
     "final_tokens": 1126441,
     "model_cost": 132.64,
     "agent_hours": 37.55,
-    "human_days": 210.19,
+    "human_days": 210.4,
     "review_days": 33.79,
-    "rediscover_days": 176.4,
-    "calendar_days": 210.19,
-    "build_cost": 112806.23,
-    "yearly_cost": 16920.93,
-    "total_cost": 163569.04
+    "rediscover_days": 176.61,
+    "calendar_days": 210.4,
+    "build_cost": 112918.8,
+    "yearly_cost": 16937.82,
+    "total_cost": 163732.26
    },
    "buy": {
     "via": {

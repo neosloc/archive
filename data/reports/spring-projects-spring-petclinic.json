@@ -4,20 +4,20 @@
   "url": "https://github.com/spring-projects/spring-petclinic",
   "slug": "spring-projects-spring-petclinic",
   "host": "github.com",
-  "commit": "500158f732419217507c7656904b8e6aa1bcc0d6",
-  "committed_at": "2026-09-29T16:37:54+01:00",
-  "evaluated_at": "2026-10-07T14:29:38+00:00",
+  "commit": "6b2ad3e46f086bcafdb102314a605e837f582e1e",
+  "committed_at": "2026-11-28T17:35:39Z",
+  "evaluated_at": "2026-11-30T15:30:49+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/spring-projects/spring-petclinic",
   "inventory": {
-   "files": 132,
+   "files": 134,
    "source_files": 30,
-   "source_tokens": 14954,
+   "source_tokens": 15282,
    "languages": {
-    "java": 14954
+    "java": 15282
    },
    "git": true
   },
@@ -659,10 +659,10 @@
     ],
     "metrics": {
      "source_files": 30,
-     "source_tokens": 14954,
+     "source_tokens": 15282,
      "test_files": 20,
-     "test_tokens": 20331,
-     "test_ratio": 1.36,
+     "test_tokens": 20118,
+     "test_ratio": 1.32,
      "modules": 5,
      "modules_within_budget": 1.0,
      "oversized_files": [],
@@ -679,7 +679,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "java": 14954
+      "java": 15282
      }
     },
     "gaps": [
@@ -725,7 +725,7 @@
         "evidence": [
          {
           "path": "src/test/java/org/springframework/samples/petclinic/MySqlIntegrationTests.java",
-          "detail": "test ratio 1.36, 100% typed, modules fit"
+          "detail": "test ratio 1.32, 100% typed, modules fit"
          }
         ],
         "note": ""
@@ -772,11 +772,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 0.92,
+   "ksloc": 0.93,
    "classic": {
-    "person_months": 2.2,
+    "person_months": 2.23,
     "schedule_months": 3.4,
-    "cost": 24781
+    "cost": 25120
    },
    "capture": {
     "tests": 1.0,
@@ -787,19 +787,19 @@
    "agent_factor": 0.19,
    "reproduce_pm": 0.41,
    "history": {
-    "commits": 962,
-    "fix_commits": 120,
-    "authors": 167,
-    "age_months": 164.6,
-    "months_since_last": 0.3
+    "commits": 965,
+    "fix_commits": 121,
+    "authors": 168,
+    "age_months": 166.6,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 7.21,
-   "rediscover_pm": 1.37,
-   "replacement_pm": 1.78,
+   "knowledge_pm": 7.25,
+   "rediscover_pm": 1.38,
+   "replacement_pm": 1.79,
    "leverage": 0.82,
    "obsolescence": 0.9,
-   "value_pm": 1.32,
-   "value_cost": 14863,
+   "value_pm": 1.33,
+   "value_cost": 14966,
    "knowledge_at_risk": 0.77,
    "assumptions": {
     "salary": 56286,
@@ -813,26 +813,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 17.2302,
+   "make_buy_ratio": 17.3538,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 7262.89,
+   "break_even_price_per_year": 7318.18,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 106707,
-     "input": 2667675,
-     "cached_input": 2267523
+     "output": 107071,
+     "input": 2676775,
+     "cached_input": 2275258
     },
-    "final_tokens": 35569,
-    "model_cost": 4.19,
+    "final_tokens": 35690,
+    "model_cost": 4.2,
     "agent_hours": 1.19,
-    "human_days": 29.75,
-    "review_days": 0.98,
-    "rediscover_days": 28.77,
-    "calendar_days": 29.75,
-    "build_cost": 15952.52,
-    "yearly_cost": 2392.88,
-    "total_cost": 23131.15
+    "human_days": 29.97,
+    "review_days": 0.99,
+    "rediscover_days": 28.98,
+    "calendar_days": 29.97,
+    "build_cost": 16066.9,
+    "yearly_cost": 2410.03,
+    "total_cost": 23297.0
    },
    "buy": {
     "via": {

@@ -1,7 +1,7 @@
 {
  "title": "BurntSushi/ripgrep",
  "slug": "burntsushi-ripgrep",
- "date": "2026-11-23T14:42:06+00:00",
+ "date": "2026-11-30T15:30:24+00:00",
  "repo_url": "https://github.com/BurntSushi/ripgrep",
  "index": 2.43,
  "assessed": 7,
@@ -10,15 +10,15 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 6402.3263,
+ "make_buy_ratio": 6410.8651,
  "languages": [
   "rust",
   "shell",
   "ruby",
   "lua"
  ],
- "cocomo_cost": 1160495,
- "cocomo_pm": 103.09,
- "value_cost": 392571,
- "value_pm": 34.87
+ "cocomo_cost": 1160698,
+ "cocomo_pm": 103.11,
+ "value_cost": 392733,
+ "value_pm": 34.89
 }

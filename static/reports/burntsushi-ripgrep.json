@@ -4,9 +4,9 @@
   "url": "https://github.com/BurntSushi/ripgrep",
   "slug": "burntsushi-ripgrep",
   "host": "github.com",
-  "commit": "4a51093f78bfbef86d89275f4916fd6b6039fe9e",
-  "committed_at": "2026-11-22T18:03:56-05:00",
-  "evaluated_at": "2026-11-23T14:42:06+00:00",
+  "commit": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+  "committed_at": "2026-11-24T09:57:01-05:00",
+  "evaluated_at": "2026-11-30T15:30:24+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 230,
    "source_files": 89,
-   "source_tokens": 438869,
+   "source_tokens": 439101,
    "languages": {
-    "rust": 437767,
+    "rust": 437999,
     "shell": 853,
     "ruby": 201,
     "lua": 48
@@ -1119,9 +1119,9 @@
     ],
     "metrics": {
      "source_files": 89,
-     "source_tokens": 438869,
+     "source_tokens": 439101,
      "test_files": 17,
-     "test_tokens": 58027,
+     "test_tokens": 58246,
      "test_ratio": 0.13,
      "modules": 21,
      "modules_within_budget": 0.86,
@@ -1148,7 +1148,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 437767,
+      "rust": 437999,
       "shell": 853,
       "ruby": 201,
       "lua": 48
@@ -1237,31 +1237,31 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 17.8,
+   "retrofit_person_days": 18.0,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.0,
     "ergonomics": 2.0,
     "embeddability": 0.0,
-    "extensibility": 7.9,
-    "observability": 2.6,
+    "extensibility": 8.0,
+    "observability": 2.7,
     "legibility": 5.3
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.32,
+    "size_factor": 1.33,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 35.91,
+   "ksloc": 35.92,
    "classic": {
-    "person_months": 103.09,
+    "person_months": 103.11,
     "schedule_months": 14.6,
-    "cost": 1160495
+    "cost": 1160698
    },
    "capture": {
     "tests": 0.26,
@@ -1272,19 +1272,19 @@
    "agent_factor": 0.27,
    "reproduce_pm": 27.94,
    "history": {
-    "commits": 2318,
-    "fix_commits": 329,
-    "authors": 555,
-    "age_months": 128.8,
-    "months_since_last": 0.0
+    "commits": 2319,
+    "fix_commits": 330,
+    "authors": 556,
+    "age_months": 128.9,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 18.17,
-   "rediscover_pm": 6.9,
-   "replacement_pm": 34.84,
+   "knowledge_pm": 18.2,
+   "rediscover_pm": 6.91,
+   "replacement_pm": 34.86,
    "leverage": 1.05,
    "obsolescence": 0.95,
-   "value_pm": 34.87,
-   "value_cost": 392571,
+   "value_pm": 34.89,
+   "value_cost": 392733,
    "knowledge_at_risk": 0.2,
    "assumptions": {
     "salary": 56286,
@@ -1298,26 +1298,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 6402.3263,
+   "make_buy_ratio": 6410.8651,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 42924.11,
+   "break_even_price_per_year": 42981.37,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1761620,
-     "input": 44040500,
-     "cached_input": 37434425
+     "output": 1762551,
+     "input": 44063775,
+     "cached_input": 37454208
     },
-    "final_tokens": 587206,
-    "model_cost": 69.14,
-    "agent_hours": 19.57,
-    "human_days": 165.57,
-    "review_days": 20.67,
-    "rediscover_days": 144.9,
-    "calendar_days": 165.57,
-    "build_cost": 88822.37,
-    "yearly_cost": 13323.36,
-    "total_cost": 128792.44
+    "final_tokens": 587517,
+    "model_cost": 69.18,
+    "agent_hours": 19.58,
+    "human_days": 165.79,
+    "review_days": 20.68,
+    "rediscover_days": 145.11,
+    "calendar_days": 165.79,
+    "build_cost": 88940.84,
+    "yearly_cost": 13341.13,
+    "total_cost": 128964.22
    },
    "buy": {
     "via": {
