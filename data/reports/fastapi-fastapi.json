@@ -4,20 +4,20 @@
   "url": "https://github.com/fastapi/fastapi",
   "slug": "fastapi-fastapi",
   "host": "github.com",
-  "commit": "05e6df7e906c3decba377c37548019973f40bf15",
-  "committed_at": "2026-11-18T19:13:45Z",
-  "evaluated_at": "2026-11-23T14:40:38+00:00",
+  "commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+  "committed_at": "2026-12-05T13:23:57+01:00",
+  "evaluated_at": "2026-12-07T15:23:48+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/fastapi/fastapi",
   "inventory": {
-   "files": 3278,
+   "files": 3291,
    "source_files": 563,
-   "source_tokens": 301007,
+   "source_tokens": 301654,
    "languages": {
-    "python": 300600,
+    "python": 301247,
     "javascript": 266,
     "shell": 141
    },
@@ -295,7 +295,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "359 semver tags, latest 0.165.0",
+      "detail": "361 semver tags, latest 0.165.2",
       "path": null,
       "weight": 1
      }
@@ -319,7 +319,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "359 semver tags, latest 0.165.0"
+          "detail": "361 semver tags, latest 0.165.2"
          }
         ],
         "note": ""
@@ -3526,15 +3526,15 @@
         "evidence": [
          {
           "path": "fastapi/telemetry/_runtime.py",
-          "detail": "10 matches"
+          "detail": "15 matches"
          },
          {
           "path": "fastapi/telemetry/_api.py",
-          "detail": "8 matches"
+          "detail": "11 matches"
          },
          {
           "path": "fastapi/telemetry/_asgi.py",
-          "detail": "8 matches"
+          "detail": "9 matches"
          },
          {
           "path": "docs_src/opentelemetry/tutorial002.py",
@@ -3614,15 +3614,15 @@
         "evidence": [
          {
           "path": "fastapi/telemetry/_runtime.py",
-          "detail": "10 matches"
+          "detail": "15 matches"
          },
          {
           "path": "fastapi/telemetry/_api.py",
-          "detail": "8 matches"
+          "detail": "11 matches"
          },
          {
           "path": "fastapi/telemetry/_asgi.py",
-          "detail": "8 matches"
+          "detail": "9 matches"
          },
          {
           "path": "docs_src/opentelemetry/tutorial002.py",
@@ -3670,15 +3670,15 @@
         "evidence": [
          {
           "path": "fastapi/telemetry/_runtime.py",
-          "detail": "10 matches"
+          "detail": "15 matches"
          },
          {
           "path": "fastapi/telemetry/_api.py",
-          "detail": "8 matches"
+          "detail": "11 matches"
          },
          {
           "path": "fastapi/telemetry/_asgi.py",
-          "detail": "8 matches"
+          "detail": "9 matches"
          },
          {
           "path": "docs_src/opentelemetry/tutorial002.py",
@@ -3727,10 +3727,10 @@
     ],
     "metrics": {
      "source_files": 563,
-     "source_tokens": 301007,
+     "source_tokens": 301654,
      "test_files": 676,
-     "test_tokens": 892720,
-     "test_ratio": 2.97,
+     "test_tokens": 893694,
+     "test_ratio": 2.96,
      "modules": 108,
      "modules_within_budget": 0.99,
      "oversized_files": [
@@ -3741,11 +3741,11 @@
      ],
      "largest_module": {
       "path": "fastapi",
-      "tokens": 159228
+      "tokens": 159272
      },
      "typed_ratio": 0.84,
-     "python_functions": 1240,
-     "python_annotated": 1037,
+     "python_functions": 1241,
+     "python_annotated": 1038,
      "import_edges": 612,
      "import_graph": true,
      "max_fan_out": 15,
@@ -3762,7 +3762,7 @@
       "fastapi/utils.py"
      ],
      "languages": {
-      "python": 300600,
+      "python": 301247,
       "javascript": 266,
       "shell": 141
      }
@@ -3813,6 +3813,10 @@
           "detail": ""
          },
          {
+          "path": ".github/workflows/coverage-status.yml",
+          "detail": ""
+         },
+         {
           "path": ".github/workflows/create-draft-release.yml",
           "detail": ""
          },
@@ -3842,10 +3846,6 @@
          },
          {
           "path": ".github/workflows/publish.yml",
-          "detail": ""
-         },
-         {
-          "path": ".github/workflows/smokeshow.yml",
           "detail": ""
          },
          {
@@ -3930,11 +3930,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 29.48,
+   "ksloc": 29.53,
    "classic": {
-    "person_months": 83.79,
+    "person_months": 83.94,
     "schedule_months": 13.5,
-    "cost": 943257
+    "cost": 944903
    },
    "capture": {
     "tests": 1.0,
@@ -3943,21 +3943,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 10.64,
+   "reproduce_pm": 10.66,
    "history": {
-    "commits": 8121,
-    "fix_commits": 569,
+    "commits": 8179,
+    "fix_commits": 571,
     "authors": 920,
-    "age_months": 95.5,
-    "months_since_last": 0.2
+    "age_months": 96.0,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 51.98,
-   "rediscover_pm": 3.12,
-   "replacement_pm": 13.76,
+   "knowledge_pm": 52.31,
+   "rediscover_pm": 3.14,
+   "replacement_pm": 13.8,
    "leverage": 1.0,
    "obsolescence": 0.95,
-   "value_pm": 13.07,
-   "value_cost": 147161,
+   "value_pm": 13.11,
+   "value_cost": 147571,
    "knowledge_at_risk": 0.23,
    "assumptions": {
     "salary": 56286,
@@ -3971,26 +3971,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 88.1249,
+   "make_buy_ratio": 88.5597,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23709.87,
+   "break_even_price_per_year": 23828.21,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3586599,
-     "input": 89664975,
-     "cached_input": 76215228
+     "output": 3591473,
+     "input": 89786825,
+     "cached_input": 76318801
     },
-    "final_tokens": 1195533,
-    "model_cost": 140.77,
-    "agent_hours": 39.85,
-    "human_days": 92.3,
-    "review_days": 26.78,
-    "rediscover_days": 65.52,
-    "calendar_days": 92.3,
-    "build_cost": 49617.94,
-    "yearly_cost": 7442.69,
-    "total_cost": 71946.01
+    "final_tokens": 1197157,
+    "model_cost": 140.97,
+    "agent_hours": 39.91,
+    "human_days": 92.76,
+    "review_days": 26.82,
+    "rediscover_days": 65.94,
+    "calendar_days": 92.76,
+    "build_cost": 49862.78,
+    "yearly_cost": 7479.42,
+    "total_cost": 72301.03
    },
    "buy": {
     "via": {

@@ -4,20 +4,20 @@
   "url": "https://github.com/developmentseed/titiler",
   "slug": "developmentseed-titiler",
   "host": "github.com",
-  "commit": "6b1a7123fac05ac3da40becf561f04831555a6a1",
-  "committed_at": "2026-11-30T09:29:48+01:00",
-  "evaluated_at": "2026-11-30T15:28:39+00:00",
+  "commit": "89c6bc709283b54658157dcdec63da17de09de12",
+  "committed_at": "2026-12-07T15:19:29+01:00",
+  "evaluated_at": "2026-12-07T15:23:27+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/developmentseed/titiler",
   "inventory": {
-   "files": 527,
+   "files": 529,
    "source_files": 52,
-   "source_tokens": 102864,
+   "source_tokens": 103179,
    "languages": {
-    "python": 102864
+    "python": 103179
    },
    "git": true
   },
@@ -160,7 +160,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "142 semver tags, latest 2.4.1",
+      "detail": "144 semver tags, latest 2.5.1",
       "path": null,
       "weight": 1
      },
@@ -200,7 +200,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "142 semver tags, latest 2.4.1"
+          "detail": "144 semver tags, latest 2.5.1"
          }
         ],
         "note": ""
@@ -897,10 +897,10 @@
     ],
     "metrics": {
      "source_files": 52,
-     "source_tokens": 102864,
-     "test_files": 44,
-     "test_tokens": 72960,
-     "test_ratio": 0.71,
+     "source_tokens": 103179,
+     "test_files": 45,
+     "test_tokens": 74622,
+     "test_ratio": 0.72,
      "modules": 14,
      "modules_within_budget": 0.93,
      "oversized_files": [
@@ -909,11 +909,11 @@
      ],
      "largest_module": {
       "path": "src/titiler/core/titiler/core",
-      "tokens": 37626
+      "tokens": 38545
      },
-     "typed_ratio": 0.68,
-     "python_functions": 243,
-     "python_annotated": 166,
+     "typed_ratio": 0.69,
+     "python_functions": 247,
+     "python_annotated": 170,
      "import_edges": 125,
      "import_graph": true,
      "max_fan_out": 15,
@@ -924,11 +924,11 @@
       "src/titiler/core/titiler/core/telemetry.py"
      ],
      "languages": {
-      "python": 102864
+      "python": 103179
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (93% of modules fit 32k tokens; 2 files over 12k; 68% of code is typed (< 70%))"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (93% of modules fit 32k tokens; 2 files over 12k; 69% of code is typed (< 70%))"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -949,7 +949,7 @@
          },
          {
           "path": "src/titiler/application/tests/conftest.py",
-          "detail": "44 test files"
+          "detail": "45 test files"
          }
         ],
         "note": ""
@@ -974,6 +974,10 @@
          },
          {
           "path": ".github/workflows/commitlint.yml",
+          "detail": ""
+         },
+         {
+          "path": ".github/workflows/conventional-commits-prs.yml",
           "detail": ""
          },
          {
@@ -1017,7 +1021,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "93% of modules fit 32k tokens; 2 files over 12k; 68% of code is typed (< 70%)"
+        "note": "93% of modules fit 32k tokens; 2 files over 12k; 69% of code is typed (< 70%)"
        },
        {
         "level": 4,
@@ -1038,20 +1042,20 @@
    "integrability_index": 1.6,
    "assessed_dimensions": 10,
    "not_applicable": [],
-   "retrofit_person_days": 19.8,
+   "retrofit_person_days": 20.1,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.0,
-    "events": 3.8,
-    "identity": 3.8,
+    "events": 3.9,
+    "identity": 3.9,
     "portability": 2.6,
     "ergonomics": 1.9,
     "embeddability": 0.0,
-    "extensibility": 3.8,
+    "extensibility": 3.9,
     "observability": 1.3,
     "legibility": 2.6
    },
-   "wrappability": "moderate retrofit",
+   "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
     "size_factor": 0.64,
@@ -1061,11 +1065,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 9.5,
+   "ksloc": 9.52,
    "classic": {
-    "person_months": 25.53,
+    "person_months": 25.56,
     "schedule_months": 8.6,
-    "cost": 287371
+    "cost": 287752
    },
    "capture": {
     "tests": 1.0,
@@ -1074,21 +1078,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 3.24,
+   "reproduce_pm": 3.25,
    "history": {
-    "commits": 1086,
-    "fix_commits": 158,
-    "authors": 100,
-    "age_months": 83.8,
+    "commits": 1101,
+    "fix_commits": 162,
+    "authors": 102,
+    "age_months": 84.1,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 8.59,
+   "knowledge_pm": 8.75,
    "rediscover_pm": 0.52,
-   "replacement_pm": 3.76,
+   "replacement_pm": 3.77,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 3.39,
-   "value_cost": 38174,
+   "value_pm": 3.4,
+   "value_cost": 38312,
    "knowledge_at_risk": 0.14,
    "assumptions": {
     "salary": 56286,
@@ -1102,26 +1106,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 345.1779,
+   "make_buy_ratio": 346.2141,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 3852.1,
+   "break_even_price_per_year": 3863.7,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 529323,
-     "input": 13233075,
-     "cached_input": 11248113
+     "output": 535260,
+     "input": 13381500,
+     "cached_input": 11374275
     },
-    "final_tokens": 176441,
-    "model_cost": 20.78,
-    "agent_hours": 5.88,
-    "human_days": 14.87,
-    "review_days": 3.95,
+    "final_tokens": 178420,
+    "model_cost": 21.01,
+    "agent_hours": 5.95,
+    "human_days": 14.92,
+    "review_days": 4.0,
     "rediscover_days": 10.92,
-    "calendar_days": 14.87,
-    "build_cost": 7993.03,
-    "yearly_cost": 1198.95,
-    "total_cost": 11589.89
+    "calendar_days": 14.92,
+    "build_cost": 8017.02,
+    "yearly_cost": 1202.55,
+    "total_cost": 11624.68
    },
    "buy": {
     "via": {

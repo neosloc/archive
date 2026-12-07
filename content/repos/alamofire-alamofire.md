@@ -1,7 +1,7 @@
 {
  "title": "Alamofire/Alamofire",
  "slug": "alamofire-alamofire",
- "date": "2026-11-30T15:30:41+00:00",
+ "date": "2026-12-07T15:25:52+00:00",
  "repo_url": "https://github.com/Alamofire/Alamofire",
  "index": 2.0,
  "assessed": 7,
@@ -10,12 +10,12 @@
   "desktop"
  ],
  "verdict": "buy",
- "make_buy_ratio": 336.1496,
+ "make_buy_ratio": 352.6559,
  "languages": [
   "swift"
  ],
- "cocomo_cost": 293470,
- "cocomo_pm": 26.07,
- "value_cost": 27880,
- "value_pm": 2.48
+ "cocomo_cost": 292326,
+ "cocomo_pm": 25.97,
+ "value_cost": 27771,
+ "value_pm": 2.47
 }

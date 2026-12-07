@@ -4,9 +4,9 @@
   "url": "https://github.com/clap-rs/clap",
   "slug": "clap-rs-clap",
   "host": "github.com",
-  "commit": "f733b73a1ca3d815aa76681b96838adfab16f6a1",
-  "committed_at": "2026-11-26T14:53:17-06:00",
-  "evaluated_at": "2026-11-30T15:30:26+00:00",
+  "commit": "275db34ea9ac56b0f07bba784ab77a535bb492cc",
+  "committed_at": "2026-11-30T19:45:06-06:00",
+  "evaluated_at": "2026-12-07T15:25:38+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -949,13 +949,13 @@
    "agent_factor": 0.1,
    "reproduce_pm": 6.75,
    "history": {
-    "commits": 6971,
-    "fix_commits": 1834,
+    "commits": 6974,
+    "fix_commits": 1835,
     "authors": 631,
-    "age_months": 140.9,
+    "age_months": 141.1,
     "months_since_last": 0.2
    },
-   "knowledge_pm": 71.53,
+   "knowledge_pm": 71.57,
    "rediscover_pm": 0.0,
    "replacement_pm": 6.75,
    "leverage": 0.98,

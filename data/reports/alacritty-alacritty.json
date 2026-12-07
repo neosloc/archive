@@ -4,9 +4,9 @@
   "url": "https://github.com/alacritty/alacritty",
   "slug": "alacritty-alacritty",
   "host": "github.com",
-  "commit": "791efff6d74c66bee390c259e322626ca93aadb6",
-  "committed_at": "2026-11-18T16:50:57+01:00",
-  "evaluated_at": "2026-11-23T14:42:16+00:00",
+  "commit": "966f93a352aefc06ab26de9f34a5e85ab0e77a8a",
+  "committed_at": "2026-12-06T23:37:45+01:00",
+  "evaluated_at": "2026-12-07T15:25:46+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 334,
    "source_files": 91,
-   "source_tokens": 286156,
+   "source_tokens": 286478,
    "languages": {
-    "rust": 284030,
+    "rust": 284352,
     "shell": 2126
    },
    "git": true
@@ -489,7 +489,7 @@
     "metrics": {},
     "gaps": [
      "[cli] L1 Never blocks on a prompt when stdin is not a TTY. (prompts without a non-TTY guard: alacritty_terminal/src/term/mod.rs)",
-     "[library] L1 Errors are specific exception types, and library code never calls sys.exit. (library code exits the process: alacritty/src/migrate/mod.rs, alacritty_terminal/src/tty/unix.rs)"
+     "[library] L1 Errors are specific exception types, and library code never calls sys.exit. (library code exits the process: alacritty/src/migrate/mod.rs, alacritty_terminal/src/tty/unix/mod.rs)"
     ],
     "question": "Can an automated caller use it without guessing, and recover from failure?",
     "best_surface": "cli",
@@ -537,7 +537,7 @@
           "detail": "3 matches"
          },
          {
-          "path": "alacritty_terminal/src/tty/unix.rs",
+          "path": "alacritty_terminal/src/tty/unix/mod.rs",
           "detail": "3 matches"
          }
         ],
@@ -571,7 +571,7 @@
         "text": "Errors are specific exception types, and library code never calls sys.exit.",
         "met": false,
         "evidence": [],
-        "note": "library code exits the process: alacritty/src/migrate/mod.rs, alacritty_terminal/src/tty/unix.rs"
+        "note": "library code exits the process: alacritty/src/migrate/mod.rs, alacritty_terminal/src/tty/unix/mod.rs"
        },
        {
         "level": 2,
@@ -866,7 +866,7 @@
           "detail": "3 matches"
          },
          {
-          "path": "alacritty_terminal/src/tty/unix.rs",
+          "path": "alacritty_terminal/src/tty/unix/mod.rs",
           "detail": "3 matches"
          }
         ],
@@ -1006,12 +1006,12 @@
     ],
     "metrics": {
      "source_files": 91,
-     "source_tokens": 286156,
+     "source_tokens": 286478,
      "test_files": 2,
      "test_tokens": 2498,
      "test_ratio": 0.01,
-     "modules": 20,
-     "modules_within_budget": 0.8,
+     "modules": 21,
+     "modules_within_budget": 0.81,
      "oversized_files": [
       "alacritty_terminal/src/term/mod.rs",
       "alacritty/src/event.rs",
@@ -1032,12 +1032,12 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 284030,
+      "rust": 284352,
       "shell": 2126
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (80% of modules fit 32k tokens; 5 files over 12k; test/source token ratio 0.01 < 0.3)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (81% of modules fit 32k tokens; 5 files over 12k; test/source token ratio 0.01 < 0.3)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -1090,7 +1090,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "80% of modules fit 32k tokens; 5 files over 12k; test/source token ratio 0.01 < 0.3"
+        "note": "81% of modules fit 32k tokens; 5 files over 12k; test/source token ratio 0.01 < 0.3"
        },
        {
         "level": 4,
@@ -1135,11 +1135,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 23.42,
+   "ksloc": 23.44,
    "classic": {
-    "person_months": 65.81,
+    "person_months": 65.87,
     "schedule_months": 12.3,
-    "cost": 740845
+    "cost": 741542
    },
    "capture": {
     "tests": 0.02,
@@ -1148,21 +1148,21 @@
     "capture": 0.37
    },
    "agent_factor": 0.38,
-   "reproduce_pm": 25.24,
+   "reproduce_pm": 25.26,
    "history": {
-    "commits": 2460,
+    "commits": 2463,
     "fix_commits": 773,
-    "authors": 500,
-    "age_months": 128.9,
-    "months_since_last": 0.2
+    "authors": 503,
+    "age_months": 129.5,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 27.76,
-   "rediscover_pm": 17.49,
-   "replacement_pm": 42.73,
+   "knowledge_pm": 27.78,
+   "rediscover_pm": 17.5,
+   "replacement_pm": 42.76,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 38.69,
-   "value_cost": 435520,
+   "value_pm": 38.72,
+   "value_cost": 435859,
    "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,
@@ -1176,26 +1176,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 695.8106,
+   "make_buy_ratio": 696.2262,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 99607.48,
+   "break_even_price_per_year": 99667.05,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1170091,
-     "input": 29252275,
-     "cached_input": 24864433
+     "output": 1171408,
+     "input": 29285200,
+     "cached_input": 24892420
     },
-    "final_tokens": 390030,
-    "model_cost": 45.93,
-    "agent_hours": 13.0,
-    "human_days": 384.92,
-    "review_days": 17.63,
-    "rediscover_days": 367.29,
-    "calendar_days": 384.92,
-    "build_cost": 206381.05,
-    "yearly_cost": 30957.16,
-    "total_cost": 299252.52
+    "final_tokens": 390469,
+    "model_cost": 45.98,
+    "agent_hours": 13.02,
+    "human_days": 385.15,
+    "review_days": 17.65,
+    "rediscover_days": 367.5,
+    "calendar_days": 385.15,
+    "build_cost": 206504.3,
+    "yearly_cost": 30975.65,
+    "total_cost": 299431.24
    },
    "buy": {
     "via": {

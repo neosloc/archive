@@ -4,9 +4,9 @@
   "url": "https://github.com/rxhanson/Rectangle",
   "slug": "rxhanson-rectangle",
   "host": "github.com",
-  "commit": "634b790c16c004e5a6bb9dc26424a486bed05fd3",
-  "committed_at": "2026-11-29T16:30:12-05:00",
-  "evaluated_at": "2026-11-30T15:30:43+00:00",
+  "commit": "c021c65d8d52fc4442d61f9b7ef152620953bca2",
+  "committed_at": "2026-12-02T13:39:16-05:00",
+  "evaluated_at": "2026-12-07T15:25:56+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -662,19 +662,19 @@
    "agent_factor": 0.26,
    "reproduce_pm": 17.96,
    "history": {
-    "commits": 1280,
-    "fix_commits": 177,
-    "authors": 214,
-    "age_months": 89.3,
-    "months_since_last": 0.0
+    "commits": 1283,
+    "fix_commits": 178,
+    "authors": 215,
+    "age_months": 89.4,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 9.94,
-   "rediscover_pm": 3.58,
-   "replacement_pm": 21.53,
+   "knowledge_pm": 9.98,
+   "rediscover_pm": 3.59,
+   "replacement_pm": 21.55,
    "leverage": 0.89,
    "obsolescence": 0.9,
-   "value_pm": 17.3,
-   "value_cost": 194805,
+   "value_pm": 17.32,
+   "value_cost": 194919,
    "knowledge_at_risk": 0.17,
    "assumptions": {
     "salary": 56286,
@@ -688,9 +688,9 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 89.2931,
+   "make_buy_ratio": 89.4941,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23895.73,
+   "break_even_price_per_year": 23950.14,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
@@ -701,13 +701,13 @@
     "final_tokens": 522655,
     "model_cost": 61.54,
     "agent_hours": 17.42,
-    "human_days": 93.16,
+    "human_days": 93.37,
     "review_days": 17.98,
-    "rediscover_days": 75.18,
-    "calendar_days": 93.16,
-    "build_cost": 49999.39,
-    "yearly_cost": 7499.91,
-    "total_cost": 72499.12
+    "rediscover_days": 75.39,
+    "calendar_days": 93.37,
+    "build_cost": 50111.96,
+    "yearly_cost": 7516.79,
+    "total_cost": 72662.34
    },
    "buy": {
     "via": {

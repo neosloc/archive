@@ -4,20 +4,20 @@
   "url": "https://github.com/axios/axios",
   "slug": "axios-axios",
   "host": "github.com",
-  "commit": "a1383048173f3f790a3ec5d35dccad653b241bd4",
-  "committed_at": "2026-11-28T20:57:32+02:00",
-  "evaluated_at": "2026-11-30T15:28:45+00:00",
+  "commit": "1ac7a189c416c7ce37a3d876e3c04c20dcc79627",
+  "committed_at": "2026-12-04T13:22:24+02:00",
+  "evaluated_at": "2026-12-07T15:23:34+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/axios/axios",
   "inventory": {
-   "files": 530,
-   "source_files": 82,
-   "source_tokens": 82610,
+   "files": 532,
+   "source_files": 83,
+   "source_tokens": 85216,
    "languages": {
-    "javascript": 76337,
+    "javascript": 78943,
     "typescript": 6273
    },
    "git": true
@@ -188,7 +188,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "150 semver tags, latest v1.21.1",
+      "detail": "152 semver tags, latest v1.22.0",
       "path": null,
       "weight": 1
      },
@@ -218,7 +218,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "150 semver tags, latest v1.21.1"
+          "detail": "152 semver tags, latest v1.22.0"
          }
         ],
         "note": ""
@@ -581,7 +581,7 @@
     ],
     "metrics": {},
     "gaps": [
-     "[service] L2 Configured through environment variables, documented: a .env example, a config schema, or docs naming at least half of the variables the code reads. (the environment variables aren't documented)",
+     "[service] L2 Configured through environment variables, documented: a .env example, a config schema, or docs naming at least half of the variables the code reads. (configuration isn't read from the environment)",
      "[library] L3 Published to a public registry, with at most 10 runtime dependencies. (not published to a registry)"
     ],
     "question": "Can another system run and compose it without a human?",
@@ -610,7 +610,7 @@
         "text": "Configured through environment variables, documented: a .env example, a config schema, or docs naming at least half of the variables the code reads.",
         "met": false,
         "evidence": [],
-        "note": "the environment variables aren't documented"
+        "note": "configuration isn't read from the environment"
        },
        {
         "level": 3,
@@ -851,11 +851,11 @@
      }
     ],
     "metrics": {
-     "source_files": 82,
-     "source_tokens": 82610,
-     "test_files": 186,
-     "test_tokens": 297187,
-     "test_ratio": 3.6,
+     "source_files": 83,
+     "source_tokens": 85216,
+     "test_files": 187,
+     "test_tokens": 308575,
+     "test_ratio": 3.62,
      "modules": 15,
      "modules_within_budget": 1.0,
      "oversized_files": [
@@ -863,23 +863,23 @@
      ],
      "largest_module": {
       "path": "lib/adapters",
-      "tokens": 25275
+      "tokens": 26481
      },
-     "typed_ratio": 0.08,
+     "typed_ratio": 0.07,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 185,
+     "import_edges": 187,
      "import_graph": true,
-     "max_fan_out": 22,
+     "max_fan_out": 23,
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "javascript": 76337,
+      "javascript": 78943,
       "typescript": 6273
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (100% of modules fit 32k tokens; 1 files over 12k; 8% of code is typed (< 70%))"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (100% of modules fit 32k tokens; 1 files over 12k; 7% of code is typed (< 70%))"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -900,7 +900,7 @@
          },
          {
           "path": "docs/.vitepress/tokenizeSearchText.test.js",
-          "detail": "186 test files"
+          "detail": "187 test files"
          }
         ],
         "note": ""
@@ -956,7 +956,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "100% of modules fit 32k tokens; 1 files over 12k; 8% of code is typed (< 70%)"
+        "note": "100% of modules fit 32k tokens; 1 files over 12k; 7% of code is typed (< 70%)"
        },
        {
         "level": 4,
@@ -988,33 +988,33 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 15.2,
+   "retrofit_person_days": 15.5,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.6,
     "events": 2.3,
-    "identity": 3.4,
+    "identity": 3.5,
     "ergonomics": 0.9,
     "embeddability": 0.6,
-    "extensibility": 3.4,
-    "observability": 1.7,
+    "extensibility": 3.5,
+    "observability": 1.8,
     "legibility": 2.3
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.57,
+    "size_factor": 0.58,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 7.92,
+   "ksloc": 8.05,
    "classic": {
-    "person_months": 21.07,
+    "person_months": 21.45,
     "schedule_months": 8.0,
-    "cost": 237209
+    "cost": 241520
    },
    "capture": {
     "tests": 1.0,
@@ -1023,21 +1023,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 2.68,
+   "reproduce_pm": 2.72,
    "history": {
-    "commits": 2089,
-    "fix_commits": 520,
+    "commits": 2097,
+    "fix_commits": 521,
     "authors": 715,
-    "age_months": 147.3,
+    "age_months": 147.5,
     "months_since_last": 0.1
    },
-   "knowledge_pm": 20.84,
+   "knowledge_pm": 20.91,
    "rediscover_pm": 1.25,
-   "replacement_pm": 3.93,
+   "replacement_pm": 3.98,
    "leverage": 0.92,
    "obsolescence": 0.95,
-   "value_pm": 3.42,
-   "value_cost": 38495,
+   "value_pm": 3.47,
+   "value_cost": 39007,
    "knowledge_at_risk": 0.32,
    "assumptions": {
     "salary": 56286,
@@ -1051,26 +1051,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 62.9874,
+   "make_buy_ratio": 63.5601,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 8886.46,
+   "break_even_price_per_year": 8968.56,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1140877,
-     "input": 28521925,
-     "cached_input": 24243636
+     "output": 1182906,
+     "input": 29572650,
+     "cached_input": 25136752
     },
-    "final_tokens": 380292,
-    "model_cost": 44.78,
-    "agent_hours": 12.68,
-    "human_days": 34.77,
-    "review_days": 8.52,
+    "final_tokens": 394302,
+    "model_cost": 46.43,
+    "agent_hours": 13.14,
+    "human_days": 35.08,
+    "review_days": 8.83,
     "rediscover_days": 26.25,
-    "calendar_days": 34.77,
-    "build_cost": 18682.38,
-    "yearly_cost": 2802.36,
-    "total_cost": 27089.45
+    "calendar_days": 35.08,
+    "build_cost": 18852.25,
+    "yearly_cost": 2827.84,
+    "total_cost": 27335.76
    },
    "buy": {
     "via": {

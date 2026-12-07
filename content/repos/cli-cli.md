@@ -1,7 +1,7 @@
 {
  "title": "cli/cli",
  "slug": "cli-cli",
- "date": "2026-11-30T15:30:10+00:00",
+ "date": "2026-12-07T15:25:14+00:00",
  "repo_url": "https://github.com/cli/cli",
  "index": 2.44,
  "assessed": 9,
@@ -11,15 +11,15 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 98.8704,
+ "make_buy_ratio": 99.6109,
  "languages": [
   "go",
   "javascript",
   "typescript",
   "shell"
  ],
- "cocomo_cost": 3920987,
- "cocomo_pm": 348.31,
- "value_cost": 470882,
- "value_pm": 41.83
+ "cocomo_cost": 3933752,
+ "cocomo_pm": 349.44,
+ "value_cost": 472516,
+ "value_pm": 41.97
 }

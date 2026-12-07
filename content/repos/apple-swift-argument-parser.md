@@ -1,7 +1,7 @@
 {
  "title": "apple/swift-argument-parser",
  "slug": "apple-swift-argument-parser",
- "date": "2026-11-23T14:42:13+00:00",
+ "date": "2026-12-07T15:25:45+00:00",
  "repo_url": "https://github.com/apple/swift-argument-parser",
  "index": 2.14,
  "assessed": 7,

@@ -1,7 +1,7 @@
 {
  "title": "protomaps/PMTiles",
  "slug": "protomaps-pmtiles",
- "date": "2026-10-07T14:27:59+00:00",
+ "date": "2026-12-07T15:24:00+00:00",
  "repo_url": "https://github.com/protomaps/PMTiles",
  "index": 2.14,
  "assessed": 7,
@@ -10,7 +10,7 @@
   "format"
  ],
  "verdict": "buy",
- "make_buy_ratio": 161.2341,
+ "make_buy_ratio": 161.2391,
  "languages": [
   "typescript",
   "python",
@@ -19,6 +19,6 @@
  ],
  "cocomo_cost": 194057,
  "cocomo_pm": 17.24,
- "value_cost": 49881,
+ "value_cost": 49904,
  "value_pm": 4.43
 }

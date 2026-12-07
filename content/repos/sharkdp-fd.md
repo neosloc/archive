@@ -1,7 +1,7 @@
 {
  "title": "sharkdp/fd",
  "slug": "sharkdp-fd",
- "date": "2026-11-30T15:30:13+00:00",
+ "date": "2026-12-07T15:25:26+00:00",
  "repo_url": "https://github.com/sharkdp/fd",
  "index": 1.57,
  "assessed": 7,
@@ -9,13 +9,13 @@
   "cli"
  ],
  "verdict": "buy",
- "make_buy_ratio": 56.1422,
+ "make_buy_ratio": 56.8396,
  "languages": [
   "rust",
   "shell"
  ],
  "cocomo_cost": 124842,
  "cocomo_pm": 11.09,
- "value_cost": 33312,
- "value_pm": 2.96
+ "value_cost": 33464,
+ "value_pm": 2.97
 }

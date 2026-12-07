@@ -4,9 +4,9 @@
   "url": "https://github.com/apple/swift-argument-parser",
   "slug": "apple-swift-argument-parser",
   "host": "github.com",
-  "commit": "d225b6fe8aed45478d1e36e770bf269c5d48d3a9",
-  "committed_at": "2026-11-20T09:11:53-06:00",
-  "evaluated_at": "2026-11-23T14:42:13+00:00",
+  "commit": "56a2bc5f22e05cce8d3dfddda6112bd7aca01141",
+  "committed_at": "2026-11-30T10:39:54-06:00",
+  "evaluated_at": "2026-12-07T15:25:45+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -988,11 +988,11 @@
    "agent_factor": 0.1,
    "reproduce_pm": 3.31,
    "history": {
-    "commits": 544,
+    "commits": 545,
     "fix_commits": 87,
     "authors": 138,
-    "age_months": 80.7,
-    "months_since_last": 0.1
+    "age_months": 81.1,
+    "months_since_last": 0.2
    },
    "knowledge_pm": 4.46,
    "rediscover_pm": 0.0,

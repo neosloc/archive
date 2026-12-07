@@ -4,9 +4,9 @@
   "url": "https://github.com/p0deje/Maccy",
   "slug": "p0deje-maccy",
   "host": "github.com",
-  "commit": "e24f9977a30536093956a0e088178bb572dc1286",
-  "committed_at": "2026-11-22T15:00:24-08:00",
-  "evaluated_at": "2026-11-23T14:42:17+00:00",
+  "commit": "4f63376667ef8f104f3e211d615551b1983df0ef",
+  "committed_at": "2026-12-06T07:50:16-08:00",
+  "evaluated_at": "2026-12-07T15:25:58+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -724,20 +724,20 @@
    "agent_factor": 0.32,
    "reproduce_pm": 6.69,
    "history": {
-    "commits": 1152,
-    "fix_commits": 195,
-    "authors": 102,
-    "age_months": 105.7,
+    "commits": 1154,
+    "fix_commits": 196,
+    "authors": 104,
+    "age_months": 106.2,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 9.66,
-   "rediscover_pm": 4.73,
-   "replacement_pm": 11.42,
+   "knowledge_pm": 9.69,
+   "rediscover_pm": 4.75,
+   "replacement_pm": 11.44,
    "leverage": 0.84,
    "obsolescence": 0.9,
-   "value_pm": 8.67,
-   "value_cost": 97651,
-   "knowledge_at_risk": 0.41,
+   "value_pm": 8.69,
+   "value_cost": 97777,
+   "knowledge_at_risk": 0.42,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -750,9 +750,9 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 84.8685,
+   "make_buy_ratio": 85.2143,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26398.47,
+   "break_even_price_per_year": 26507.29,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
@@ -763,13 +763,13 @@
     "final_tokens": 94782,
     "model_cost": 11.16,
     "agent_hours": 3.16,
-    "human_days": 103.08,
+    "human_days": 103.5,
     "review_days": 3.75,
-    "rediscover_days": 99.33,
-    "calendar_days": 103.08,
-    "build_cost": 55268.76,
-    "yearly_cost": 8290.31,
-    "total_cost": 80139.7
+    "rediscover_days": 99.75,
+    "calendar_days": 103.5,
+    "build_cost": 55493.9,
+    "yearly_cost": 8324.09,
+    "total_cost": 80466.16
    },
    "buy": {
     "via": {

@@ -4,9 +4,9 @@
   "url": "https://github.com/exelban/stats",
   "slug": "exelban-stats",
   "host": "github.com",
-  "commit": "fa4235cd83f19f05d9369dd10c3d2ca8ab880fc6",
-  "committed_at": "2026-11-29T11:38:21+01:00",
-  "evaluated_at": "2026-11-30T15:31:00+00:00",
+  "commit": "d8720d3bad5c449bd2bf867e486448e4dcb11401",
+  "committed_at": "2026-12-06T13:54:33+01:00",
+  "evaluated_at": "2026-12-07T15:26:13+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 306,
    "source_files": 148,
-   "source_tokens": 512188,
+   "source_tokens": 514676,
    "languages": {
-    "swift": 471356,
+    "swift": 473844,
     "c": 20320,
     "python": 15314,
     "shell": 5198
@@ -146,7 +146,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "367 semver tags, latest v3.1.2",
+      "detail": "368 semver tags, latest v3.1.3",
       "path": null,
       "weight": 1
      }
@@ -170,7 +170,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "367 semver tags, latest v3.1.2"
+          "detail": "368 semver tags, latest v3.1.3"
          }
         ],
         "note": ""
@@ -192,6 +192,10 @@
          {
           "path": "Kit/helpers.swift",
           "detail": "4 matches"
+         },
+         {
+          "path": "Kit/plugins/SystemStats.swift",
+          "detail": "2 matches"
          }
         ],
         "note": ""
@@ -237,7 +241,7 @@
     "evidence": [
      {
       "signal": "L1 credential-store",
-      "detail": "5 matches",
+      "detail": "3 matches",
       "path": "Kit/plugins/SystemStats.swift",
       "weight": 1
      }
@@ -261,7 +265,7 @@
         "evidence": [
          {
           "path": "Kit/plugins/SystemStats.swift",
-          "detail": "5 matches"
+          "detail": "3 matches"
          }
         ],
         "note": ""
@@ -598,7 +602,7 @@
     ],
     "metrics": {
      "source_files": 148,
-     "source_tokens": 512188,
+     "source_tokens": 514676,
      "test_files": 5,
      "test_tokens": 15121,
      "test_ratio": 0.03,
@@ -606,15 +610,15 @@
      "modules_within_budget": 0.71,
      "oversized_files": [
       "Kit/helpers.swift",
-      "Kit/plugins/Charts.swift",
       "Kit/plugins/SystemStats.swift",
+      "Kit/plugins/Charts.swift",
       "Modules/Sensors/popup.swift",
       "Modules/Net/readers.swift",
       "Kit/plugins/SystemKit.swift"
      ],
      "largest_module": {
       "path": "Kit/plugins",
-      "tokens": 57274
+      "tokens": 60074
      },
      "typed_ratio": 0.96,
      "python_functions": 53,
@@ -625,7 +629,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 471356,
+      "swift": 473844,
       "c": 20320,
       "python": 15314,
       "shell": 5198
@@ -696,14 +700,14 @@
     "events",
     "portability"
    ],
-   "retrofit_person_days": 72.2,
+   "retrofit_person_days": 72.4,
    "retrofit_by_dimension": {
-    "interface": 13.7,
+    "interface": 13.8,
     "stability": 4.6,
     "identity": 9.2,
     "ergonomics": 10.3,
     "embeddability": 2.3,
-    "extensibility": 13.7,
+    "extensibility": 13.8,
     "observability": 6.9,
     "legibility": 11.5
    },
@@ -717,11 +721,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 41.48,
+   "ksloc": 41.66,
    "classic": {
-    "person_months": 119.92,
+    "person_months": 120.48,
     "schedule_months": 15.4,
-    "cost": 1349983
+    "cost": 1356306
    },
    "capture": {
     "tests": 0.06,
@@ -730,21 +734,21 @@
     "capture": 0.1
    },
    "agent_factor": 0.51,
-   "reproduce_pm": 60.56,
+   "reproduce_pm": 60.84,
    "history": {
-    "commits": 2530,
-    "fix_commits": 720,
+    "commits": 2544,
+    "fix_commits": 729,
     "authors": 205,
-    "age_months": 90.0,
+    "age_months": 90.3,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 27.05,
-   "rediscover_pm": 24.35,
-   "replacement_pm": 84.91,
+   "knowledge_pm": 27.3,
+   "rediscover_pm": 24.57,
+   "replacement_pm": 85.41,
    "leverage": 0.84,
    "obsolescence": 0.9,
-   "value_pm": 64.48,
-   "value_cost": 725809,
+   "value_pm": 64.86,
+   "value_cost": 730157,
    "knowledge_at_risk": 0.29,
    "assumptions": {
     "salary": 56286,
@@ -758,26 +762,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 522.0717,
+   "make_buy_ratio": 526.6302,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 142581.97,
+   "break_even_price_per_year": 143829.34,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 2135823,
-     "input": 53395575,
-     "cached_input": 45386238
+     "output": 2146198,
+     "input": 53654950,
+     "cached_input": 45606707
     },
-    "final_tokens": 711941,
-    "model_cost": 83.83,
-    "agent_hours": 23.73,
-    "human_days": 551.22,
-    "review_days": 39.87,
-    "rediscover_days": 511.35,
-    "calendar_days": 551.22,
-    "build_cost": 295563.31,
-    "yearly_cost": 44334.5,
-    "total_cost": 428566.8
+    "final_tokens": 715399,
+    "model_cost": 84.24,
+    "agent_hours": 23.85,
+    "human_days": 556.03,
+    "review_days": 40.06,
+    "rediscover_days": 515.97,
+    "calendar_days": 556.03,
+    "build_cost": 298144.07,
+    "yearly_cost": 44721.61,
+    "total_cost": 432308.9
    },
    "buy": {
     "via": {

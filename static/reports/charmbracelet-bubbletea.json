@@ -4,20 +4,20 @@
   "url": "https://github.com/charmbracelet/bubbletea",
   "slug": "charmbracelet-bubbletea",
   "host": "github.com",
-  "commit": "61462ec8dab90dc853fcbe9de2c1316db4b1e8dc",
-  "committed_at": "2026-11-30T15:59:43+04:00",
-  "evaluated_at": "2026-11-30T15:29:52+00:00",
+  "commit": "f1c10be822359ffdfe10c369bd33caaad9dbb0d4",
+  "committed_at": "2026-12-04T19:54:16+04:00",
+  "evaluated_at": "2026-12-07T15:24:59+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/charmbracelet/bubbletea",
   "inventory": {
-   "files": 245,
+   "files": 246,
    "source_files": 39,
-   "source_tokens": 39902,
+   "source_tokens": 41201,
    "languages": {
-    "go": 39902
+    "go": 41201
    },
    "git": true
   },
@@ -526,10 +526,10 @@
     ],
     "metrics": {
      "source_files": 39,
-     "source_tokens": 39902,
-     "test_files": 19,
-     "test_tokens": 27052,
-     "test_ratio": 0.68,
+     "source_tokens": 41201,
+     "test_files": 20,
+     "test_tokens": 31145,
+     "test_ratio": 0.76,
      "modules": 3,
      "modules_within_budget": 0.67,
      "oversized_files": [
@@ -537,7 +537,7 @@
      ],
      "largest_module": {
       "path": ".",
-      "tokens": 39138
+      "tokens": 40437
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -548,7 +548,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 39902
+      "go": 41201
      }
     },
     "gaps": [
@@ -573,7 +573,7 @@
          },
          {
           "path": "commands_test.go",
-          "detail": "19 test files"
+          "detail": "20 test files"
          }
         ],
         "note": ""
@@ -670,11 +670,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 2.98,
+   "ksloc": 3.06,
    "classic": {
-    "person_months": 7.55,
+    "person_months": 7.77,
     "schedule_months": 5.4,
-    "cost": 85029
+    "cost": 87488
    },
    "capture": {
     "tests": 1.0,
@@ -683,22 +683,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 0.96,
+   "reproduce_pm": 0.99,
    "history": {
-    "commits": 1832,
-    "fix_commits": 558,
-    "authors": 195,
-    "age_months": 82.6,
-    "months_since_last": 0.0
+    "commits": 1838,
+    "fix_commits": 561,
+    "authors": 196,
+    "age_months": 82.8,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 20.32,
+   "knowledge_pm": 20.41,
    "rediscover_pm": 1.22,
-   "replacement_pm": 2.18,
+   "replacement_pm": 2.21,
    "leverage": 0.91,
    "obsolescence": 0.95,
-   "value_pm": 1.88,
-   "value_cost": 21217,
-   "knowledge_at_risk": 0.56,
+   "value_pm": 1.91,
+   "value_cost": 21540,
+   "knowledge_at_risk": 0.55,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -711,26 +711,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 25.8033,
+   "make_buy_ratio": 25.9194,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 6759.16,
+   "break_even_price_per_year": 6790.8,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 201580,
-     "input": 5039500,
-     "cached_input": 4283575
+     "output": 217779,
+     "input": 5444475,
+     "cached_input": 4627803
     },
-    "final_tokens": 67193,
-    "model_cost": 7.91,
-    "agent_hours": 2.24,
-    "human_days": 27.13,
-    "review_days": 1.51,
+    "final_tokens": 72593,
+    "model_cost": 8.55,
+    "agent_hours": 2.42,
+    "human_days": 27.25,
+    "review_days": 1.63,
     "rediscover_days": 25.62,
-    "calendar_days": 27.13,
-    "build_cost": 14548.27,
-    "yearly_cost": 2182.24,
-    "total_cost": 21095.0
+    "calendar_days": 27.25,
+    "build_cost": 14613.75,
+    "yearly_cost": 2192.06,
+    "total_cost": 21189.94
    },
    "buy": {
     "via": {

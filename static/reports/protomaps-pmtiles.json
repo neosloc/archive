@@ -4,9 +4,9 @@
   "url": "https://github.com/protomaps/PMTiles",
   "slug": "protomaps-pmtiles",
   "host": "github.com",
-  "commit": "aec8fa1341222fdddb3318e9ffa8e18e19b312f7",
-  "committed_at": "2026-09-16T14:34:10-04:00",
-  "evaluated_at": "2026-10-07T14:27:59+00:00",
+  "commit": "7f60940615abeb7f8ea0a655732b220cfa352c26",
+  "committed_at": "2026-12-01T17:57:32-05:00",
+  "evaluated_at": "2026-12-07T15:24:00+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 123,
    "source_files": 35,
-   "source_tokens": 56860,
+   "source_tokens": 56887,
    "languages": {
-    "typescript": 33446,
+    "typescript": 33473,
     "python": 13967,
     "cpp": 6453,
     "c": 2994
@@ -859,7 +859,7 @@
     ],
     "metrics": {
      "source_files": 35,
-     "source_tokens": 56860,
+     "source_tokens": 56887,
      "test_files": 13,
      "test_tokens": 17295,
      "test_ratio": 0.3,
@@ -868,7 +868,7 @@
      "oversized_files": [],
      "largest_module": {
       "path": "app/src",
-      "tokens": 18641
+      "tokens": 18668
      },
      "typed_ratio": 0.8,
      "python_functions": 54,
@@ -879,7 +879,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "typescript": 33446,
+      "typescript": 33473,
       "python": 13967,
       "cpp": 6453,
       "c": 2994
@@ -1000,19 +1000,19 @@
    "agent_factor": 0.19,
    "reproduce_pm": 3.28,
    "history": {
-    "commits": 734,
+    "commits": 736,
     "fix_commits": 86,
-    "authors": 55,
-    "age_months": 67.0,
-    "months_since_last": 0.7
+    "authors": 56,
+    "age_months": 69.5,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 5.39,
+   "knowledge_pm": 5.4,
    "rediscover_pm": 1.08,
-   "replacement_pm": 4.35,
+   "replacement_pm": 4.36,
    "leverage": 1.02,
    "obsolescence": 1.0,
    "value_pm": 4.43,
-   "value_cost": 49881,
+   "value_cost": 49904,
    "knowledge_at_risk": 0.25,
    "assumptions": {
     "salary": 56286,
@@ -1026,26 +1026,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 161.2341,
+   "make_buy_ratio": 161.2391,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 6386.79,
+   "break_even_price_per_year": 6386.99,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 225876,
-     "input": 5646900,
-     "cached_input": 4799865
+     "output": 225959,
+     "input": 5648975,
+     "cached_input": 4801628
     },
-    "final_tokens": 75292,
+    "final_tokens": 75319,
     "model_cost": 8.87,
     "agent_hours": 2.51,
     "human_days": 24.79,
     "review_days": 2.11,
     "rediscover_days": 22.68,
     "calendar_days": 24.79,
-    "build_cost": 13296.51,
-    "yearly_cost": 1994.48,
-    "total_cost": 19279.94
+    "build_cost": 13296.93,
+    "yearly_cost": 1994.54,
+    "total_cost": 19280.55
    },
    "buy": {
     "via": {

@@ -4,20 +4,20 @@
   "url": "https://github.com/cli/cli",
   "slug": "cli-cli",
   "host": "github.com",
-  "commit": "aec38089147ae38264668843fa6126022c56a0e4",
-  "committed_at": "2026-11-26T13:38:29-06:00",
-  "evaluated_at": "2026-11-30T15:30:10+00:00",
+  "commit": "a62be38a08cb820b6d771839521e00dc97753706",
+  "committed_at": "2026-12-07T12:02:28Z",
+  "evaluated_at": "2026-12-07T15:25:14+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/cli/cli",
   "inventory": {
-   "files": 1703,
+   "files": 1704,
    "source_files": 694,
-   "source_tokens": 1095873,
+   "source_tokens": 1101266,
    "languages": {
-    "go": 989310,
+    "go": 994703,
     "javascript": 42801,
     "typescript": 36537,
     "shell": 27225
@@ -311,6 +311,10 @@
           "detail": "help text"
          },
          {
+          "path": "pkg/cmd/repo/create/create.go",
+          "detail": "help text"
+         },
+         {
           "path": "pkg/cmd/root/help.go",
           "detail": "help text"
          },
@@ -400,7 +404,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "213 semver tags, latest v2.106.0",
+      "detail": "214 semver tags, latest v2.106.1",
       "path": null,
       "weight": 1
      }
@@ -424,7 +428,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "213 semver tags, latest v2.106.0"
+          "detail": "214 semver tags, latest v2.106.1"
          }
         ],
         "note": ""
@@ -1093,11 +1097,11 @@
           "detail": "1 match"
          },
          {
-          "path": ".github/skills/cli-exercise/scripts/package.json",
-          "detail": "1 match"
+          "path": "evals/package.json",
+          "detail": "3 matches"
          },
          {
-          "path": "evals/package.json",
+          "path": ".github/skills/cli-exercise/scripts/package.json",
           "detail": "1 match"
          },
          {
@@ -1503,6 +1507,10 @@
          },
          {
           "path": "pkg/cmd/cache/delete/delete.go",
+          "detail": "help text"
+         },
+         {
+          "path": "pkg/cmd/repo/create/create.go",
           "detail": "help text"
          },
          {
@@ -1949,6 +1957,10 @@
          {
           "path": ".github/workflows/dependabot-triage.lock.yml",
           "detail": "1 match"
+         },
+         {
+          "path": ".github/workflows/copilot-setup-steps.yml",
+          "detail": "8 matches"
          },
          {
           "path": ".github/workflows/issue-triage.lock.yml",
@@ -2489,10 +2501,10 @@
     ],
     "metrics": {
      "source_files": 694,
-     "source_tokens": 1095873,
-     "test_files": 492,
-     "test_tokens": 1558574,
-     "test_ratio": 1.42,
+     "source_tokens": 1101266,
+     "test_files": 493,
+     "test_tokens": 1569470,
+     "test_ratio": 1.43,
      "modules": 346,
      "modules_within_budget": 0.99,
      "oversized_files": [
@@ -2513,7 +2525,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 989310,
+      "go": 994703,
       "javascript": 42801,
       "typescript": 36537,
       "shell": 27225
@@ -2541,7 +2553,7 @@
          },
          {
           "path": ".github/codeql/tests/unsanitized-response-to-terminal/hits_base64_after_json.go",
-          "detail": "492 test files"
+          "detail": "493 test files"
          }
         ],
         "note": ""
@@ -2668,18 +2680,18 @@
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 2.09,
+    "size_factor": 2.1,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 114.5,
+   "ksloc": 114.86,
    "classic": {
-    "person_months": 348.31,
+    "person_months": 349.44,
     "schedule_months": 23.1,
-    "cost": 3920987
+    "cost": 3933752
    },
    "capture": {
     "tests": 1.0,
@@ -2688,21 +2700,21 @@
     "capture": 0.97
    },
    "agent_factor": 0.11,
-   "reproduce_pm": 39.53,
+   "reproduce_pm": 39.66,
    "history": {
-    "commits": 9316,
-    "fix_commits": 1305,
+    "commits": 9359,
+    "fix_commits": 1321,
     "authors": 727,
-    "age_months": 85.8,
-    "months_since_last": 0.1
+    "age_months": 86.1,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 72.68,
-   "rediscover_pm": 2.18,
-   "replacement_pm": 41.71,
+   "knowledge_pm": 73.22,
+   "rediscover_pm": 2.2,
+   "replacement_pm": 41.86,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 41.83,
-   "value_cost": 470882,
+   "value_pm": 41.97,
+   "value_cost": 472516,
    "knowledge_at_risk": 0.05,
    "assumptions": {
     "salary": 56286,
@@ -2716,26 +2728,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 98.8704,
+   "make_buy_ratio": 99.6109,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26341.38,
+   "break_even_price_per_year": 26540.69,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 7973203,
-     "input": 199330075,
-     "cached_input": 169430563
+     "output": 8022119,
+     "input": 200552975,
+     "cached_input": 170470028
     },
-    "final_tokens": 2657734,
-    "model_cost": 312.95,
-    "agent_hours": 88.59,
-    "human_days": 102.12,
-    "review_days": 56.34,
-    "rediscover_days": 45.78,
-    "calendar_days": 102.12,
-    "build_cost": 55056.26,
-    "yearly_cost": 8258.44,
-    "total_cost": 79831.58
+    "final_tokens": 2674039,
+    "model_cost": 314.87,
+    "agent_hours": 89.13,
+    "human_days": 102.89,
+    "review_days": 56.69,
+    "rediscover_days": 46.2,
+    "calendar_days": 102.89,
+    "build_cost": 55468.62,
+    "yearly_cost": 8320.29,
+    "total_cost": 80429.49
    },
    "buy": {
     "via": {

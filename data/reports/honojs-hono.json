@@ -4,9 +4,9 @@
   "url": "https://github.com/honojs/hono",
   "slug": "honojs-hono",
   "host": "github.com",
-  "commit": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
-  "committed_at": "2026-11-27T06:18:35+09:00",
-  "evaluated_at": "2026-11-30T15:28:57+00:00",
+  "commit": "78e7667fc4d10599b5bdcb513a9f8039fdb80be9",
+  "committed_at": "2026-12-07T19:31:36+09:00",
+  "evaluated_at": "2026-12-07T15:23:44+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 574,
    "source_files": 242,
-   "source_tokens": 222757,
+   "source_tokens": 222825,
    "languages": {
-    "typescript": 222757
+    "typescript": 222825
    },
    "git": true
   },
@@ -1428,9 +1428,9 @@
     ],
     "metrics": {
      "source_files": 242,
-     "source_tokens": 222757,
+     "source_tokens": 222825,
      "test_files": 164,
-     "test_tokens": 524171,
+     "test_tokens": 524286,
      "test_ratio": 2.35,
      "modules": 91,
      "modules_within_budget": 0.99,
@@ -1459,7 +1459,7 @@
       "src/utils/mount.ts"
      ],
      "languages": {
-      "typescript": 222757
+      "typescript": 222825
      }
     },
     "gaps": [
@@ -1585,7 +1585,7 @@
    "classic": {
     "person_months": 61.28,
     "schedule_months": 11.9,
-    "cost": 689816
+    "cost": 689849
    },
    "capture": {
     "tests": 1.0,
@@ -1596,19 +1596,19 @@
    "agent_factor": 0.22,
    "reproduce_pm": 13.57,
    "history": {
-    "commits": 2888,
-    "fix_commits": 958,
+    "commits": 2889,
+    "fix_commits": 959,
     "authors": 397,
-    "age_months": 59.4,
-    "months_since_last": 0.1
+    "age_months": 59.7,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 33.6,
-   "rediscover_pm": 9.07,
+   "knowledge_pm": 33.62,
+   "rediscover_pm": 9.08,
    "replacement_pm": 22.65,
    "leverage": 0.94,
    "obsolescence": 0.95,
    "value_pm": 20.32,
-   "value_cost": 228719,
+   "value_cost": 228794,
    "knowledge_at_risk": 0.4,
    "assumptions": {
     "salary": 56286,
@@ -1622,26 +1622,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 199.7329,
+   "make_buy_ratio": 199.9344,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 55122.74,
+   "break_even_price_per_year": 55178.64,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 2258827,
-     "input": 56470675,
-     "cached_input": 48000073
+     "output": 2259381,
+     "input": 56484525,
+     "cached_input": 48011846
     },
-    "final_tokens": 752942,
-    "model_cost": 88.66,
+    "final_tokens": 753127,
+    "model_cost": 88.68,
     "agent_hours": 25.1,
-    "human_days": 213.66,
-    "review_days": 23.19,
-    "rediscover_days": 190.47,
-    "calendar_days": 213.66,
-    "build_cost": 114620.93,
-    "yearly_cost": 17193.14,
-    "total_cost": 166200.35
+    "human_days": 213.88,
+    "review_days": 23.2,
+    "rediscover_days": 190.68,
+    "calendar_days": 213.88,
+    "build_cost": 114736.57,
+    "yearly_cost": 17210.49,
+    "total_cost": 166368.03
    },
    "buy": {
     "via": {

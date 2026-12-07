@@ -4,21 +4,21 @@
   "url": "https://github.com/marktext/marktext",
   "slug": "marktext-marktext",
   "host": "github.com",
-  "commit": "95a14e5c9b3049c465eeb8b01ac94bb7678cc845",
-  "committed_at": "2026-11-23T17:39:49+08:00",
-  "evaluated_at": "2026-11-23T14:41:48+00:00",
+  "commit": "9e3bee9d4076f3587fae93b0688e068d5cd07665",
+  "committed_at": "2026-12-02T13:15:13+08:00",
+  "evaluated_at": "2026-12-07T15:25:23+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/marktext/marktext",
   "inventory": {
-   "files": 2108,
-   "source_files": 695,
-   "source_tokens": 877082,
+   "files": 2114,
+   "source_files": 697,
+   "source_tokens": 880721,
    "languages": {
-    "typescript": 750854,
-    "vue": 105894,
+    "typescript": 754272,
+    "vue": 106115,
     "javascript": 19198,
     "python": 1136
    },
@@ -263,7 +263,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "61 semver tags, latest v0.24.0-rc.2",
+      "detail": "63 semver tags, latest v0.24.0",
       "path": null,
       "weight": 1
      }
@@ -287,7 +287,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "61 semver tags, latest v0.24.0-rc.2"
+          "detail": "63 semver tags, latest v0.24.0"
          }
         ],
         "note": ""
@@ -1694,11 +1694,11 @@
      }
     ],
     "metrics": {
-     "source_files": 695,
-     "source_tokens": 877082,
-     "test_files": 867,
-     "test_tokens": 1124714,
-     "test_ratio": 1.28,
+     "source_files": 697,
+     "source_tokens": 880721,
+     "test_files": 871,
+     "test_tokens": 1134693,
+     "test_ratio": 1.29,
      "modules": 177,
      "modules_within_budget": 0.99,
      "oversized_files": [
@@ -1712,14 +1712,14 @@
      ],
      "largest_module": {
       "path": "packages/muya/src/config",
-      "tokens": 78458
+      "tokens": 78464
      },
      "typed_ratio": 0.86,
      "python_functions": 2,
      "python_annotated": 2,
-     "import_edges": 1960,
+     "import_edges": 1995,
      "import_graph": true,
-     "max_fan_out": 43,
+     "max_fan_out": 45,
      "import_cycles": 4,
      "largest_cycle": [
       "packages/muya/src/block/base/content.ts",
@@ -1854,6 +1854,7 @@
       "packages/muya/src/inline/resources/mountImage.ts",
       "packages/muya/src/inline/searchHighlights.ts",
       "packages/muya/src/muya.ts",
+      "packages/muya/src/search/blockMatches.ts",
       "packages/muya/src/search/index.ts",
       "packages/muya/src/search/types.ts",
       "packages/muya/src/selection/ImageSelection.ts",
@@ -1892,8 +1893,8 @@
       "packages/muya/src/utils/turndownService/index.ts"
      ],
      "languages": {
-      "typescript": 750854,
-      "vue": 105894,
+      "typescript": 754272,
+      "vue": 106115,
       "javascript": 19198,
       "python": 1136
      }
@@ -1920,7 +1921,7 @@
          },
          {
           "path": "packages/desktop/test/e2e/all-blocks-roundtrip.spec.ts",
-          "detail": "867 test files"
+          "detail": "871 test files"
          }
         ],
         "note": ""
@@ -2024,10 +2025,10 @@
     "events",
     "portability"
    ],
-   "retrofit_person_days": 21.5,
+   "retrofit_person_days": 21.6,
    "retrofit_by_dimension": {
     "interface": 0.0,
-    "stability": 3.7,
+    "stability": 3.8,
     "identity": 0.0,
     "ergonomics": 2.8,
     "embeddability": 0.0,
@@ -2038,18 +2039,18 @@
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.87,
+    "size_factor": 1.88,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 95.22,
+   "ksloc": 95.46,
    "classic": {
-    "person_months": 286.99,
+    "person_months": 287.77,
     "schedule_months": 21.5,
-    "cost": 3230664
+    "cost": 3239429
    },
    "capture": {
     "tests": 1.0,
@@ -2058,21 +2059,21 @@
     "capture": 0.92
    },
    "agent_factor": 0.14,
-   "reproduce_pm": 39.03,
+   "reproduce_pm": 39.14,
    "history": {
-    "commits": 2434,
-    "fix_commits": 1120,
-    "authors": 235,
-    "age_months": 108.3,
-    "months_since_last": 0.0
+    "commits": 2439,
+    "fix_commits": 1122,
+    "authors": 236,
+    "age_months": 108.6,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 34.57,
+   "knowledge_pm": 34.63,
    "rediscover_pm": 2.77,
-   "replacement_pm": 41.8,
+   "replacement_pm": 41.91,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 42.19,
-   "value_cost": 474914,
+   "value_pm": 42.3,
+   "value_cost": 476176,
    "knowledge_at_risk": 0.07,
    "assumptions": {
     "salary": 56286,
@@ -2086,26 +2087,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 101.1441,
+   "make_buy_ratio": 101.4514,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26990.79,
+   "break_even_price_per_year": 27073.59,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 6026437,
-     "input": 150660925,
-     "cached_input": 128061786
+     "output": 6067379,
+     "input": 151684475,
+     "cached_input": 128931803
     },
-    "final_tokens": 2008812,
-    "model_cost": 236.54,
-    "agent_hours": 66.96,
-    "human_days": 104.77,
-    "review_days": 46.6,
+    "final_tokens": 2022459,
+    "model_cost": 238.14,
+    "agent_hours": 67.42,
+    "human_days": 105.09,
+    "review_days": 46.92,
     "rediscover_days": 58.17,
-    "calendar_days": 104.77,
-    "build_cost": 56400.63,
-    "yearly_cost": 8460.1,
-    "total_cost": 81780.92
+    "calendar_days": 105.09,
+    "build_cost": 56571.96,
+    "yearly_cost": 8485.79,
+    "total_cost": 82029.34
    },
    "buy": {
     "via": {

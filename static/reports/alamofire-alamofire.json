@@ -4,20 +4,20 @@
   "url": "https://github.com/Alamofire/Alamofire",
   "slug": "alamofire-alamofire",
   "host": "github.com",
-  "commit": "d0c82bba2866cf4e62da6e7f49c2b7f0f050c9ca",
-  "committed_at": "2026-11-27T08:14:43-05:00",
-  "evaluated_at": "2026-11-30T15:30:41+00:00",
+  "commit": "e2b7fd322870326a017e5612c99d66862e4256d2",
+  "committed_at": "2026-12-01T23:26:48-05:00",
+  "evaluated_at": "2026-12-07T15:25:52+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/Alamofire/Alamofire",
   "inventory": {
-   "files": 571,
-   "source_files": 56,
-   "source_tokens": 210767,
+   "files": 573,
+   "source_files": 54,
+   "source_tokens": 210205,
    "languages": {
-    "swift": 210767
+    "swift": 210205
    },
    "git": true
   },
@@ -798,22 +798,21 @@
      }
     ],
     "metrics": {
-     "source_files": 56,
-     "source_tokens": 210767,
-     "test_files": 45,
-     "test_tokens": 243493,
-     "test_ratio": 1.16,
+     "source_files": 54,
+     "source_tokens": 210205,
+     "test_files": 48,
+     "test_tokens": 266361,
+     "test_ratio": 1.27,
      "modules": 7,
      "modules_within_budget": 0.71,
      "oversized_files": [
       "Source/Core/Session.swift",
       "Source/Core/Request.swift",
-      "Source/Features/Concurrency.swift",
-      "Source/Features/URLEncodedFormEncoder.swift"
+      "Source/Features/Concurrency.swift"
      ],
      "largest_module": {
       "path": "Source/Core",
-      "tokens": 99061
+      "tokens": 99882
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -824,11 +823,11 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 210767
+      "swift": 210205
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (71% of modules fit 32k tokens; 4 files over 12k)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (71% of modules fit 32k tokens; 3 files over 12k)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -849,7 +848,7 @@
          },
          {
           "path": "Tests/AFError+AlamofireTests.swift",
-          "detail": "45 test files"
+          "detail": "48 test files"
          }
         ],
         "note": ""
@@ -877,7 +876,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "71% of modules fit 32k tokens; 4 files over 12k"
+        "note": "71% of modules fit 32k tokens; 3 files over 12k"
        },
        {
         "level": 4,
@@ -922,11 +921,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 9.7,
+   "ksloc": 9.66,
    "classic": {
-    "person_months": 26.07,
+    "person_months": 25.97,
     "schedule_months": 8.6,
-    "cost": 293470
+    "cost": 292326
    },
    "capture": {
     "tests": 1.0,
@@ -935,21 +934,21 @@
     "capture": 1.0
    },
    "agent_factor": 0.1,
-   "reproduce_pm": 2.61,
+   "reproduce_pm": 2.6,
    "history": {
-    "commits": 1532,
+    "commits": 1533,
     "fix_commits": 267,
     "authors": 295,
-    "age_months": 147.9,
-    "months_since_last": 0.1
+    "age_months": 148.1,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 13.0,
+   "knowledge_pm": 13.01,
    "rediscover_pm": 0.0,
-   "replacement_pm": 2.61,
+   "replacement_pm": 2.6,
    "leverage": 1.0,
    "obsolescence": 0.95,
-   "value_pm": 2.48,
-   "value_cost": 27880,
+   "value_pm": 2.47,
+   "value_cost": 27771,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -963,26 +962,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 336.1496,
+   "make_buy_ratio": 352.6559,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 2372.66,
+   "break_even_price_per_year": 2489.51,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1362780,
-     "input": 34069500,
-     "cached_input": 28959075
+     "output": 1429698,
+     "input": 35742450,
+     "cached_input": 30381082
     },
-    "final_tokens": 454260,
-    "model_cost": 53.49,
-    "agent_hours": 15.14,
-    "human_days": 9.09,
-    "review_days": 9.09,
+    "final_tokens": 476566,
+    "model_cost": 56.12,
+    "agent_hours": 15.89,
+    "human_days": 9.53,
+    "review_days": 9.53,
     "rediscover_days": 0.0,
-    "calendar_days": 9.09,
-    "build_cost": 4923.59,
-    "yearly_cost": 738.54,
-    "total_cost": 7139.2
+    "calendar_days": 9.53,
+    "build_cost": 5165.36,
+    "yearly_cost": 774.8,
+    "total_cost": 7489.77
    },
    "buy": {
     "via": {

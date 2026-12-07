@@ -4,9 +4,9 @@
   "url": "https://github.com/vapor/vapor",
   "slug": "vapor-vapor",
   "host": "github.com",
-  "commit": "170e682c79e88d4e8a2c8eaab2dbfb5b70968706",
-  "committed_at": "2026-11-24T11:31:35Z",
-  "evaluated_at": "2026-11-30T15:30:44+00:00",
+  "commit": "098aabfec8e30ae8dc47da942b6ae7f3b174a52a",
+  "committed_at": "2026-12-04T17:26:21Z",
+  "evaluated_at": "2026-12-07T15:25:56+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 898,
    "source_files": 224,
-   "source_tokens": 229700,
+   "source_tokens": 229675,
    "languages": {
-    "swift": 229092,
+    "swift": 229067,
     "shell": 608
    },
    "git": true
@@ -281,7 +281,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "638 semver tags, latest 4.122.4",
+      "detail": "640 semver tags, latest 5.0.0-beta.6",
       "path": null,
       "weight": 1
      }
@@ -305,7 +305,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "638 semver tags, latest 4.122.4"
+          "detail": "640 semver tags, latest 5.0.0-beta.6"
          }
         ],
         "note": ""
@@ -1183,9 +1183,9 @@
     ],
     "metrics": {
      "source_files": 224,
-     "source_tokens": 229700,
+     "source_tokens": 229675,
      "test_files": 55,
-     "test_tokens": 218032,
+     "test_tokens": 218030,
      "test_ratio": 0.95,
      "modules": 37,
      "modules_within_budget": 0.97,
@@ -1205,7 +1205,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 229092,
+      "swift": 229067,
       "shell": 608
      }
     },
@@ -1335,9 +1335,9 @@
   "value": {
    "ksloc": 15.86,
    "classic": {
-    "person_months": 43.69,
+    "person_months": 43.7,
     "schedule_months": 10.5,
-    "cost": 491864
+    "cost": 491962
    },
    "capture": {
     "tests": 1.0,
@@ -1348,19 +1348,19 @@
    "agent_factor": 0.1,
    "reproduce_pm": 4.37,
    "history": {
-    "commits": 4734,
-    "fix_commits": 800,
+    "commits": 4744,
+    "fix_commits": 801,
     "authors": 295,
-    "age_months": 130.2,
-    "months_since_last": 0.2
+    "age_months": 130.5,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 39.67,
+   "knowledge_pm": 39.74,
    "rediscover_pm": 0.0,
    "replacement_pm": 4.37,
    "leverage": 0.93,
    "obsolescence": 0.95,
    "value_pm": 3.86,
-   "value_cost": 43482,
+   "value_cost": 43491,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -1374,26 +1374,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 8.7027,
+   "make_buy_ratio": 8.7021,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 2076.02,
+   "break_even_price_per_year": 2075.88,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1343196,
-     "input": 33579900,
-     "cached_input": 28542915
+     "output": 1343115,
+     "input": 33577875,
+     "cached_input": 28541193
     },
-    "final_tokens": 447732,
+    "final_tokens": 447705,
     "model_cost": 52.72,
     "agent_hours": 14.92,
     "human_days": 8.95,
     "review_days": 8.95,
     "rediscover_days": 0.0,
     "calendar_days": 8.95,
-    "build_cost": 4852.83,
-    "yearly_cost": 727.93,
-    "total_cost": 7036.61
+    "build_cost": 4852.54,
+    "yearly_cost": 727.88,
+    "total_cost": 7036.18
    },
    "buy": {
     "via": {

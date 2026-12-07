@@ -1,7 +1,7 @@
 {
  "title": "clap-rs/clap",
  "slug": "clap-rs-clap",
- "date": "2026-11-30T15:30:26+00:00",
+ "date": "2026-12-07T15:25:38+00:00",
  "repo_url": "https://github.com/clap-rs/clap",
  "index": 1.86,
  "assessed": 7,

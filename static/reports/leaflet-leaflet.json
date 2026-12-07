@@ -4,20 +4,20 @@
   "url": "https://github.com/Leaflet/Leaflet",
   "slug": "leaflet-leaflet",
   "host": "github.com",
-  "commit": "2ffcca678c465334106089f31c8710292a158191",
-  "committed_at": "2026-11-30T14:38:02+02:00",
-  "evaluated_at": "2026-11-30T15:28:59+00:00",
+  "commit": "c1ad6f678b67a90e9ecc6c1a27cf75074193ff96",
+  "committed_at": "2026-12-07T00:04:25+02:00",
+  "evaluated_at": "2026-12-07T15:23:56+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/Leaflet/Leaflet",
   "inventory": {
-   "files": 892,
+   "files": 893,
    "source_files": 77,
-   "source_tokens": 165676,
+   "source_tokens": 166595,
    "languages": {
-    "javascript": 159129,
+    "javascript": 160048,
     "typescript": 6547
    },
    "git": true
@@ -142,7 +142,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "65 semver tags, latest v2.0.0-beta.5",
+      "detail": "66 semver tags, latest v2.0.0-beta.6",
       "path": null,
       "weight": 1
      },
@@ -172,7 +172,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "65 semver tags, latest v2.0.0-beta.5"
+          "detail": "66 semver tags, latest v2.0.0-beta.6"
          }
         ],
         "note": ""
@@ -584,10 +584,10 @@
     ],
     "metrics": {
      "source_files": 77,
-     "source_tokens": 165676,
-     "test_files": 61,
-     "test_tokens": 161355,
-     "test_ratio": 0.97,
+     "source_tokens": 166595,
+     "test_files": 62,
+     "test_tokens": 167206,
+     "test_ratio": 1.0,
      "modules": 16,
      "modules_within_budget": 1.0,
      "oversized_files": [
@@ -601,7 +601,7 @@
      "typed_ratio": 0.04,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 363,
+     "import_edges": 364,
      "import_graph": true,
      "max_fan_out": 42,
      "import_cycles": 4,
@@ -633,7 +633,7 @@
       "src/map/handler/TapHoldHandler.js"
      ],
      "languages": {
-      "javascript": 159129,
+      "javascript": 160048,
       "typescript": 6547
      }
     },
@@ -659,7 +659,7 @@
          },
          {
           "path": "spec/dist.js",
-          "detail": "61 test files"
+          "detail": "62 test files"
          }
         ],
         "note": ""
@@ -729,18 +729,18 @@
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.81,
+    "size_factor": 0.82,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 12.81,
+   "ksloc": 12.87,
    "classic": {
-    "person_months": 34.93,
-    "schedule_months": 9.6,
-    "cost": 393191
+    "person_months": 35.1,
+    "schedule_months": 9.7,
+    "cost": 395157
    },
    "capture": {
     "tests": 1.0,
@@ -749,21 +749,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 4.44,
+   "reproduce_pm": 4.46,
    "history": {
-    "commits": 7111,
-    "fix_commits": 1584,
-    "authors": 1087,
-    "age_months": 194.9,
+    "commits": 7151,
+    "fix_commits": 1588,
+    "authors": 1094,
+    "age_months": 195.1,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 67.23,
-   "rediscover_pm": 4.03,
-   "replacement_pm": 8.47,
+   "knowledge_pm": 67.52,
+   "rediscover_pm": 4.05,
+   "replacement_pm": 8.51,
    "leverage": 0.91,
    "obsolescence": 0.95,
-   "value_pm": 7.33,
-   "value_cost": 82493,
+   "value_pm": 7.36,
+   "value_cost": 82873,
    "knowledge_at_risk": 0.48,
    "assumptions": {
     "salary": 56286,
@@ -777,26 +777,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 166.3595,
+   "make_buy_ratio": 167.3955,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23705.8,
+   "break_even_price_per_year": 23854.32,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 984075,
-     "input": 24601875,
-     "cached_input": 20911593
+     "output": 1004401,
+     "input": 25110025,
+     "cached_input": 21343521
     },
-    "final_tokens": 328025,
-    "model_cost": 38.62,
-    "agent_hours": 10.93,
-    "human_days": 91.98,
-    "review_days": 7.35,
-    "rediscover_days": 84.63,
-    "calendar_days": 91.98,
-    "build_cost": 49343.08,
-    "yearly_cost": 7401.46,
-    "total_cost": 71547.47
+    "final_tokens": 334800,
+    "model_cost": 39.42,
+    "agent_hours": 11.16,
+    "human_days": 92.55,
+    "review_days": 7.5,
+    "rediscover_days": 85.05,
+    "calendar_days": 92.55,
+    "build_cost": 49650.38,
+    "yearly_cost": 7447.56,
+    "total_cost": 71993.05
    },
    "buy": {
     "via": {

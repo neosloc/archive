@@ -4,9 +4,9 @@
   "url": "https://github.com/fastify/fastify",
   "slug": "fastify-fastify",
   "host": "github.com",
-  "commit": "a319fa2dfcfa03452a555c621afb867634946b23",
-  "committed_at": "2026-11-30T10:41:31+01:00",
-  "evaluated_at": "2026-11-30T15:28:42+00:00",
+  "commit": "45a7975dd39237ec7c129564d6dc5248d3422f08",
+  "committed_at": "2026-12-07T10:46:50+01:00",
+  "evaluated_at": "2026-12-07T15:23:29+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 393,
    "source_files": 53,
-   "source_tokens": 117516,
+   "source_tokens": 117620,
    "languages": {
-    "javascript": 77015,
+    "javascript": 77119,
     "typescript": 40274,
     "shell": 227
    },
@@ -998,9 +998,9 @@
     ],
     "metrics": {
      "source_files": 53,
-     "source_tokens": 117516,
+     "source_tokens": 117620,
      "test_files": 229,
-     "test_tokens": 460233,
+     "test_tokens": 461071,
      "test_ratio": 3.92,
      "modules": 6,
      "modules_within_budget": 0.67,
@@ -1009,7 +1009,7 @@
      ],
      "largest_module": {
       "path": "lib",
-      "tokens": 65763
+      "tokens": 65867
      },
      "typed_ratio": 0.34,
      "python_functions": 0,
@@ -1028,7 +1028,7 @@
       "lib/route.js"
      ],
      "languages": {
-      "javascript": 77015,
+      "javascript": 77119,
       "typescript": 40274,
       "shell": 227
      }
@@ -1204,11 +1204,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 10.44,
+   "ksloc": 10.45,
    "classic": {
-    "person_months": 28.18,
+    "person_months": 28.21,
     "schedule_months": 8.9,
-    "cost": 317255
+    "cost": 317574
    },
    "capture": {
     "tests": 1.0,
@@ -1219,19 +1219,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 3.58,
    "history": {
-    "commits": 4507,
-    "fix_commits": 900,
-    "authors": 973,
-    "age_months": 122.0,
+    "commits": 4510,
+    "fix_commits": 901,
+    "authors": 975,
+    "age_months": 122.3,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 40.53,
+   "knowledge_pm": 40.57,
    "rediscover_pm": 2.43,
-   "replacement_pm": 6.01,
+   "replacement_pm": 6.02,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 5.39,
-   "value_cost": 60715,
+   "value_pm": 5.4,
+   "value_cost": 60773,
    "knowledge_at_risk": 0.4,
    "assumptions": {
     "salary": 56286,
@@ -1245,26 +1245,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 59.8887,
+   "make_buy_ratio": 59.9086,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 16334.02,
+   "break_even_price_per_year": 16339.54,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1735362,
-     "input": 43384050,
-     "cached_input": 36876442
+     "output": 1738190,
+     "input": 43454750,
+     "cached_input": 36936537
     },
-    "final_tokens": 578454,
-    "model_cost": 68.11,
-    "agent_hours": 19.28,
-    "human_days": 63.99,
-    "review_days": 12.96,
+    "final_tokens": 579396,
+    "model_cost": 68.22,
+    "agent_hours": 19.31,
+    "human_days": 64.01,
+    "review_days": 12.98,
     "rediscover_days": 51.03,
-    "calendar_days": 63.99,
-    "build_cost": 34368.39,
-    "yearly_cost": 5155.26,
-    "total_cost": 49834.17
+    "calendar_days": 64.01,
+    "build_cost": 34379.82,
+    "yearly_cost": 5156.97,
+    "total_cost": 49850.74
    },
    "buy": {
     "via": {
