@@ -4,9 +4,9 @@
   "url": "https://github.com/nats-io/nats-server",
   "slug": "nats-io-nats-server",
   "host": "github.com",
-  "commit": "e3ade0ac2d3652953036f86d24ae422a91aa0d7c",
-  "committed_at": "2026-12-04T11:41:19Z",
-  "evaluated_at": "2026-12-07T15:26:10+00:00",
+  "commit": "1d46c4915de5fbed38993454baa9f0d9e9cca09d",
+  "committed_at": "2026-12-12T19:18:04-05:00",
+  "evaluated_at": "2026-12-14T20:57:19+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 600,
    "source_files": 130,
-   "source_tokens": 1185236,
+   "source_tokens": 1209091,
    "languages": {
-    "go": 1182694,
+    "go": 1206549,
     "shell": 2542
    },
    "git": true
@@ -586,7 +586,7 @@
         "evidence": [
          {
           "path": "server/accounts.go",
-          "detail": "2 matches"
+          "detail": "4 matches"
          },
          {
           "path": "server/certstore/certstore_windows.go",
@@ -890,10 +890,6 @@
          {
           "path": "server/websocket.go",
           "detail": "2 matches"
-         },
-         {
-          "path": "server/filestore.go",
-          "detail": "1 match"
          },
          {
           "path": "server/leafnode.go",
@@ -1465,10 +1461,10 @@
     ],
     "metrics": {
      "source_files": 130,
-     "source_tokens": 1185236,
+     "source_tokens": 1209091,
      "test_files": 135,
-     "test_tokens": 2536404,
-     "test_ratio": 2.14,
+     "test_tokens": 2611148,
+     "test_ratio": 2.16,
      "modules": 21,
      "modules_within_budget": 0.95,
      "oversized_files": [
@@ -1476,20 +1472,20 @@
       "server/filestore.go",
       "server/stream.go",
       "server/client.go",
-      "server/consumer.go",
       "server/opts.go",
+      "server/consumer.go",
       "server/mqtt.go",
       "server/raft.go",
       "server/jetstream_api.go",
-      "server/monitor.go",
-      "server/jetstream_errors_generated.go",
       "server/server.go",
       "server/accounts.go",
+      "server/monitor.go",
+      "server/jetstream_errors_generated.go",
       "server/leafnode.go",
+      "server/reload.go",
       "server/events.go",
       "server/gateway.go",
       "server/route.go",
-      "server/reload.go",
       "server/jetstream.go",
       "server/memstore.go",
       "server/auth.go",
@@ -1497,7 +1493,7 @@
      ],
      "largest_module": {
       "path": "server",
-      "tokens": 1110965
+      "tokens": 1134820
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -1508,7 +1504,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 1182694,
+      "go": 1206549,
       "shell": 2542
      }
     },
@@ -1626,33 +1622,33 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 47.0,
+   "retrofit_person_days": 47.3,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 4.4,
     "events": 0.0,
-    "identity": 13.1,
+    "identity": 13.2,
     "ergonomics": 3.3,
     "embeddability": 0.0,
-    "extensibility": 13.1,
+    "extensibility": 13.2,
     "observability": 4.4,
-    "legibility": 8.7
+    "legibility": 8.8
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 2.18,
+    "size_factor": 2.2,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 116.19,
+   "ksloc": 118.63,
    "classic": {
-    "person_months": 353.72,
-    "schedule_months": 23.3,
-    "cost": 3981882
+    "person_months": 361.52,
+    "schedule_months": 23.4,
+    "cost": 4069689
    },
    "capture": {
     "tests": 1.0,
@@ -1661,21 +1657,21 @@
     "capture": 0.7
    },
    "agent_factor": 0.24,
-   "reproduce_pm": 83.12,
+   "reproduce_pm": 84.96,
    "history": {
-    "commits": 8927,
-    "fix_commits": 2674,
+    "commits": 8977,
+    "fix_commits": 2692,
     "authors": 316,
-    "age_months": 169.1,
+    "age_months": 169.4,
     "months_since_last": 0.1
    },
-   "knowledge_pm": 98.12,
-   "rediscover_pm": 29.43,
-   "replacement_pm": 112.56,
+   "knowledge_pm": 98.72,
+   "rediscover_pm": 29.62,
+   "replacement_pm": 114.57,
    "leverage": 0.96,
    "obsolescence": 0.95,
-   "value_pm": 102.48,
-   "value_cost": 1153582,
+   "value_pm": 104.31,
+   "value_cost": 1174244,
    "knowledge_at_risk": 0.26,
    "assumptions": {
     "salary": 56286,
@@ -1689,26 +1685,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 702.6865,
+   "make_buy_ratio": 709.5223,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 191216.95,
+   "break_even_price_per_year": 193079.77,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 11271591,
-     "input": 281789775,
-     "cached_input": 239521308
+     "output": 11569535,
+     "input": 289238375,
+     "cached_input": 245852618
     },
-    "final_tokens": 3757197,
-    "model_cost": 442.41,
-    "agent_hours": 125.24,
-    "human_days": 738.26,
-    "review_days": 120.23,
-    "rediscover_days": 618.03,
-    "calendar_days": 738.26,
-    "build_cost": 396185.09,
-    "yearly_cost": 59427.76,
-    "total_cost": 574468.38
+    "final_tokens": 3856511,
+    "model_cost": 454.1,
+    "agent_hours": 128.55,
+    "human_days": 745.43,
+    "review_days": 123.41,
+    "rediscover_days": 622.02,
+    "calendar_days": 745.43,
+    "build_cost": 400039.21,
+    "yearly_cost": 60005.88,
+    "total_cost": 580056.85
    },
    "buy": {
     "via": {

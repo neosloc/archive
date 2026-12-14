@@ -1,7 +1,7 @@
 {
  "title": "vapor/vapor",
  "slug": "vapor-vapor",
- "date": "2026-12-07T15:25:56+00:00",
+ "date": "2026-12-14T20:56:52+00:00",
  "repo_url": "https://github.com/vapor/vapor",
  "index": 1.44,
  "assessed": 9,
@@ -11,13 +11,13 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 8.7021,
+ "make_buy_ratio": 9.2312,
  "languages": [
   "swift",
   "shell"
  ],
- "cocomo_cost": 491962,
- "cocomo_pm": 43.7,
- "value_cost": 43491,
- "value_pm": 3.86
+ "cocomo_cost": 519031,
+ "cocomo_pm": 46.11,
+ "value_cost": 45884,
+ "value_pm": 4.08
 }

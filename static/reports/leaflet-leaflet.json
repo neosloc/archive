@@ -4,20 +4,20 @@
   "url": "https://github.com/Leaflet/Leaflet",
   "slug": "leaflet-leaflet",
   "host": "github.com",
-  "commit": "c1ad6f678b67a90e9ecc6c1a27cf75074193ff96",
-  "committed_at": "2026-12-07T00:04:25+02:00",
-  "evaluated_at": "2026-12-07T15:23:56+00:00",
+  "commit": "63454143dfb6a0f3caae5644bb8f4979299e1c5a",
+  "committed_at": "2026-12-13T21:41:49+02:00",
+  "evaluated_at": "2026-12-14T20:55:02+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/Leaflet/Leaflet",
   "inventory": {
-   "files": 893,
+   "files": 894,
    "source_files": 77,
-   "source_tokens": 166595,
+   "source_tokens": 166812,
    "languages": {
-    "javascript": 160048,
+    "javascript": 160265,
     "typescript": 6547
    },
    "git": true
@@ -584,10 +584,10 @@
     ],
     "metrics": {
      "source_files": 77,
-     "source_tokens": 166595,
+     "source_tokens": 166812,
      "test_files": 62,
-     "test_tokens": 167206,
-     "test_ratio": 1.0,
+     "test_tokens": 168341,
+     "test_ratio": 1.01,
      "modules": 16,
      "modules_within_budget": 1.0,
      "oversized_files": [
@@ -601,7 +601,7 @@
      "typed_ratio": 0.04,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 364,
+     "import_edges": 363,
      "import_graph": true,
      "max_fan_out": 42,
      "import_cycles": 4,
@@ -633,7 +633,7 @@
       "src/map/handler/TapHoldHandler.js"
      ],
      "languages": {
-      "javascript": 160048,
+      "javascript": 160265,
       "typescript": 6547
      }
     },
@@ -716,14 +716,14 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 15.9,
+   "retrofit_person_days": 16.0,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.8,
     "ergonomics": 3.7,
     "embeddability": 0.8,
     "extensibility": 4.9,
-    "observability": 2.4,
+    "observability": 2.5,
     "legibility": 3.3
    },
    "wrappability": "moderate retrofit",
@@ -736,11 +736,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 12.87,
+   "ksloc": 12.88,
    "classic": {
-    "person_months": 35.1,
+    "person_months": 35.12,
     "schedule_months": 9.7,
-    "cost": 395157
+    "cost": 395318
    },
    "capture": {
     "tests": 1.0,
@@ -751,19 +751,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 4.46,
    "history": {
-    "commits": 7151,
+    "commits": 7165,
     "fix_commits": 1588,
-    "authors": 1094,
-    "age_months": 195.1,
+    "authors": 1104,
+    "age_months": 195.4,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 67.52,
-   "rediscover_pm": 4.05,
+   "knowledge_pm": 67.59,
+   "rediscover_pm": 4.06,
    "replacement_pm": 8.51,
    "leverage": 0.91,
    "obsolescence": 0.95,
-   "value_pm": 7.36,
-   "value_cost": 82873,
+   "value_pm": 7.37,
+   "value_cost": 82931,
    "knowledge_at_risk": 0.48,
    "assumptions": {
     "salary": 56286,
@@ -777,26 +777,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 167.3955,
+   "make_buy_ratio": 167.8304,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23854.32,
+   "break_even_price_per_year": 23916.66,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1004401,
-     "input": 25110025,
-     "cached_input": 21343521
+     "output": 1008461,
+     "input": 25211525,
+     "cached_input": 21429796
     },
-    "final_tokens": 334800,
-    "model_cost": 39.42,
-    "agent_hours": 11.16,
-    "human_days": 92.55,
-    "review_days": 7.5,
-    "rediscover_days": 85.05,
-    "calendar_days": 92.55,
-    "build_cost": 49650.38,
-    "yearly_cost": 7447.56,
-    "total_cost": 71993.05
+    "final_tokens": 336153,
+    "model_cost": 39.58,
+    "agent_hours": 11.21,
+    "human_days": 92.79,
+    "review_days": 7.53,
+    "rediscover_days": 85.26,
+    "calendar_days": 92.79,
+    "build_cost": 49779.36,
+    "yearly_cost": 7466.9,
+    "total_cost": 72180.07
    },
    "buy": {
     "via": {

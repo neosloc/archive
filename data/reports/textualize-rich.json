@@ -4,9 +4,9 @@
   "url": "https://github.com/Textualize/rich",
   "slug": "textualize-rich",
   "host": "github.com",
-  "commit": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
-  "committed_at": "2026-11-07T11:26:07Z",
-  "evaluated_at": "2026-11-09T12:53:23+00:00",
+  "commit": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+  "committed_at": "2026-12-14T10:37:02Z",
+  "evaluated_at": "2026-12-14T20:54:32+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -889,19 +889,19 @@
    "agent_factor": 0.17,
    "reproduce_pm": 16.65,
    "history": {
-    "commits": 3394,
+    "commits": 3395,
     "fix_commits": 598,
     "authors": 303,
-    "age_months": 83.9,
-    "months_since_last": 0.1
+    "age_months": 85.1,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 28.93,
+   "knowledge_pm": 28.94,
    "rediscover_pm": 4.34,
-   "replacement_pm": 20.98,
+   "replacement_pm": 20.99,
    "leverage": 1.0,
    "obsolescence": 0.95,
    "value_pm": 19.94,
-   "value_cost": 224420,
+   "value_cost": 224428,
    "knowledge_at_risk": 0.21,
    "assumptions": {
     "salary": 56286,

@@ -4,20 +4,20 @@
   "url": "https://github.com/geopython/pygeoapi",
   "slug": "geopython-pygeoapi",
   "host": "github.com",
-  "commit": "3a2f601b7107b2aef651aa1c7f6d7017a4451f49",
-  "committed_at": "2026-11-26T16:14:21-05:00",
-  "evaluated_at": "2026-11-30T15:28:44+00:00",
+  "commit": "848ee744bf25a67ce8a8d224b5f83e81cbb35eb0",
+  "committed_at": "2026-12-14T11:51:59-05:00",
+  "evaluated_at": "2026-12-14T20:54:39+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/geopython/pygeoapi",
   "inventory": {
-   "files": 490,
+   "files": 492,
    "source_files": 98,
-   "source_tokens": 292573,
+   "source_tokens": 293281,
    "languages": {
-    "python": 290847,
+    "python": 291555,
     "shell": 1328,
     "javascript": 398
    },
@@ -249,7 +249,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "37 semver tags, latest 0.24.0",
+      "detail": "38 semver tags, latest 0.25.0",
       "path": null,
       "weight": 1
      }
@@ -273,7 +273,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "37 semver tags, latest 0.24.0"
+          "detail": "38 semver tags, latest 0.25.0"
          }
         ],
         "note": ""
@@ -1694,9 +1694,9 @@
     ],
     "metrics": {
      "source_files": 98,
-     "source_tokens": 292573,
+     "source_tokens": 293281,
      "test_files": 78,
-     "test_tokens": 160132,
+     "test_tokens": 160625,
      "test_ratio": 0.55,
      "modules": 14,
      "modules_within_budget": 0.79,
@@ -1706,11 +1706,11 @@
      ],
      "largest_module": {
       "path": "pygeoapi/provider",
-      "tokens": 124779
+      "tokens": 125419
      },
      "typed_ratio": 0.45,
-     "python_functions": 816,
-     "python_annotated": 371,
+     "python_functions": 818,
+     "python_annotated": 372,
      "import_edges": 292,
      "import_graph": true,
      "max_fan_out": 14,
@@ -1733,7 +1733,7 @@
       "pygeoapi/util.py"
      ],
      "languages": {
-      "python": 290847,
+      "python": 291555,
       "shell": 1328,
       "javascript": 398
      }
@@ -1823,11 +1823,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 23.69,
+   "ksloc": 23.75,
    "classic": {
-    "person_months": 66.61,
+    "person_months": 66.79,
     "schedule_months": 12.3,
-    "cost": 749848
+    "cost": 751876
    },
    "capture": {
     "tests": 1.0,
@@ -1836,21 +1836,21 @@
     "capture": 1.0
    },
    "agent_factor": 0.1,
-   "reproduce_pm": 6.66,
+   "reproduce_pm": 6.68,
    "history": {
-    "commits": 1548,
-    "fix_commits": 370,
+    "commits": 1559,
+    "fix_commits": 372,
     "authors": 148,
-    "age_months": 105.3,
-    "months_since_last": 0.1
+    "age_months": 105.9,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 15.14,
+   "knowledge_pm": 15.24,
    "rediscover_pm": 0.0,
-   "replacement_pm": 6.66,
+   "replacement_pm": 6.68,
    "leverage": 0.91,
    "obsolescence": 0.9,
-   "value_pm": 5.47,
-   "value_cost": 61581,
+   "value_pm": 5.49,
+   "value_cost": 61748,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -1864,26 +1864,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 8.6434,
+   "make_buy_ratio": 8.6664,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 2097.21,
+   "break_even_price_per_year": 2103.5,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1358115,
-     "input": 33952875,
-     "cached_input": 28859943
+     "output": 1361718,
+     "input": 34042950,
+     "cached_input": 28936507
     },
-    "final_tokens": 452705,
-    "model_cost": 53.31,
-    "agent_hours": 15.09,
-    "human_days": 9.05,
-    "review_days": 9.05,
+    "final_tokens": 453906,
+    "model_cost": 53.45,
+    "agent_hours": 15.13,
+    "human_days": 9.08,
+    "review_days": 9.08,
     "rediscover_days": 0.0,
-    "calendar_days": 9.05,
-    "build_cost": 4906.73,
-    "yearly_cost": 736.01,
-    "total_cost": 7114.77
+    "calendar_days": 9.08,
+    "build_cost": 4919.75,
+    "yearly_cost": 737.96,
+    "total_cost": 7133.64
    },
    "buy": {
     "via": {

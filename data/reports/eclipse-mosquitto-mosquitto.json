@@ -4,9 +4,9 @@
   "url": "https://github.com/eclipse-mosquitto/mosquitto",
   "slug": "eclipse-mosquitto-mosquitto",
   "host": "github.com",
-  "commit": "6e68a2bd405bd8c87313e865ada9c954ded7ca32",
-  "committed_at": "2026-12-04T08:17:44Z",
-  "evaluated_at": "2026-12-07T15:26:15+00:00",
+  "commit": "bc585281971cd97e7830655b57c2af93c8de4a03",
+  "committed_at": "2026-12-10T10:44:23Z",
+  "evaluated_at": "2026-12-14T20:57:10+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 1951,
    "source_files": 355,
-   "source_tokens": 642010,
+   "source_tokens": 641971,
    "languages": {
-    "c": 579237,
+    "c": 579198,
     "python": 27048,
     "javascript": 18564,
     "cpp": 14049,
@@ -290,7 +290,7 @@
     ],
     "metrics": {
      "source_files": 355,
-     "source_tokens": 642010,
+     "source_tokens": 641971,
      "test_files": 690,
      "test_tokens": 539780,
      "test_ratio": 0.84,
@@ -306,7 +306,7 @@
      ],
      "largest_module": {
       "path": "src",
-      "tokens": 202309
+      "tokens": 202147
      },
      "typed_ratio": 0.94,
      "python_functions": 49,
@@ -317,7 +317,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "c": 579237,
+      "c": 579198,
       "python": 27048,
       "javascript": 18564,
       "cpp": 14049,
@@ -413,9 +413,9 @@
   "value": {
    "ksloc": 57.86,
    "classic": {
-    "person_months": 170.11,
+    "person_months": 170.1,
     "schedule_months": 17.6,
-    "cost": 1914973
+    "cost": 1914834
    },
    "capture": {
     "tests": 1.0,
@@ -426,19 +426,19 @@
    "agent_factor": 0.21,
    "reproduce_pm": 36.15,
    "history": {
-    "commits": 4634,
-    "fix_commits": 1613,
+    "commits": 4637,
+    "fix_commits": 1614,
     "authors": 196,
-    "age_months": 151.0,
+    "age_months": 151.2,
     "months_since_last": 0.1
    },
-   "knowledge_pm": 55.43,
-   "rediscover_pm": 13.86,
+   "knowledge_pm": 55.47,
+   "rediscover_pm": 13.87,
    "replacement_pm": 50.01,
    "leverage": 0.78,
    "obsolescence": 0.9,
    "value_pm": 35.16,
-   "value_cost": 395809,
+   "value_cost": 395858,
    "knowledge_at_risk": 0.28,
    "assumptions": {
     "salary": 56286,
@@ -452,26 +452,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 57.3995,
+   "make_buy_ratio": 57.4378,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 83312.08,
+   "break_even_price_per_year": 83366.22,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3593520,
-     "input": 89838000,
-     "cached_input": 76362300
+     "output": 3593400,
+     "input": 89835000,
+     "cached_input": 76359750
     },
-    "final_tokens": 1197840,
-    "model_cost": 141.05,
+    "final_tokens": 1197800,
+    "model_cost": 141.04,
     "agent_hours": 39.93,
-    "human_days": 327.0,
-    "review_days": 35.94,
-    "rediscover_days": 291.06,
-    "calendar_days": 327.0,
-    "build_cost": 175426.05,
-    "yearly_cost": 26313.91,
-    "total_cost": 254367.77
+    "human_days": 327.2,
+    "review_days": 35.93,
+    "rediscover_days": 291.27,
+    "calendar_days": 327.2,
+    "build_cost": 175537.97,
+    "yearly_cost": 26330.7,
+    "total_cost": 254530.06
    },
    "buy": {
     "via": {
@@ -480,21 +480,21 @@
     },
     "adoption_minutes": {
      "install": 60,
-     "first_use": 3846.03,
-     "total": 3906.03
+     "first_use": 3845.91,
+     "total": 3905.91
     },
     "tokens": {
-     "output": 488253,
-     "input": 12206325,
-     "cached_input": 10375376
+     "output": 488238,
+     "input": 12205950,
+     "cached_input": 10375057
     },
     "model_cost": 19.16,
     "upgrade_minutes_per_year": 15,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 4381.28,
+    "fixed_cost": 4381.15,
     "yearly_cost": 16.75,
-    "total_cost": 4431.53
+    "total_cost": 4431.4
    },
    "assumptions": {
     "day_rate": 536.05,

@@ -4,9 +4,9 @@
   "url": "https://github.com/pydantic/pydantic",
   "slug": "pydantic-pydantic",
   "host": "github.com",
-  "commit": "25159a92911c8460af656975e2605d969cd2d0bc",
-  "committed_at": "2026-12-07T14:43:17+01:00",
-  "evaluated_at": "2026-12-07T15:24:12+00:00",
+  "commit": "42b926def1c5980216035d0144c5f365fbd8791b",
+  "committed_at": "2026-12-14T18:07:09Z",
+  "evaluated_at": "2026-12-14T20:55:15+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 3590,
    "source_files": 211,
-   "source_tokens": 812462,
+   "source_tokens": 812484,
    "languages": {
-    "python": 467887,
+    "python": 467909,
     "rust": 343196,
     "javascript": 1092,
     "shell": 287
@@ -833,9 +833,9 @@
     ],
     "metrics": {
      "source_files": 211,
-     "source_tokens": 812462,
+     "source_tokens": 812484,
      "test_files": 3098,
-     "test_tokens": 1693364,
+     "test_tokens": 1693640,
      "test_ratio": 2.08,
      "modules": 20,
      "modules_within_budget": 0.6,
@@ -852,7 +852,7 @@
      ],
      "largest_module": {
       "path": "pydantic",
-      "tokens": 177967
+      "tokens": 177990
      },
      "typed_ratio": 0.99,
      "python_functions": 1352,
@@ -890,7 +890,7 @@
       "pydantic/types.py"
      ],
      "languages": {
-      "python": 467887,
+      "python": 467909,
       "rust": 343196,
       "javascript": 1092,
       "shell": 287
@@ -1029,9 +1029,9 @@
   "value": {
    "ksloc": 67.19,
    "classic": {
-    "person_months": 199.0,
+    "person_months": 199.01,
     "schedule_months": 18.7,
-    "cost": 2240187
+    "cost": 2240327
    },
    "capture": {
     "tests": 1.0,
@@ -1042,19 +1042,19 @@
    "agent_factor": 0.1,
    "reproduce_pm": 19.9,
    "history": {
-    "commits": 5984,
-    "fix_commits": 1266,
-    "authors": 863,
-    "age_months": 115.1,
+    "commits": 5998,
+    "fix_commits": 1267,
+    "authors": 869,
+    "age_months": 115.4,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 55.24,
+   "knowledge_pm": 55.33,
    "rediscover_pm": 0.0,
    "replacement_pm": 19.9,
    "leverage": 0.95,
    "obsolescence": 0.95,
    "value_pm": 18.02,
-   "value_cost": 202842,
+   "value_cost": 202855,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -1068,26 +1068,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 379.1312,
+   "make_buy_ratio": 379.1763,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 13092.66,
+   "break_even_price_per_year": 13094.22,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 7517478,
-     "input": 187936950,
-     "cached_input": 159746407
+     "output": 7518372,
+     "input": 187959300,
+     "cached_input": 159765405
     },
-    "final_tokens": 2505826,
-    "model_cost": 295.06,
-    "agent_hours": 83.53,
+    "final_tokens": 2506124,
+    "model_cost": 295.1,
+    "agent_hours": 83.54,
     "human_days": 50.12,
     "review_days": 50.12,
     "rediscover_days": 0.0,
     "calendar_days": 50.12,
-    "build_cost": 27159.9,
-    "yearly_cost": 4073.99,
-    "total_cost": 39381.86
+    "build_cost": 27163.13,
+    "yearly_cost": 4074.47,
+    "total_cost": 39386.54
    },
    "buy": {
     "via": {

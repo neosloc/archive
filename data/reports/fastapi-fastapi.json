@@ -4,20 +4,20 @@
   "url": "https://github.com/fastapi/fastapi",
   "slug": "fastapi-fastapi",
   "host": "github.com",
-  "commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
-  "committed_at": "2026-12-05T13:23:57+01:00",
-  "evaluated_at": "2026-12-07T15:23:48+00:00",
+  "commit": "37949d8ed5ff3be17e3ef776e8dd41f991707001",
+  "committed_at": "2026-12-14T19:07:52+01:00",
+  "evaluated_at": "2026-12-14T20:54:53+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/fastapi/fastapi",
   "inventory": {
-   "files": 3291,
-   "source_files": 563,
-   "source_tokens": 301654,
+   "files": 3302,
+   "source_files": 568,
+   "source_tokens": 303799,
    "languages": {
-    "python": 301247,
+    "python": 303392,
     "javascript": 266,
     "shell": 141
    },
@@ -33,7 +33,7 @@
     "service": [
      {
       "path": "docs_src/stream_data/tutorial001.py",
-      "detail": "fastapi/flask: 466 route declarations"
+      "detail": "fastapi/flask: 472 route declarations"
      },
      {
       "path": "docs_src/debugging/tutorial001.py",
@@ -74,7 +74,7 @@
     "evidence": [
      {
       "signal": "L1 routes",
-      "detail": "fastapi/flask: 466 route declarations",
+      "detail": "fastapi/flask: 472 route declarations",
       "path": "docs_src/stream_data/tutorial001.py",
       "weight": 1
      },
@@ -92,9 +92,9 @@
      }
     ],
     "metrics": {
-     "route_declarations": 466,
+     "route_declarations": 472,
      "routes_by_framework": {
-      "fastapi/flask": 466
+      "fastapi/flask": 472
      },
      "spec_files": 0,
      "spec_operations": 0,
@@ -120,7 +120,7 @@
         "evidence": [
          {
           "path": "docs_src/stream_data/tutorial001.py",
-          "detail": "fastapi/flask: 466 route declarations"
+          "detail": "fastapi/flask: 472 route declarations"
          }
         ],
         "note": ""
@@ -295,7 +295,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "361 semver tags, latest 0.165.2",
+      "detail": "365 semver tags, latest 0.168.1",
       "path": null,
       "weight": 1
      }
@@ -319,7 +319,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "361 semver tags, latest 0.165.2"
+          "detail": "365 semver tags, latest 0.168.1"
          }
         ],
         "note": ""
@@ -426,7 +426,7 @@
      },
      {
       "signal": "L2 outbound",
-      "detail": "43 matches",
+      "detail": "44 matches",
       "path": "fastapi/routing.py",
       "weight": 1
      }
@@ -462,7 +462,7 @@
          },
          {
           "path": "fastapi/routing.py",
-          "detail": "43 matches"
+          "detail": "44 matches"
          },
          {
           "path": "docs_src/websockets_/tutorial003.py",
@@ -563,7 +563,7 @@
         "evidence": [
          {
           "path": "fastapi/routing.py",
-          "detail": "43 matches"
+          "detail": "44 matches"
          },
          {
           "path": "docs_src/websockets_/tutorial003.py",
@@ -775,12 +775,12 @@
           "detail": "17 matches"
          },
          {
-          "path": "fastapi/security/oauth2.py",
-          "detail": "12 matches"
+          "path": "fastapi/dependencies/utils.py",
+          "detail": "13 matches"
          },
          {
-          "path": "fastapi/dependencies/utils.py",
-          "detail": "11 matches"
+          "path": "fastapi/security/oauth2.py",
+          "detail": "12 matches"
          },
          {
           "path": "docs_src/security/tutorial005.py",
@@ -807,11 +807,19 @@
           "detail": "4 matches"
          },
          {
-          "path": "fastapi/middleware/asyncexitstack.py",
+          "path": "fastapi/params.py",
+          "detail": "3 matches"
+         },
+         {
+          "path": "docs_src/events/github/main.py",
           "detail": "2 matches"
          },
          {
-          "path": "fastapi/params.py",
+          "path": "docs_src/events/github/main_non_an.py",
+          "detail": "2 matches"
+         },
+         {
+          "path": "fastapi/middleware/asyncexitstack.py",
           "detail": "2 matches"
          },
          {
@@ -820,6 +828,30 @@
          },
          {
           "path": "docs_src/dependencies/tutorial008e_non_an.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/dependencies/tutorial010b.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/dependencies/tutorial010b_non_an.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/sql_databases/tutorial001.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/sql_databases/tutorial001_non_an.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/sql_databases/tutorial002.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/sql_databases/tutorial002_non_an.py",
           "detail": "1 match"
          },
          {
@@ -1504,6 +1536,14 @@
           "detail": "1 match"
          },
          {
+          "path": "docs_src/dependencies/tutorial010b.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/dependencies/tutorial010b_non_an.py",
+          "detail": "1 match"
+         },
+         {
           "path": "docs_src/dependencies/tutorial011.py",
           "detail": "1 match"
          },
@@ -1521,6 +1561,14 @@
          },
          {
           "path": "docs_src/encoder/tutorial001.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/events/github/main.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/events/github/main_non_an.py",
           "detail": "1 match"
          },
          {
@@ -3128,8 +3176,16 @@
           "detail": "5 matches"
          },
          {
+          "path": "fastapi/dependencies/utils.py",
+          "detail": "4 matches"
+         },
+         {
           "path": "fastapi/sse.py",
           "detail": "3 matches"
+         },
+         {
+          "path": "fastapi/params.py",
+          "detail": "2 matches"
          },
          {
           "path": "docs_src/dependencies/tutorial008c.py",
@@ -3160,15 +3216,7 @@
           "detail": "1 match"
          },
          {
-          "path": "fastapi/dependencies/utils.py",
-          "detail": "1 match"
-         },
-         {
           "path": "fastapi/encoders.py",
-          "detail": "1 match"
-         },
-         {
-          "path": "fastapi/params.py",
           "detail": "1 match"
          },
          {
@@ -3726,12 +3774,12 @@
      }
     ],
     "metrics": {
-     "source_files": 563,
-     "source_tokens": 301654,
-     "test_files": 676,
-     "test_tokens": 893694,
-     "test_ratio": 2.96,
-     "modules": 108,
+     "source_files": 568,
+     "source_tokens": 303799,
+     "test_files": 681,
+     "test_tokens": 897544,
+     "test_ratio": 2.95,
+     "modules": 109,
      "modules_within_budget": 0.99,
      "oversized_files": [
       "fastapi/routing.py",
@@ -3741,12 +3789,12 @@
      ],
      "largest_module": {
       "path": "fastapi",
-      "tokens": 159272
+      "tokens": 160146
      },
      "typed_ratio": 0.84,
-     "python_functions": 1241,
-     "python_annotated": 1038,
-     "import_edges": 612,
+     "python_functions": 1255,
+     "python_annotated": 1054,
+     "import_edges": 622,
      "import_graph": true,
      "max_fan_out": 15,
      "import_cycles": 2,
@@ -3762,7 +3810,7 @@
       "fastapi/utils.py"
      ],
      "languages": {
-      "python": 301247,
+      "python": 303392,
       "javascript": 266,
       "shell": 141
      }
@@ -3789,7 +3837,7 @@
          },
          {
           "path": "docs_src/app_testing/app_a/test_main.py",
-          "detail": "676 test files"
+          "detail": "681 test files"
          }
         ],
         "note": ""
@@ -3908,13 +3956,13 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 19.2,
+   "retrofit_person_days": 19.3,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 2.2,
     "events": 2.2,
     "identity": 0.0,
-    "ergonomics": 1.6,
+    "ergonomics": 1.7,
     "embeddability": 0.0,
     "extensibility": 6.6,
     "observability": 2.2,
@@ -3930,11 +3978,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 29.53,
+   "ksloc": 29.69,
    "classic": {
-    "person_months": 83.94,
+    "person_months": 84.42,
     "schedule_months": 13.5,
-    "cost": 944903
+    "cost": 950314
    },
    "capture": {
     "tests": 1.0,
@@ -3943,21 +3991,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 10.66,
+   "reproduce_pm": 10.72,
    "history": {
-    "commits": 8179,
+    "commits": 8193,
     "fix_commits": 571,
     "authors": 920,
-    "age_months": 96.0,
-    "months_since_last": 0.1
+    "age_months": 96.3,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 52.31,
+   "knowledge_pm": 52.38,
    "rediscover_pm": 3.14,
-   "replacement_pm": 13.8,
+   "replacement_pm": 13.86,
    "leverage": 1.0,
    "obsolescence": 0.95,
-   "value_pm": 13.11,
-   "value_cost": 147571,
+   "value_pm": 13.17,
+   "value_cost": 148269,
    "knowledge_at_risk": 0.23,
    "assumptions": {
     "salary": 56286,
@@ -3971,26 +4019,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 88.5597,
+   "make_buy_ratio": 88.6891,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23828.21,
+   "break_even_price_per_year": 23863.42,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3591473,
-     "input": 89786825,
-     "cached_input": 76318801
+     "output": 3609497,
+     "input": 90237425,
+     "cached_input": 76701811
     },
-    "final_tokens": 1197157,
-    "model_cost": 140.97,
-    "agent_hours": 39.91,
-    "human_days": 92.76,
-    "review_days": 26.82,
+    "final_tokens": 1203165,
+    "model_cost": 141.67,
+    "agent_hours": 40.11,
+    "human_days": 92.89,
+    "review_days": 26.95,
     "rediscover_days": 65.94,
-    "calendar_days": 92.76,
-    "build_cost": 49862.78,
-    "yearly_cost": 7479.42,
-    "total_cost": 72301.03
+    "calendar_days": 92.89,
+    "build_cost": 49935.63,
+    "yearly_cost": 7490.34,
+    "total_cost": 72406.66
    },
    "buy": {
     "via": {

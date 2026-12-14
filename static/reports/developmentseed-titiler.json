@@ -4,9 +4,9 @@
   "url": "https://github.com/developmentseed/titiler",
   "slug": "developmentseed-titiler",
   "host": "github.com",
-  "commit": "89c6bc709283b54658157dcdec63da17de09de12",
-  "committed_at": "2026-12-07T15:19:29+01:00",
-  "evaluated_at": "2026-12-07T15:23:27+00:00",
+  "commit": "6fc44952e7024f8427d557d50544f5fae5cfccbe",
+  "committed_at": "2026-12-14T14:39:24+01:00",
+  "evaluated_at": "2026-12-14T20:54:41+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 529,
    "source_files": 52,
-   "source_tokens": 103179,
+   "source_tokens": 103190,
    "languages": {
-    "python": 103179
+    "python": 103190
    },
    "git": true
   },
@@ -897,7 +897,7 @@
     ],
     "metrics": {
      "source_files": 52,
-     "source_tokens": 103179,
+     "source_tokens": 103190,
      "test_files": 45,
      "test_tokens": 74622,
      "test_ratio": 0.72,
@@ -924,7 +924,7 @@
       "src/titiler/core/titiler/core/telemetry.py"
      ],
      "languages": {
-      "python": 103179
+      "python": 103190
      }
     },
     "gaps": [
@@ -1080,19 +1080,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 3.25,
    "history": {
-    "commits": 1101,
+    "commits": 1106,
     "fix_commits": 162,
-    "authors": 102,
-    "age_months": 84.1,
+    "authors": 103,
+    "age_months": 84.3,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 8.75,
-   "rediscover_pm": 0.52,
+   "knowledge_pm": 8.77,
+   "rediscover_pm": 0.53,
    "replacement_pm": 3.77,
    "leverage": 0.95,
    "obsolescence": 0.95,
    "value_pm": 3.4,
-   "value_cost": 38312,
+   "value_cost": 38327,
    "knowledge_at_risk": 0.14,
    "assumptions": {
     "salary": 56286,
@@ -1106,26 +1106,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 346.2141,
+   "make_buy_ratio": 351.0812,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 3863.7,
+   "break_even_price_per_year": 3918.18,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 535260,
-     "input": 13381500,
-     "cached_input": 11374275
+     "output": 535293,
+     "input": 13382325,
+     "cached_input": 11374976
     },
-    "final_tokens": 178420,
+    "final_tokens": 178431,
     "model_cost": 21.01,
     "agent_hours": 5.95,
-    "human_days": 14.92,
+    "human_days": 15.13,
     "review_days": 4.0,
-    "rediscover_days": 10.92,
-    "calendar_days": 14.92,
-    "build_cost": 8017.02,
-    "yearly_cost": 1202.55,
-    "total_cost": 11624.68
+    "rediscover_days": 11.13,
+    "calendar_days": 15.13,
+    "build_cost": 8129.73,
+    "yearly_cost": 1219.46,
+    "total_cost": 11788.1
    },
    "buy": {
     "via": {

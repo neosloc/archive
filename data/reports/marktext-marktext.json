@@ -4,20 +4,20 @@
   "url": "https://github.com/marktext/marktext",
   "slug": "marktext-marktext",
   "host": "github.com",
-  "commit": "9e3bee9d4076f3587fae93b0688e068d5cd07665",
-  "committed_at": "2026-12-02T13:15:13+08:00",
-  "evaluated_at": "2026-12-07T15:25:23+00:00",
+  "commit": "285d14d72eea79c3f223c48517670ac779bf9edc",
+  "committed_at": "2026-12-14T03:37:34Z",
+  "evaluated_at": "2026-12-14T20:56:33+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/marktext/marktext",
   "inventory": {
-   "files": 2114,
+   "files": 2115,
    "source_files": 697,
-   "source_tokens": 880721,
+   "source_tokens": 880847,
    "languages": {
-    "typescript": 754272,
+    "typescript": 754398,
     "vue": 106115,
     "javascript": 19198,
     "python": 1136
@@ -1288,6 +1288,10 @@
          {
           "path": null,
           "detail": "2 of 4 environment variables named in the docs"
+         },
+         {
+          "path": "docs/assets/sponsors/current.svg",
+          "detail": "1 match"
          }
         ],
         "note": ""
@@ -1695,9 +1699,9 @@
     ],
     "metrics": {
      "source_files": 697,
-     "source_tokens": 880721,
-     "test_files": 871,
-     "test_tokens": 1134693,
+     "source_tokens": 880847,
+     "test_files": 872,
+     "test_tokens": 1135736,
      "test_ratio": 1.29,
      "modules": 177,
      "modules_within_budget": 0.99,
@@ -1893,7 +1897,7 @@
       "packages/muya/src/utils/turndownService/index.ts"
      ],
      "languages": {
-      "typescript": 754272,
+      "typescript": 754398,
       "vue": 106115,
       "javascript": 19198,
       "python": 1136
@@ -1921,7 +1925,7 @@
          },
          {
           "path": "packages/desktop/test/e2e/all-blocks-roundtrip.spec.ts",
-          "detail": "871 test files"
+          "detail": "872 test files"
          }
         ],
         "note": ""
@@ -2046,35 +2050,35 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 95.46,
+   "ksloc": 95.47,
    "classic": {
-    "person_months": 287.77,
+    "person_months": 287.8,
     "schedule_months": 21.5,
-    "cost": 3239429
+    "cost": 3239856
    },
    "capture": {
     "tests": 1.0,
     "contract": 1.0,
-    "docs": 0.66,
-    "capture": 0.92
+    "docs": 0.75,
+    "capture": 0.94
    },
-   "agent_factor": 0.14,
-   "reproduce_pm": 39.14,
+   "agent_factor": 0.13,
+   "reproduce_pm": 36.55,
    "history": {
-    "commits": 2439,
-    "fix_commits": 1122,
-    "authors": 236,
-    "age_months": 108.6,
-    "months_since_last": 0.2
+    "commits": 2444,
+    "fix_commits": 1124,
+    "authors": 237,
+    "age_months": 109.0,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 34.63,
-   "rediscover_pm": 2.77,
-   "replacement_pm": 41.91,
+   "knowledge_pm": 34.7,
+   "rediscover_pm": 2.08,
+   "replacement_pm": 38.63,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 42.3,
-   "value_cost": 476176,
-   "knowledge_at_risk": 0.07,
+   "value_pm": 39.0,
+   "value_cost": 438976,
+   "knowledge_at_risk": 0.05,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -2087,26 +2091,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 101.4514,
+   "make_buy_ratio": 85.9539,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 27073.59,
+   "break_even_price_per_year": 22896.72,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 6067379,
-     "input": 151684475,
-     "cached_input": 128931803
+     "output": 6065604,
+     "input": 151640100,
+     "cached_input": 128894085
     },
-    "final_tokens": 2022459,
-    "model_cost": 238.14,
-    "agent_hours": 67.42,
-    "human_days": 105.09,
-    "review_days": 46.92,
-    "rediscover_days": 58.17,
-    "calendar_days": 105.09,
-    "build_cost": 56571.96,
-    "yearly_cost": 8485.79,
-    "total_cost": 82029.34
+    "final_tokens": 2021868,
+    "model_cost": 238.07,
+    "agent_hours": 67.4,
+    "human_days": 88.97,
+    "review_days": 45.29,
+    "rediscover_days": 43.68,
+    "calendar_days": 88.97,
+    "build_cost": 47930.15,
+    "yearly_cost": 7189.52,
+    "total_cost": 69498.72
    },
    "buy": {
     "via": {

@@ -1,7 +1,7 @@
 {
  "title": "honojs/hono",
  "slug": "honojs-hono",
- "date": "2026-12-07T15:23:44+00:00",
+ "date": "2026-12-14T20:55:01+00:00",
  "repo_url": "https://github.com/honojs/hono",
  "index": 1.56,
  "assessed": 9,
@@ -10,12 +10,12 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 199.9344,
+ "make_buy_ratio": 198.972,
  "languages": [
   "typescript"
  ],
- "cocomo_cost": 689849,
- "cocomo_pm": 61.28,
- "value_cost": 228794,
- "value_pm": 20.32
+ "cocomo_cost": 674201,
+ "cocomo_pm": 59.89,
+ "value_cost": 222455,
+ "value_pm": 19.76
 }

@@ -4,9 +4,9 @@
   "url": "https://github.com/protomaps/PMTiles",
   "slug": "protomaps-pmtiles",
   "host": "github.com",
-  "commit": "7f60940615abeb7f8ea0a655732b220cfa352c26",
-  "committed_at": "2026-12-01T17:57:32-05:00",
-  "evaluated_at": "2026-12-07T15:24:00+00:00",
+  "commit": "2a924423ca7db9a17157e5b17cb50437ac2c5f62",
+  "committed_at": "2026-12-11T17:09:29-05:00",
+  "evaluated_at": "2026-12-14T20:55:06+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,10 +15,10 @@
   "inventory": {
    "files": 123,
    "source_files": 35,
-   "source_tokens": 56887,
+   "source_tokens": 56903,
    "languages": {
     "typescript": 33473,
-    "python": 13967,
+    "python": 13983,
     "cpp": 6453,
     "c": 2994
    },
@@ -852,17 +852,17 @@
      },
      {
       "signal": "L3 fits-and-verified",
-      "detail": "test ratio 0.30, 80% typed, modules fit",
+      "detail": "test ratio 0.31, 80% typed, modules fit",
       "path": "js/test/abort.test.ts",
       "weight": 1
      }
     ],
     "metrics": {
      "source_files": 35,
-     "source_tokens": 56887,
+     "source_tokens": 56903,
      "test_files": 13,
-     "test_tokens": 17295,
-     "test_ratio": 0.3,
+     "test_tokens": 17396,
+     "test_ratio": 0.31,
      "modules": 17,
      "modules_within_budget": 1.0,
      "oversized_files": [],
@@ -880,7 +880,7 @@
      "largest_cycle": [],
      "languages": {
       "typescript": 33473,
-      "python": 13967,
+      "python": 13983,
       "cpp": 6453,
       "c": 2994
      }
@@ -937,7 +937,7 @@
         "evidence": [
          {
           "path": "js/test/abort.test.ts",
-          "detail": "test ratio 0.30, 80% typed, modules fit"
+          "detail": "test ratio 0.31, 80% typed, modules fit"
          }
         ],
         "note": ""
@@ -992,28 +992,28 @@
     "cost": 194057
    },
    "capture": {
-    "tests": 0.6,
+    "tests": 0.62,
     "contract": 1.0,
-    "docs": 0.99,
-    "capture": 0.8
+    "docs": 0.98,
+    "capture": 0.81
    },
    "agent_factor": 0.19,
-   "reproduce_pm": 3.28,
+   "reproduce_pm": 3.2,
    "history": {
-    "commits": 736,
+    "commits": 738,
     "fix_commits": 86,
     "authors": 56,
-    "age_months": 69.5,
-    "months_since_last": 0.2
+    "age_months": 69.8,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 5.4,
-   "rediscover_pm": 1.08,
-   "replacement_pm": 4.36,
+   "knowledge_pm": 5.41,
+   "rediscover_pm": 1.03,
+   "replacement_pm": 4.23,
    "leverage": 1.02,
    "obsolescence": 1.0,
-   "value_pm": 4.43,
-   "value_cost": 49904,
-   "knowledge_at_risk": 0.25,
+   "value_pm": 4.3,
+   "value_cost": 48418,
+   "knowledge_at_risk": 0.24,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -1026,26 +1026,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 161.2391,
+   "make_buy_ratio": 154.2291,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 6386.99,
+   "break_even_price_per_year": 6107.57,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 225959,
-     "input": 5648975,
-     "cached_input": 4801628
+     "output": 226140,
+     "input": 5653500,
+     "cached_input": 4805475
     },
-    "final_tokens": 75319,
-    "model_cost": 8.87,
+    "final_tokens": 75380,
+    "model_cost": 8.88,
     "agent_hours": 2.51,
-    "human_days": 24.79,
-    "review_days": 2.11,
-    "rediscover_days": 22.68,
-    "calendar_days": 24.79,
-    "build_cost": 13296.93,
-    "yearly_cost": 1994.54,
-    "total_cost": 19280.55
+    "human_days": 23.71,
+    "review_days": 2.08,
+    "rediscover_days": 21.63,
+    "calendar_days": 23.71,
+    "build_cost": 12718.83,
+    "yearly_cost": 1907.82,
+    "total_cost": 18442.3
    },
    "buy": {
     "via": {

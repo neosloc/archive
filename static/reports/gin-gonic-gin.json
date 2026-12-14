@@ -4,9 +4,9 @@
   "url": "https://github.com/gin-gonic/gin",
   "slug": "gin-gonic-gin",
   "host": "github.com",
-  "commit": "eb4d4b52e5a0cf794e915ac2a62f0b0e3c631fa8",
-  "committed_at": "2026-11-28T15:49:36+08:00",
-  "evaluated_at": "2026-11-30T15:29:05+00:00",
+  "commit": "c46982bef4e631cd6e8af239a581325625c73dcc",
+  "committed_at": "2026-12-14T10:25:17+08:00",
+  "evaluated_at": "2026-12-14T20:55:12+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 130,
    "source_files": 58,
-   "source_tokens": 56252,
+   "source_tokens": 56678,
    "languages": {
-    "go": 56252
+    "go": 56678
    },
    "git": true
   },
@@ -863,9 +863,9 @@
     ],
     "metrics": {
      "source_files": 58,
-     "source_tokens": 56252,
+     "source_tokens": 56678,
      "test_files": 40,
-     "test_tokens": 117951,
+     "test_tokens": 118940,
      "test_ratio": 2.1,
      "modules": 7,
      "modules_within_budget": 0.86,
@@ -874,7 +874,7 @@
      ],
      "largest_module": {
       "path": ".",
-      "tokens": 39323
+      "tokens": 39601
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -885,7 +885,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 56252
+      "go": 56678
      }
     },
     "gaps": [
@@ -994,11 +994,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 5.36,
+   "ksloc": 5.57,
    "classic": {
-    "person_months": 13.98,
-    "schedule_months": 6.8,
-    "cost": 157402
+    "person_months": 14.56,
+    "schedule_months": 6.9,
+    "cost": 163918
    },
    "capture": {
     "tests": 1.0,
@@ -1007,22 +1007,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 1.78,
+   "reproduce_pm": 1.85,
    "history": {
-    "commits": 1808,
-    "fix_commits": 392,
-    "authors": 553,
-    "age_months": 149.4,
-    "months_since_last": 0.1
+    "commits": 1813,
+    "fix_commits": 394,
+    "authors": 555,
+    "age_months": 149.9,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 16.88,
-   "rediscover_pm": 1.01,
-   "replacement_pm": 2.79,
+   "knowledge_pm": 16.95,
+   "rediscover_pm": 1.02,
+   "replacement_pm": 2.87,
    "leverage": 0.9,
    "obsolescence": 0.95,
-   "value_pm": 2.38,
-   "value_cost": 26840,
-   "knowledge_at_risk": 0.36,
+   "value_pm": 2.45,
+   "value_cost": 27585,
+   "knowledge_at_risk": 0.35,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -1035,26 +1035,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 47.0632,
+   "make_buy_ratio": 47.5161,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 6379.69,
+   "break_even_price_per_year": 6442.41,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 523621,
-     "input": 13090525,
-     "cached_input": 11126946
+     "output": 527874,
+     "input": 13196850,
+     "cached_input": 11217322
     },
-    "final_tokens": 174540,
-    "model_cost": 20.55,
-    "agent_hours": 5.82,
-    "human_days": 25.12,
-    "review_days": 3.91,
-    "rediscover_days": 21.21,
-    "calendar_days": 25.12,
-    "build_cost": 13485.91,
-    "yearly_cost": 2022.89,
-    "total_cost": 19554.57
+    "final_tokens": 175958,
+    "model_cost": 20.72,
+    "agent_hours": 5.87,
+    "human_days": 25.36,
+    "review_days": 3.94,
+    "rediscover_days": 21.42,
+    "calendar_days": 25.36,
+    "build_cost": 13615.67,
+    "yearly_cost": 2042.35,
+    "total_cost": 19742.72
    },
    "buy": {
     "via": {

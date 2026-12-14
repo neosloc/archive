@@ -4,20 +4,20 @@
   "url": "https://github.com/honojs/hono",
   "slug": "honojs-hono",
   "host": "github.com",
-  "commit": "78e7667fc4d10599b5bdcb513a9f8039fdb80be9",
-  "committed_at": "2026-12-07T19:31:36+09:00",
-  "evaluated_at": "2026-12-07T15:23:44+00:00",
+  "commit": "aa9467bcdbb4fc82e2b94c12d6d7cf2692c432d6",
+  "committed_at": "2026-12-14T17:46:56+09:00",
+  "evaluated_at": "2026-12-14T20:55:01+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/honojs/hono",
   "inventory": {
-   "files": 574,
-   "source_files": 242,
-   "source_tokens": 222825,
+   "files": 540,
+   "source_files": 216,
+   "source_tokens": 216851,
    "languages": {
-    "typescript": 222825
+    "typescript": 216851
    },
    "git": true
   },
@@ -30,24 +30,20 @@
     "service": [
      {
       "path": "runtime-tests/workerd/index.ts",
-      "detail": "express/koa/hono: 3 route declarations"
-     },
-     {
-      "path": "runtime-tests/workerd/index.ts",
-      "detail": "1 match"
+      "detail": "express/koa/hono: 4 route declarations"
      }
     ],
     "library": [
+     {
+      "path": "adapters/ant/package.json",
+      "detail": "npm package"
+     },
      {
       "path": "adapters/aws-lambda/package.json",
       "detail": "npm package"
      },
      {
       "path": "adapters/bun/package.json",
-      "detail": "npm package"
-     },
-     {
-      "path": "adapters/cloudflare-workers/package.json",
       "detail": "npm package"
      }
     ]
@@ -66,26 +62,26 @@
      {
       "signal": "L1 importable",
       "detail": "npm package",
-      "path": "adapters/aws-lambda/package.json",
+      "path": "adapters/ant/package.json",
       "weight": 1
      },
      {
       "signal": "L2 public-api",
       "detail": "package entry point",
-      "path": "adapters/aws-lambda/package.json",
+      "path": "adapters/ant/package.json",
       "weight": 1
      },
      {
       "signal": "L3 typed",
       "detail": "TypeScript types",
-      "path": "adapters/aws-lambda/package.json",
+      "path": "adapters/ant/package.json",
       "weight": 1
      }
     ],
     "metrics": {
-     "route_declarations": 3,
+     "route_declarations": 4,
      "routes_by_framework": {
-      "express/koa/hono": 3
+      "express/koa/hono": 4
      },
      "spec_files": 0,
      "spec_operations": 0,
@@ -110,7 +106,7 @@
         "evidence": [
          {
           "path": "runtime-tests/workerd/index.ts",
-          "detail": "express/koa/hono: 3 route declarations"
+          "detail": "express/koa/hono: 4 route declarations"
          }
         ],
         "note": ""
@@ -161,6 +157,10 @@
         "met": true,
         "evidence": [
          {
+          "path": "adapters/ant/package.json",
+          "detail": "npm package"
+         },
+         {
           "path": "adapters/aws-lambda/package.json",
           "detail": "npm package"
          },
@@ -206,6 +206,10 @@
         "met": true,
         "evidence": [
          {
+          "path": "adapters/ant/package.json",
+          "detail": "package entry point"
+         },
+         {
           "path": "adapters/aws-lambda/package.json",
           "detail": "package entry point"
          },
@@ -250,6 +254,10 @@
         "text": "The public API is statically typed (py.typed, type declarations, a typed language).",
         "met": true,
         "evidence": [
+         {
+          "path": "adapters/ant/package.json",
+          "detail": "TypeScript types"
+         },
          {
           "path": "adapters/aws-lambda/package.json",
           "detail": "TypeScript types"
@@ -311,7 +319,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "466 semver tags, latest v4.13.23",
+      "detail": "474 semver tags, latest v4.13.27",
       "path": null,
       "weight": 1
      }
@@ -335,7 +343,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "466 semver tags, latest v4.13.23"
+          "detail": "474 semver tags, latest v4.13.27"
          }
         ],
         "note": ""
@@ -383,14 +391,14 @@
     "evidence": [
      {
       "signal": "L1 internal-events",
-      "detail": "41 matches",
-      "path": "src/adapter/bun/websocket.ts",
+      "detail": "39 matches",
+      "path": "adapters/bun/src/websocket.ts",
       "weight": 1
      },
      {
       "signal": "L2 outbound",
-      "detail": "41 matches",
-      "path": "src/adapter/bun/websocket.ts",
+      "detail": "39 matches",
+      "path": "adapters/bun/src/websocket.ts",
       "weight": 1
      }
     ],
@@ -412,24 +420,16 @@
         "met": true,
         "evidence": [
          {
-          "path": "src/adapter/bun/websocket.ts",
-          "detail": "41 matches"
-         },
-         {
           "path": "adapters/bun/src/websocket.ts",
           "detail": "39 matches"
          },
          {
-          "path": "src/adapter/cloudflare-workers/websocket.ts",
-          "detail": "18 matches"
+          "path": "adapters/ant/src/websocket.ts",
+          "detail": "17 matches"
          },
          {
           "path": "adapters/cloudflare-workers/src/websocket.ts",
           "detail": "16 matches"
-         },
-         {
-          "path": "src/adapter/deno/websocket.ts",
-          "detail": "13 matches"
          },
          {
           "path": "adapters/deno/src/websocket.ts",
@@ -448,19 +448,15 @@
           "detail": "7 matches"
          },
          {
-          "path": "src/adapter/bun/index.ts",
-          "detail": "7 matches"
-         },
-         {
           "path": "src/utils/headers.ts",
           "detail": "5 matches"
          },
          {
-          "path": "adapters/deno/src/deno.d.ts",
+          "path": "adapters/ant/src/index.ts",
           "detail": "4 matches"
          },
          {
-          "path": "src/adapter/deno/deno.d.ts",
+          "path": "adapters/deno/src/deno.d.ts",
           "detail": "4 matches"
          },
          {
@@ -473,14 +469,6 @@
          },
          {
           "path": "adapters/deno/src/index.ts",
-          "detail": "2 matches"
-         },
-         {
-          "path": "src/adapter/cloudflare-workers/index.ts",
-          "detail": "2 matches"
-         },
-         {
-          "path": "src/adapter/deno/index.ts",
           "detail": "2 matches"
          },
          {
@@ -501,24 +489,16 @@
         "met": true,
         "evidence": [
          {
-          "path": "src/adapter/bun/websocket.ts",
-          "detail": "41 matches"
-         },
-         {
           "path": "adapters/bun/src/websocket.ts",
           "detail": "39 matches"
          },
          {
-          "path": "src/adapter/cloudflare-workers/websocket.ts",
-          "detail": "18 matches"
+          "path": "adapters/ant/src/websocket.ts",
+          "detail": "17 matches"
          },
          {
           "path": "adapters/cloudflare-workers/src/websocket.ts",
           "detail": "16 matches"
-         },
-         {
-          "path": "src/adapter/deno/websocket.ts",
-          "detail": "13 matches"
          },
          {
           "path": "adapters/deno/src/websocket.ts",
@@ -537,19 +517,15 @@
           "detail": "7 matches"
          },
          {
-          "path": "src/adapter/bun/index.ts",
-          "detail": "7 matches"
-         },
-         {
           "path": "src/utils/headers.ts",
           "detail": "5 matches"
          },
          {
-          "path": "adapters/deno/src/deno.d.ts",
+          "path": "adapters/ant/src/index.ts",
           "detail": "4 matches"
          },
          {
-          "path": "src/adapter/deno/deno.d.ts",
+          "path": "adapters/deno/src/deno.d.ts",
           "detail": "4 matches"
          },
          {
@@ -562,14 +538,6 @@
          },
          {
           "path": "adapters/deno/src/index.ts",
-          "detail": "2 matches"
-         },
-         {
-          "path": "src/adapter/cloudflare-workers/index.ts",
-          "detail": "2 matches"
-         },
-         {
-          "path": "src/adapter/deno/index.ts",
           "detail": "2 matches"
          },
          {
@@ -659,10 +627,6 @@
          {
           "path": "adapters/aws-lambda/src/types.ts",
           "detail": "1 match"
-         },
-         {
-          "path": "src/adapter/aws-lambda/types.ts",
-          "detail": "1 match"
          }
         ],
         "note": ""
@@ -739,12 +703,12 @@
         "met": true,
         "evidence": [
          {
-          "path": "src/jsx/dom/render.ts",
-          "detail": "16 matches"
+          "path": "src/hono-base.ts",
+          "detail": "18 matches"
          },
          {
-          "path": "src/hono-base.ts",
-          "detail": "11 matches"
+          "path": "src/jsx/dom/render.ts",
+          "detail": "16 matches"
          },
          {
           "path": "src/middleware/bearer-auth/index.ts",
@@ -759,12 +723,24 @@
           "detail": "5 matches"
          },
          {
+          "path": "src/context.ts",
+          "detail": "4 matches"
+         },
+         {
           "path": "src/middleware/jwk/jwk.ts",
           "detail": "4 matches"
          },
          {
           "path": "src/middleware/jwt/jwt.ts",
           "detail": "4 matches"
+         },
+         {
+          "path": "src/validator/validator.ts",
+          "detail": "4 matches"
+         },
+         {
+          "path": "src/helper/handler/define-handler.ts",
+          "detail": "3 matches"
          },
          {
           "path": "src/http-exception.ts",
@@ -775,11 +751,7 @@
           "detail": "3 matches"
          },
          {
-          "path": "src/validator/validator.ts",
-          "detail": "3 matches"
-         },
-         {
-          "path": "src/adapter/cloudflare-pages/handler.ts",
+          "path": "src/helper/handler/compose-handlers.ts",
           "detail": "2 matches"
          },
          {
@@ -907,11 +879,15 @@
           "detail": "3 matches"
          },
          {
+          "path": "adapters/ant/src/conninfo.ts",
+          "detail": "2 matches"
+         },
+         {
           "path": "adapters/bun/src/conninfo.ts",
           "detail": "2 matches"
          },
          {
-          "path": "src/adapter/bun/conninfo.ts",
+          "path": "src/jsx/signal/index.ts",
           "detail": "2 matches"
          },
          {
@@ -927,6 +903,14 @@
           "detail": "2 matches"
          },
          {
+          "path": "adapters/ant/src/websocket.ts",
+          "detail": "1 match"
+         },
+         {
+          "path": "adapters/aws-lambda/src/handler.ts",
+          "detail": "1 match"
+         },
+         {
           "path": "adapters/bun/src/websocket.ts",
           "detail": "1 match"
          },
@@ -939,15 +923,11 @@
           "detail": "1 match"
          },
          {
-          "path": "src/adapter/bun/websocket.ts",
-          "detail": "1 match"
-         },
-         {
-          "path": "src/adapter/lambda-edge/handler.ts",
-          "detail": "1 match"
-         },
-         {
           "path": "src/compose.ts",
+          "detail": "1 match"
+         },
+         {
+          "path": "src/context.ts",
           "detail": "1 match"
          },
          {
@@ -1081,13 +1061,13 @@
      {
       "signal": "L1 importable",
       "detail": "npm package",
-      "path": "adapters/aws-lambda/package.json",
+      "path": "adapters/ant/package.json",
       "weight": 1
      },
      {
       "signal": "L2 installable",
       "detail": "package manifest",
-      "path": "adapters/aws-lambda/package.json",
+      "path": "adapters/ant/package.json",
       "weight": 1
      }
     ],
@@ -1153,6 +1133,10 @@
         "met": true,
         "evidence": [
          {
+          "path": "adapters/ant/package.json",
+          "detail": "npm package"
+         },
+         {
           "path": "adapters/aws-lambda/package.json",
           "detail": "npm package"
          },
@@ -1197,6 +1181,10 @@
         "text": "Installable as a package (a package manifest).",
         "met": true,
         "evidence": [
+         {
+          "path": "adapters/ant/package.json",
+          "detail": "package manifest"
+         },
          {
           "path": "adapters/aws-lambda/package.json",
           "detail": "package manifest"
@@ -1427,39 +1415,38 @@
      }
     ],
     "metrics": {
-     "source_files": 242,
-     "source_tokens": 222825,
-     "test_files": 164,
-     "test_tokens": 524286,
-     "test_ratio": 2.35,
-     "modules": 91,
+     "source_files": 216,
+     "source_tokens": 216851,
+     "test_files": 154,
+     "test_tokens": 541120,
+     "test_ratio": 2.5,
+     "modules": 86,
      "modules_within_budget": 0.99,
      "oversized_files": [
       "src/types.ts"
      ],
      "largest_module": {
       "path": "src",
-      "tokens": 38417
+      "tokens": 37892
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 461,
+     "import_edges": 427,
      "import_graph": true,
      "max_fan_out": 10,
      "import_cycles": 5,
      "largest_cycle": [
-      "src/compose.ts",
-      "src/context.ts",
-      "src/helper/route/index.ts",
-      "src/hono-base.ts",
-      "src/request.ts",
-      "src/types.ts",
-      "src/utils/body.ts",
-      "src/utils/mount.ts"
+      "src/jsx/base.ts",
+      "src/jsx/children.ts",
+      "src/jsx/context.ts",
+      "src/jsx/dom/context.ts",
+      "src/jsx/intrinsic-element/common.ts",
+      "src/jsx/intrinsic-element/components.ts",
+      "src/jsx/types.ts"
      ],
      "languages": {
-      "typescript": 222825
+      "typescript": 216851
      }
     },
     "gaps": [
@@ -1483,8 +1470,8 @@
           "detail": ""
          },
          {
-          "path": "adapters/aws-lambda/src/conninfo.test.ts",
-          "detail": "164 test files"
+          "path": "adapters/ant/test/conninfo.test.ts",
+          "detail": "154 test files"
          }
         ],
         "note": ""
@@ -1544,7 +1531,7 @@
         "text": "No import cycles, and agent docs (AGENTS.md, CLAUDE.md, llms.txt).",
         "met": false,
         "evidence": [],
-        "note": "5 import cycles (largest: src/compose.ts, src/context.ts, src/helper/route/index.ts)"
+        "note": "5 import cycles (largest: src/jsx/base.ts, src/jsx/children.ts, src/jsx/context.ts)"
        }
       ]
      }
@@ -1559,57 +1546,57 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 20.8,
+   "retrofit_person_days": 20.5,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 1.9,
     "events": 1.9,
-    "identity": 3.8,
+    "identity": 3.7,
     "ergonomics": 0.0,
     "embeddability": 0.9,
-    "extensibility": 5.7,
+    "extensibility": 5.6,
     "observability": 2.8,
-    "legibility": 3.8
+    "legibility": 3.7
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.94,
+    "size_factor": 0.93,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 21.88,
+   "ksloc": 21.41,
    "classic": {
-    "person_months": 61.28,
-    "schedule_months": 11.9,
-    "cost": 689849
+    "person_months": 59.89,
+    "schedule_months": 11.8,
+    "cost": 674201
    },
    "capture": {
     "tests": 1.0,
     "contract": 0.75,
-    "docs": 0.17,
-    "capture": 0.73
+    "docs": 0.22,
+    "capture": 0.74
    },
    "agent_factor": 0.22,
-   "reproduce_pm": 13.57,
+   "reproduce_pm": 13.0,
    "history": {
-    "commits": 2889,
-    "fix_commits": 959,
-    "authors": 397,
-    "age_months": 59.7,
+    "commits": 2969,
+    "fix_commits": 994,
+    "authors": 401,
+    "age_months": 60.0,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 33.62,
-   "rediscover_pm": 9.08,
-   "replacement_pm": 22.65,
+   "knowledge_pm": 34.73,
+   "rediscover_pm": 9.03,
+   "replacement_pm": 22.02,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 20.32,
-   "value_cost": 228794,
-   "knowledge_at_risk": 0.4,
+   "value_pm": 19.76,
+   "value_cost": 222455,
+   "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -1622,26 +1609,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 199.9344,
+   "make_buy_ratio": 198.972,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 55178.64,
+   "break_even_price_per_year": 54911.7,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 2259381,
-     "input": 56484525,
-     "cached_input": 48011846
+     "output": 2290827,
+     "input": 57270675,
+     "cached_input": 48680073
     },
-    "final_tokens": 753127,
-    "model_cost": 88.68,
-    "agent_hours": 25.1,
-    "human_days": 213.88,
-    "review_days": 23.2,
-    "rediscover_days": 190.68,
-    "calendar_days": 213.88,
-    "build_cost": 114736.57,
-    "yearly_cost": 17210.49,
-    "total_cost": 166368.03
+    "final_tokens": 763609,
+    "model_cost": 89.91,
+    "agent_hours": 25.45,
+    "human_days": 212.84,
+    "review_days": 23.21,
+    "rediscover_days": 189.63,
+    "calendar_days": 212.84,
+    "build_cost": 114184.28,
+    "yearly_cost": 17127.64,
+    "total_cost": 165567.21
    },
    "buy": {
     "via": {

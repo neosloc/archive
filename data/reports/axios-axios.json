@@ -4,20 +4,20 @@
   "url": "https://github.com/axios/axios",
   "slug": "axios-axios",
   "host": "github.com",
-  "commit": "1ac7a189c416c7ce37a3d876e3c04c20dcc79627",
-  "committed_at": "2026-12-04T13:22:24+02:00",
-  "evaluated_at": "2026-12-07T15:23:34+00:00",
+  "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+  "committed_at": "2026-12-08T20:54:22+02:00",
+  "evaluated_at": "2026-12-14T20:54:49+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/axios/axios",
   "inventory": {
-   "files": 532,
+   "files": 533,
    "source_files": 83,
-   "source_tokens": 85216,
+   "source_tokens": 86290,
    "languages": {
-    "javascript": 78943,
+    "javascript": 80017,
     "typescript": 6273
    },
    "git": true
@@ -852,10 +852,10 @@
     ],
     "metrics": {
      "source_files": 83,
-     "source_tokens": 85216,
-     "test_files": 187,
-     "test_tokens": 308575,
-     "test_ratio": 3.62,
+     "source_tokens": 86290,
+     "test_files": 188,
+     "test_tokens": 315515,
+     "test_ratio": 3.66,
      "modules": 15,
      "modules_within_budget": 1.0,
      "oversized_files": [
@@ -863,7 +863,7 @@
      ],
      "largest_module": {
       "path": "lib/adapters",
-      "tokens": 26481
+      "tokens": 27140
      },
      "typed_ratio": 0.07,
      "python_functions": 0,
@@ -874,7 +874,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "javascript": 78943,
+      "javascript": 80017,
       "typescript": 6273
      }
     },
@@ -900,7 +900,7 @@
          },
          {
           "path": "docs/.vitepress/tokenizeSearchText.test.js",
-          "detail": "187 test files"
+          "detail": "188 test files"
          }
         ],
         "note": ""
@@ -988,33 +988,33 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 15.5,
+   "retrofit_person_days": 15.7,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.6,
-    "events": 2.3,
+    "events": 2.4,
     "identity": 3.5,
     "ergonomics": 0.9,
     "embeddability": 0.6,
     "extensibility": 3.5,
     "observability": 1.8,
-    "legibility": 2.3
+    "legibility": 2.4
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.58,
+    "size_factor": 0.59,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 8.05,
+   "ksloc": 8.09,
    "classic": {
-    "person_months": 21.45,
+    "person_months": 21.55,
     "schedule_months": 8.0,
-    "cost": 241520
+    "cost": 242623
    },
    "capture": {
     "tests": 1.0,
@@ -1023,21 +1023,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 2.72,
+   "reproduce_pm": 2.74,
    "history": {
-    "commits": 2097,
-    "fix_commits": 521,
-    "authors": 715,
-    "age_months": 147.5,
-    "months_since_last": 0.1
+    "commits": 2104,
+    "fix_commits": 524,
+    "authors": 718,
+    "age_months": 147.7,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 20.91,
-   "rediscover_pm": 1.25,
-   "replacement_pm": 3.98,
+   "knowledge_pm": 21.0,
+   "rediscover_pm": 1.26,
+   "replacement_pm": 4.0,
    "leverage": 0.92,
    "obsolescence": 0.95,
-   "value_pm": 3.47,
-   "value_cost": 39007,
+   "value_pm": 3.48,
+   "value_cost": 39185,
    "knowledge_at_risk": 0.32,
    "assumptions": {
     "salary": 56286,
@@ -1051,26 +1051,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 63.5601,
+   "make_buy_ratio": 64.2675,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 8968.56,
+   "break_even_price_per_year": 9069.97,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1182906,
-     "input": 29572650,
-     "cached_input": 25136752
+     "output": 1206968,
+     "input": 30174200,
+     "cached_input": 25648070
     },
-    "final_tokens": 394302,
-    "model_cost": 46.43,
-    "agent_hours": 13.14,
-    "human_days": 35.08,
-    "review_days": 8.83,
-    "rediscover_days": 26.25,
-    "calendar_days": 35.08,
-    "build_cost": 18852.25,
-    "yearly_cost": 2827.84,
-    "total_cost": 27335.76
+    "final_tokens": 402322,
+    "model_cost": 47.37,
+    "agent_hours": 13.41,
+    "human_days": 35.47,
+    "review_days": 9.01,
+    "rediscover_days": 26.46,
+    "calendar_days": 35.47,
+    "build_cost": 19062.07,
+    "yearly_cost": 2859.31,
+    "total_cost": 27640.0
    },
    "buy": {
     "via": {

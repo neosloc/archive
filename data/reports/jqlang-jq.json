@@ -4,20 +4,20 @@
   "url": "https://github.com/jqlang/jq",
   "slug": "jqlang-jq",
   "host": "github.com",
-  "commit": "77f38e14313305cfef2c3cb44cc4e7a159460112",
-  "committed_at": "2026-12-07T22:39:15+09:00",
-  "evaluated_at": "2026-12-07T15:26:15+00:00",
+  "commit": "0ae0618cff9e563f53e8f8da7e8a0faddd82e2bf",
+  "committed_at": "2026-12-11T16:58:59+09:00",
+  "evaluated_at": "2026-12-14T20:57:05+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/jqlang/jq",
   "inventory": {
-   "files": 404,
+   "files": 405,
    "source_files": 46,
-   "source_tokens": 197142,
+   "source_tokens": 197784,
    "languages": {
-    "c": 196085,
+    "c": 196727,
     "shell": 807,
     "python": 250
    },
@@ -242,7 +242,7 @@
     ],
     "metrics": {
      "source_files": 46,
-     "source_tokens": 197142,
+     "source_tokens": 197784,
      "test_files": 8,
      "test_tokens": 3372,
      "test_ratio": 0.02,
@@ -257,7 +257,7 @@
      ],
      "largest_module": {
       "path": "src",
-      "tokens": 196085
+      "tokens": 196727
      },
      "typed_ratio": 0.99,
      "python_functions": 2,
@@ -268,7 +268,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "c": 196085,
+      "c": 196727,
       "shell": 807,
       "python": 250
      }
@@ -396,11 +396,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 18.75,
+   "ksloc": 18.82,
    "classic": {
-    "person_months": 52.1,
+    "person_months": 52.31,
     "schedule_months": 11.2,
-    "cost": 586468
+    "cost": 588899
    },
    "capture": {
     "tests": 0.04,
@@ -409,21 +409,21 @@
     "capture": 0.27
    },
    "agent_factor": 0.43,
-   "reproduce_pm": 22.32,
+   "reproduce_pm": 22.42,
    "history": {
-    "commits": 1926,
-    "fix_commits": 593,
-    "authors": 300,
-    "age_months": 172.6,
-    "months_since_last": 0.0
+    "commits": 1935,
+    "fix_commits": 594,
+    "authors": 306,
+    "age_months": 172.7,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 21.49,
-   "rediscover_pm": 15.69,
-   "replacement_pm": 38.01,
+   "knowledge_pm": 21.55,
+   "rediscover_pm": 15.74,
+   "replacement_pm": 38.15,
    "leverage": 0.83,
    "obsolescence": 0.95,
-   "value_pm": 30.09,
-   "value_cost": 338755,
+   "value_pm": 30.2,
+   "value_cost": 340003,
    "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,
@@ -437,26 +437,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 106.2557,
+   "make_buy_ratio": 106.4295,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 87997.2,
+   "break_even_price_per_year": 88279.23,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 812027,
-     "input": 20300675,
-     "cached_input": 17255573
+     "output": 814672,
+     "input": 20366800,
+     "cached_input": 17311780
     },
-    "final_tokens": 270675,
-    "model_cost": 31.87,
-    "agent_hours": 9.02,
-    "human_days": 342.81,
-    "review_days": 13.32,
-    "rediscover_days": 329.49,
-    "calendar_days": 342.81,
-    "build_cost": 183792.89,
-    "yearly_cost": 27568.93,
-    "total_cost": 266499.69
+    "final_tokens": 271557,
+    "model_cost": 31.98,
+    "agent_hours": 9.05,
+    "human_days": 343.9,
+    "review_days": 13.36,
+    "rediscover_days": 330.54,
+    "calendar_days": 343.9,
+    "build_cost": 184379.09,
+    "yearly_cost": 27656.86,
+    "total_cost": 267349.68
    },
    "buy": {
     "via": {
@@ -465,21 +465,21 @@
     },
     "adoption_minutes": {
      "install": 60,
-     "first_use": 2131.23,
-     "total": 2191.23
+     "first_use": 2134.7,
+     "total": 2194.7
     },
     "tokens": {
-     "output": 273904,
-     "input": 6847600,
-     "cached_input": 5820460
+     "output": 274337,
+     "input": 6858425,
+     "cached_input": 5829661
     },
-    "model_cost": 10.75,
+    "model_cost": 10.77,
     "upgrade_minutes_per_year": 15,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 2457.84,
+    "fixed_cost": 2461.73,
     "yearly_cost": 16.75,
-    "total_cost": 2508.1
+    "total_cost": 2511.99
    },
    "assumptions": {
     "day_rate": 536.05,

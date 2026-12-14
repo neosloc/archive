@@ -4,20 +4,20 @@
   "url": "https://github.com/sharkdp/bat",
   "slug": "sharkdp-bat",
   "host": "github.com",
-  "commit": "dc4bae36f68bffc2d99da18c4e4b54a98a8587e8",
-  "committed_at": "2026-12-06T22:07:57+02:00",
-  "evaluated_at": "2026-12-07T15:25:26+00:00",
+  "commit": "4d905b1606e07d9aa1870655c8c7b40a45689708",
+  "committed_at": "2026-12-14T20:50:12+02:00",
+  "evaluated_at": "2026-12-14T20:56:26+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/sharkdp/bat",
   "inventory": {
-   "files": 924,
+   "files": 926,
    "source_files": 43,
-   "source_tokens": 120123,
+   "source_tokens": 122758,
    "languages": {
-    "rust": 118088,
+    "rust": 120723,
     "shell": 2035
    },
    "git": true
@@ -543,16 +543,18 @@
     ],
     "metrics": {
      "source_files": 43,
-     "source_tokens": 120123,
-     "test_files": 89,
-     "test_tokens": 354394,
-     "test_ratio": 2.95,
+     "source_tokens": 122758,
+     "test_files": 90,
+     "test_tokens": 357232,
+     "test_ratio": 2.91,
      "modules": 7,
      "modules_within_budget": 0.86,
-     "oversized_files": [],
+     "oversized_files": [
+      "src/vscreen.rs"
+     ],
      "largest_module": {
       "path": "src",
-      "tokens": 86445
+      "tokens": 88931
      },
      "typed_ratio": 0.98,
      "python_functions": 0,
@@ -563,12 +565,12 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 118088,
+      "rust": 120723,
       "shell": 2035
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (86% of modules fit 32k tokens; 0 files over 12k)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (86% of modules fit 32k tokens; 1 files over 12k)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -589,7 +591,7 @@
          },
          {
           "path": "tests/assets.rs",
-          "detail": "89 test files"
+          "detail": "90 test files"
          }
         ],
         "note": ""
@@ -625,7 +627,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "86% of modules fit 32k tokens; 0 files over 12k"
+        "note": "86% of modules fit 32k tokens; 1 files over 12k"
        },
        {
         "level": 4,
@@ -650,11 +652,11 @@
     "identity",
     "portability"
    ],
-   "retrofit_person_days": 12.9,
+   "retrofit_person_days": 13.0,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.0,
-    "ergonomics": 3.1,
+    "ergonomics": 3.2,
     "embeddability": 0.7,
     "extensibility": 4.2,
     "observability": 2.1,
@@ -663,18 +665,18 @@
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.69,
+    "size_factor": 0.7,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 10.88,
+   "ksloc": 11.08,
    "classic": {
-    "person_months": 29.43,
-    "schedule_months": 9.0,
-    "cost": 331273
+    "person_months": 29.99,
+    "schedule_months": 9.1,
+    "cost": 337605
    },
    "capture": {
     "tests": 1.0,
@@ -683,21 +685,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 3.74,
+   "reproduce_pm": 3.81,
    "history": {
-    "commits": 3648,
-    "fix_commits": 450,
-    "authors": 563,
-    "age_months": 103.5,
+    "commits": 3677,
+    "fix_commits": 454,
+    "authors": 569,
+    "age_months": 103.8,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 27.24,
-   "rediscover_pm": 1.63,
-   "replacement_pm": 5.37,
+   "knowledge_pm": 27.47,
+   "rediscover_pm": 1.65,
+   "replacement_pm": 5.46,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 4.83,
-   "value_cost": 54369,
+   "value_pm": 4.91,
+   "value_cost": 55229,
    "knowledge_at_risk": 0.3,
    "assumptions": {
     "salary": 56286,
@@ -711,26 +713,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 780.504,
+   "make_buy_ratio": 789.9463,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 11638.85,
+   "break_even_price_per_year": 11779.83,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1425713,
-     "input": 35642825,
-     "cached_input": 30296401
+     "output": 1442179,
+     "input": 36054475,
+     "cached_input": 30646303
     },
-    "final_tokens": 475237,
-    "model_cost": 55.96,
-    "agent_hours": 15.84,
-    "human_days": 44.88,
-    "review_days": 10.65,
-    "rediscover_days": 34.23,
-    "calendar_days": 44.88,
-    "build_cost": 24111.27,
-    "yearly_cost": 3616.69,
-    "total_cost": 34961.34
+    "final_tokens": 480726,
+    "model_cost": 56.61,
+    "agent_hours": 16.02,
+    "human_days": 45.42,
+    "review_days": 10.77,
+    "rediscover_days": 34.65,
+    "calendar_days": 45.42,
+    "build_cost": 24402.96,
+    "yearly_cost": 3660.44,
+    "total_cost": 35384.3
    },
    "buy": {
     "via": {

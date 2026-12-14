@@ -4,16 +4,16 @@
   "url": "https://github.com/spf13/cobra",
   "slug": "spf13-cobra",
   "host": "github.com",
-  "commit": "adbc8813901bba65827259daa8e22ff94ec1f30e",
-  "committed_at": "2026-07-10T20:43:07-04:00",
-  "evaluated_at": "2026-10-07T14:28:02+00:00",
+  "commit": "27be41434d8149d6d08273b751ec070ad9bf6479",
+  "committed_at": "2026-12-12T11:32:06-05:00",
+  "evaluated_at": "2026-12-14T20:55:10+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/spf13/cobra",
   "inventory": {
-   "files": 66,
+   "files": 68,
    "source_files": 14,
    "source_tokens": 51882,
    "languages": {
@@ -650,19 +650,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 1.31,
    "history": {
-    "commits": 992,
+    "commits": 993,
     "fix_commits": 195,
     "authors": 345,
-    "age_months": 154.2,
-    "months_since_last": 2.9
+    "age_months": 159.3,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 8.86,
+   "knowledge_pm": 8.87,
    "rediscover_pm": 0.53,
    "replacement_pm": 1.84,
    "leverage": 0.89,
    "obsolescence": 0.95,
    "value_pm": 1.56,
-   "value_cost": 17540,
+   "value_cost": 17543,
    "knowledge_at_risk": 0.29,
    "assumptions": {
     "salary": 56286,

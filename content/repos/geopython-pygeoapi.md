@@ -1,7 +1,7 @@
 {
  "title": "geopython/pygeoapi",
  "slug": "geopython-pygeoapi",
- "date": "2026-11-30T15:28:44+00:00",
+ "date": "2026-12-14T20:54:39+00:00",
  "repo_url": "https://github.com/geopython/pygeoapi",
  "index": 1.3,
  "assessed": 10,
@@ -10,14 +10,14 @@
   "cli"
  ],
  "verdict": "buy",
- "make_buy_ratio": 8.6434,
+ "make_buy_ratio": 8.6664,
  "languages": [
   "python",
   "shell",
   "javascript"
  ],
- "cocomo_cost": 749848,
- "cocomo_pm": 66.61,
- "value_cost": 61581,
- "value_pm": 5.47
+ "cocomo_cost": 751876,
+ "cocomo_pm": 66.79,
+ "value_cost": 61748,
+ "value_pm": 5.49
 }

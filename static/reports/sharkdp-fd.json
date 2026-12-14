@@ -4,9 +4,9 @@
   "url": "https://github.com/sharkdp/fd",
   "slug": "sharkdp-fd",
   "host": "github.com",
-  "commit": "10f33263de173eb636121cc16827d29fbbef27ee",
-  "committed_at": "2026-12-06T01:34:42-07:00",
-  "evaluated_at": "2026-12-07T15:25:26+00:00",
+  "commit": "d5e53849ce96ee1dd8a9a8daa50942bc820d7811",
+  "committed_at": "2026-12-12T23:34:54-07:00",
+  "evaluated_at": "2026-12-14T20:56:24+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 61,
    "source_files": 26,
-   "source_tokens": 51143,
+   "source_tokens": 51242,
    "languages": {
-    "rust": 49383,
+    "rust": 49482,
     "shell": 1760
    },
    "git": true
@@ -619,7 +619,7 @@
     ],
     "metrics": {
      "source_files": 26,
-     "source_tokens": 51143,
+     "source_tokens": 51242,
      "test_files": 2,
      "test_tokens": 26249,
      "test_ratio": 0.51,
@@ -628,7 +628,7 @@
      "oversized_files": [],
      "largest_module": {
       "path": "src",
-      "tokens": 35051
+      "tokens": 35150
      },
      "typed_ratio": 0.97,
      "python_functions": 0,
@@ -639,7 +639,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 49383,
+      "rust": 49482,
       "shell": 1760
      }
     },
@@ -740,9 +740,9 @@
   "value": {
    "ksloc": 4.3,
    "classic": {
-    "person_months": 11.09,
+    "person_months": 11.1,
     "schedule_months": 6.2,
-    "cost": 124842
+    "cost": 124903
    },
    "capture": {
     "tests": 1.0,
@@ -753,19 +753,19 @@
    "agent_factor": 0.15,
    "reproduce_pm": 1.71,
    "history": {
-    "commits": 1672,
+    "commits": 1677,
     "fix_commits": 248,
-    "authors": 272,
-    "age_months": 114.9,
-    "months_since_last": 0.0
+    "authors": 275,
+    "age_months": 115.1,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 13.32,
+   "knowledge_pm": 13.35,
    "rediscover_pm": 1.6,
    "replacement_pm": 3.31,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 2.97,
-   "value_cost": 33464,
+   "value_pm": 2.98,
+   "value_cost": 33503,
    "knowledge_at_risk": 0.48,
    "assumptions": {
     "salary": 56286,
@@ -779,26 +779,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 56.8396,
+   "make_buy_ratio": 56.8436,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 9049.02,
+   "break_even_price_per_year": 9049.67,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 234017,
-     "input": 5850425,
-     "cached_input": 4972861
+     "output": 234317,
+     "input": 5857925,
+     "cached_input": 4979236
     },
-    "final_tokens": 78005,
-    "model_cost": 9.19,
+    "final_tokens": 78105,
+    "model_cost": 9.2,
     "agent_hours": 2.6,
-    "human_days": 35.53,
-    "review_days": 1.93,
+    "human_days": 35.54,
+    "review_days": 1.94,
     "rediscover_days": 33.6,
-    "calendar_days": 35.53,
-    "build_cost": 19057.39,
-    "yearly_cost": 2858.61,
-    "total_cost": 27633.22
+    "calendar_days": 35.54,
+    "build_cost": 19058.74,
+    "yearly_cost": 2858.81,
+    "total_cost": 27635.17
    },
    "buy": {
     "via": {

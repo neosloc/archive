@@ -4,21 +4,21 @@
   "url": "https://github.com/excalidraw/excalidraw",
   "slug": "excalidraw-excalidraw",
   "host": "github.com",
-  "commit": "b368c3bb37b29b7dcd583c6daf4e186eb3cb6053",
-  "committed_at": "2026-12-07T13:37:26+01:00",
-  "evaluated_at": "2026-12-07T15:24:50+00:00",
+  "commit": "3eeb6026bc7f25884491fbadc1941aaffe0ed104",
+  "committed_at": "2026-12-13T19:59:51+01:00",
+  "evaluated_at": "2026-12-14T20:56:02+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/excalidraw/excalidraw",
   "inventory": {
-   "files": 1437,
-   "source_files": 614,
-   "source_tokens": 1268565,
+   "files": 1468,
+   "source_files": 631,
+   "source_tokens": 1331589,
    "languages": {
-    "typescript": 1228868,
-    "javascript": 39697
+    "typescript": 1291109,
+    "javascript": 40480
    },
    "git": true
   },
@@ -384,14 +384,14 @@
     "evidence": [
      {
       "signal": "L1 internal-events",
-      "detail": "3 matches",
+      "detail": "7 matches",
       "path": "excalidraw-app/collab/Portal.tsx",
       "weight": 1
      },
      {
       "signal": "L2 outbound",
-      "detail": "2 matches",
-      "path": "excalidraw-app/collab/Collab.tsx",
+      "detail": "4 matches",
+      "path": "excalidraw-app/collab/reconnectPacing.ts",
       "weight": 1
      }
     ],
@@ -414,7 +414,7 @@
         "evidence": [
          {
           "path": "excalidraw-app/collab/Portal.tsx",
-          "detail": "3 matches"
+          "detail": "7 matches"
          },
          {
           "path": "packages/excalidraw/components/App.tsx",
@@ -423,6 +423,14 @@
          {
           "path": "packages/excalidraw/components/regions/RegionRegistry.ts",
           "detail": "2 matches"
+         },
+         {
+          "path": "excalidraw-app/collab/reconnectPacing.ts",
+          "detail": "1 match"
+         },
+         {
+          "path": "excalidraw-app/collab/reconnectPacing.ts",
+          "detail": "4 matches"
          },
          {
           "path": "excalidraw-app/collab/Collab.tsx",
@@ -453,6 +461,10 @@
         "text": "Webhooks sent by this system, or a streaming endpoint (SSE, WebSocket).",
         "met": true,
         "evidence": [
+         {
+          "path": "excalidraw-app/collab/reconnectPacing.ts",
+          "detail": "4 matches"
+         },
          {
           "path": "excalidraw-app/collab/Collab.tsx",
           "detail": "2 matches"
@@ -743,6 +755,10 @@
          },
          {
           "path": "packages/element/src/renderEnvironment.ts",
+          "detail": "3 matches"
+         },
+         {
+          "path": "packages/excalidraw/collabMessageFormat.ts",
           "detail": "3 matches"
          },
          {
@@ -1363,11 +1379,11 @@
      }
     ],
     "metrics": {
-     "source_files": 614,
-     "source_tokens": 1268565,
-     "test_files": 178,
-     "test_tokens": 667050,
-     "test_ratio": 0.53,
+     "source_files": 631,
+     "source_tokens": 1331589,
+     "test_files": 197,
+     "test_tokens": 735865,
+     "test_ratio": 0.55,
      "modules": 88,
      "modules_within_budget": 0.92,
      "oversized_files": [
@@ -1390,12 +1406,12 @@
      ],
      "largest_module": {
       "path": "packages/excalidraw/components",
-      "tokens": 301616
+      "tokens": 309770
      },
      "typed_ratio": 0.97,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 2317,
+     "import_edges": 2388,
      "import_graph": true,
      "max_fan_out": 210,
      "import_cycles": 6,
@@ -1428,9 +1444,11 @@
       "packages/excalidraw/components/App.bucketFill.ts",
       "packages/excalidraw/components/App.clipboard.ts",
       "packages/excalidraw/components/App.context.ts",
+      "packages/excalidraw/components/App.contextMenu.tsx",
       "packages/excalidraw/components/App.cursor.ts",
       "packages/excalidraw/components/App.drawshape.ts",
       "packages/excalidraw/components/App.duplicate.ts",
+      "packages/excalidraw/components/App.ellipseArc.ts",
       "packages/excalidraw/components/App.flowchart.ts",
       "packages/excalidraw/components/App.fonts.ts",
       "packages/excalidraw/components/App.host.ts",
@@ -1505,6 +1523,7 @@
       "packages/excalidraw/components/Sidebar/SidebarTrigger.tsx",
       "packages/excalidraw/components/Sidebar/common.ts",
       "packages/excalidraw/components/Stats/Angle.tsx",
+      "packages/excalidraw/components/Stats/Arc.tsx",
       "packages/excalidraw/components/Stats/CanvasGrid.tsx",
       "packages/excalidraw/components/Stats/Dimension.tsx",
       "packages/excalidraw/components/Stats/DragInput.tsx",
@@ -1535,6 +1554,7 @@
       "packages/excalidraw/components/TTDDialog/types.ts",
       "packages/excalidraw/components/TTDDialog/useTTDChatStorage.ts",
       "packages/excalidraw/components/TTDDialog/utils/chat.ts",
+      "packages/excalidraw/components/TextField.tsx",
       "packages/excalidraw/components/ToolPopover.tsx",
       "packages/excalidraw/components/Toolbar.tsx",
       "packages/excalidraw/components/Tools.tsx",
@@ -1576,18 +1596,22 @@
       "packages/excalidraw/data/types.ts",
       "packages/excalidraw/data/validate.ts",
       "packages/excalidraw/drawShapeTrail.ts",
+      "packages/excalidraw/ellipseArcSide.ts",
       "packages/excalidraw/eraser/index.ts",
       "packages/excalidraw/gesture.ts",
       "packages/excalidraw/hooks/useAppStateValue.ts",
       "packages/excalidraw/hooks/useCreatePortalContainer.ts",
       "packages/excalidraw/hooks/useLibraryItemSvg.ts",
-      "packages/excalidraw/hooks/useToolbarFolding.ts",
       "packages/excalidraw/laserTrails.ts",
       "packages/excalidraw/lasso/index.ts",
       "packages/excalidraw/lasso/utils.ts",
+      "packages/excalidraw/pointerBatcher.ts",
+      "packages/excalidraw/remoteCursors.ts",
+      "packages/excalidraw/remoteTransforms.ts",
       "packages/excalidraw/renderOverrides.ts",
       "packages/excalidraw/renderer/helpers.ts",
       "packages/excalidraw/renderer/interactiveScene.ts",
+      "packages/excalidraw/renderer/renderEllipseArc.ts",
       "packages/excalidraw/renderer/renderNewElementScene.ts",
       "packages/excalidraw/renderer/renderSnaps.ts",
       "packages/excalidraw/renderer/staticScene.ts",
@@ -1603,8 +1627,8 @@
       "packages/excalidraw/wysiwyg/textWysiwyg.tsx"
      ],
      "languages": {
-      "typescript": 1228868,
-      "javascript": 39697
+      "typescript": 1291109,
+      "javascript": 40480
      }
     },
     "gaps": [
@@ -1629,7 +1653,7 @@
          },
          {
           "path": "excalidraw-app/tests/LanguageList.test.tsx",
-          "detail": "178 test files"
+          "detail": "197 test files"
          }
         ],
         "note": ""
@@ -1724,56 +1748,56 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 48.4,
+   "retrofit_person_days": 49.5,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 2.3,
-    "events": 4.5,
-    "identity": 9.0,
-    "ergonomics": 10.1,
+    "events": 4.6,
+    "identity": 9.2,
+    "ergonomics": 10.4,
     "embeddability": 0.0,
-    "extensibility": 9.0,
-    "observability": 4.5,
-    "legibility": 9.0
+    "extensibility": 9.2,
+    "observability": 4.6,
+    "legibility": 9.2
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 2.25,
+    "size_factor": 2.31,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 135.18,
+   "ksloc": 140.38,
    "classic": {
-    "person_months": 414.63,
-    "schedule_months": 24.7,
-    "cost": 4667593
+    "person_months": 431.39,
+    "schedule_months": 25.1,
+    "cost": 4856192
    },
    "capture": {
     "tests": 1.0,
     "contract": 0.75,
-    "docs": 0.36,
+    "docs": 0.35,
     "capture": 0.78
    },
    "agent_factor": 0.2,
-   "reproduce_pm": 82.51,
+   "reproduce_pm": 85.85,
    "history": {
-    "commits": 4149,
-    "fix_commits": 1314,
+    "commits": 4168,
+    "fix_commits": 1323,
     "authors": 402,
-    "age_months": 83.2,
+    "age_months": 83.4,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 47.03,
-   "rediscover_pm": 10.35,
-   "replacement_pm": 92.86,
+   "knowledge_pm": 47.3,
+   "rediscover_pm": 10.41,
+   "replacement_pm": 96.25,
    "leverage": 0.97,
    "obsolescence": 0.95,
-   "value_pm": 85.76,
-   "value_cost": 965462,
+   "value_pm": 88.9,
+   "value_cost": 1000755,
    "knowledge_at_risk": 0.11,
    "assumptions": {
     "salary": 56286,
@@ -1787,26 +1811,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 509.0685,
+   "make_buy_ratio": 518.581,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 70936.66,
+   "break_even_price_per_year": 72264.79,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 5890570,
-     "input": 147264250,
-     "cached_input": 125174612
+     "output": 6290246,
+     "input": 157256150,
+     "cached_input": 133667727
     },
-    "final_tokens": 1963523,
-    "model_cost": 231.2,
-    "agent_hours": 65.45,
-    "human_days": 273.9,
-    "review_days": 56.55,
-    "rediscover_days": 217.35,
-    "calendar_days": 273.9,
-    "build_cost": 147054.37,
-    "yearly_cost": 22058.15,
-    "total_cost": 213228.83
+    "final_tokens": 2096748,
+    "model_cost": 246.89,
+    "agent_hours": 69.89,
+    "human_days": 279.0,
+    "review_days": 60.39,
+    "rediscover_days": 218.61,
+    "calendar_days": 279.0,
+    "build_cost": 149802.23,
+    "yearly_cost": 22470.33,
+    "total_cost": 217213.24
    },
    "buy": {
     "via": {

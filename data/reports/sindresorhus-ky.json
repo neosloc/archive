@@ -4,20 +4,20 @@
   "url": "https://github.com/sindresorhus/ky",
   "slug": "sindresorhus-ky",
   "host": "github.com",
-  "commit": "3541888878c4d303a8bc2ad61815f4e048f55a5d",
-  "committed_at": "2026-10-09T13:29:22+07:00",
-  "evaluated_at": "2026-10-12T12:03:06+00:00",
+  "commit": "1feef4d0774c3704a5bf1e36f3c9f4e10367b72a",
+  "committed_at": "2026-12-09T22:29:44+01:00",
+  "evaluated_at": "2026-12-14T20:57:11+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/sindresorhus/ky",
   "inventory": {
-   "files": 115,
+   "files": 116,
    "source_files": 52,
-   "source_tokens": 53103,
+   "source_tokens": 53431,
    "languages": {
-    "typescript": 53103
+    "typescript": 53431
    },
    "git": true
   },
@@ -141,7 +141,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "99 semver tags, latest v2.2.0",
+      "detail": "100 semver tags, latest v2.3.0",
       "path": null,
       "weight": 1
      }
@@ -165,7 +165,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "99 semver tags, latest v2.2.0"
+          "detail": "100 semver tags, latest v2.3.0"
          }
         ],
         "note": ""
@@ -649,10 +649,10 @@
     ],
     "metrics": {
      "source_files": 52,
-     "source_tokens": 53103,
-     "test_files": 46,
-     "test_tokens": 217592,
-     "test_ratio": 4.1,
+     "source_tokens": 53431,
+     "test_files": 47,
+     "test_tokens": 222292,
+     "test_ratio": 4.16,
      "modules": 6,
      "modules_within_budget": 1.0,
      "oversized_files": [
@@ -660,7 +660,7 @@
      ],
      "largest_module": {
       "path": "source/core",
-      "tokens": 17670
+      "tokens": 17672
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -671,7 +671,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "typescript": 53103
+      "typescript": 53431
      }
     },
     "gaps": [
@@ -696,7 +696,7 @@
          },
          {
           "path": "test/base-url.ts",
-          "detail": "46 test files"
+          "detail": "47 test files"
          }
         ],
         "note": ""
@@ -776,9 +776,9 @@
   "value": {
    "ksloc": 3.78,
    "classic": {
-    "person_months": 9.7,
+    "person_months": 9.68,
     "schedule_months": 5.9,
-    "cost": 109146
+    "cost": 109025
    },
    "capture": {
     "tests": 1.0,
@@ -789,19 +789,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 1.23,
    "history": {
-    "commits": 592,
-    "fix_commits": 158,
+    "commits": 596,
+    "fix_commits": 159,
     "authors": 131,
-    "age_months": 97.1,
-    "months_since_last": 0.1
+    "age_months": 99.2,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 6.12,
+   "knowledge_pm": 6.16,
    "rediscover_pm": 0.37,
    "replacement_pm": 1.6,
    "leverage": 0.95,
    "obsolescence": 0.95,
    "value_pm": 1.44,
-   "value_cost": 16180,
+   "value_cost": 16190,
    "knowledge_at_risk": 0.23,
    "assumptions": {
     "salary": 56286,
@@ -815,26 +815,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 12.9841,
+   "make_buy_ratio": 13.0904,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 3324.04,
+   "break_even_price_per_year": 3353.52,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 813040,
-     "input": 20326000,
-     "cached_input": 17277100
+     "output": 828130,
+     "input": 20703250,
+     "cached_input": 17597762
     },
-    "final_tokens": 271013,
-    "model_cost": 31.91,
-    "agent_hours": 9.03,
-    "human_days": 13.84,
-    "review_days": 6.07,
+    "final_tokens": 276043,
+    "model_cost": 32.5,
+    "agent_hours": 9.2,
+    "human_days": 13.95,
+    "review_days": 6.18,
     "rediscover_days": 7.77,
-    "calendar_days": 13.84,
-    "build_cost": 7451.19,
-    "yearly_cost": 1117.68,
-    "total_cost": 10804.22
+    "calendar_days": 13.95,
+    "build_cost": 7512.18,
+    "yearly_cost": 1126.83,
+    "total_cost": 10892.66
    },
    "buy": {
     "via": {

@@ -4,21 +4,21 @@
   "url": "https://github.com/fastify/fastify",
   "slug": "fastify-fastify",
   "host": "github.com",
-  "commit": "45a7975dd39237ec7c129564d6dc5248d3422f08",
-  "committed_at": "2026-12-07T10:46:50+01:00",
-  "evaluated_at": "2026-12-07T15:23:29+00:00",
+  "commit": "99ebcf0b14aa159a65ba5a47f653d4bca22dad87",
+  "committed_at": "2026-12-14T21:34:06+01:00",
+  "evaluated_at": "2026-12-14T20:54:49+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/fastify/fastify",
   "inventory": {
-   "files": 393,
-   "source_files": 53,
-   "source_tokens": 117620,
+   "files": 397,
+   "source_files": 54,
+   "source_tokens": 120672,
    "languages": {
-    "javascript": 77119,
-    "typescript": 40274,
+    "javascript": 80249,
+    "typescript": 40196,
     "shell": 227
    },
    "git": true
@@ -198,7 +198,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "338 semver tags, latest v5.12.8",
+      "detail": "340 semver tags, latest v5.12.9",
       "path": null,
       "weight": 1
      }
@@ -222,7 +222,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "338 semver tags, latest v5.12.8"
+          "detail": "340 semver tags, latest v5.12.9"
          }
         ],
         "note": ""
@@ -997,11 +997,11 @@
      }
     ],
     "metrics": {
-     "source_files": 53,
-     "source_tokens": 117620,
-     "test_files": 229,
-     "test_tokens": 461071,
-     "test_ratio": 3.92,
+     "source_files": 54,
+     "source_tokens": 120672,
+     "test_files": 232,
+     "test_tokens": 476137,
+     "test_ratio": 3.95,
      "modules": 6,
      "modules_within_budget": 0.67,
      "oversized_files": [
@@ -1009,12 +1009,12 @@
      ],
      "largest_module": {
       "path": "lib",
-      "tokens": 65867
+      "tokens": 68970
      },
-     "typed_ratio": 0.34,
+     "typed_ratio": 0.33,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 116,
+     "import_edges": 121,
      "import_graph": true,
      "max_fan_out": 18,
      "import_cycles": 1,
@@ -1028,13 +1028,13 @@
       "lib/route.js"
      ],
      "languages": {
-      "javascript": 77119,
-      "typescript": 40274,
+      "javascript": 80249,
+      "typescript": 40196,
       "shell": 227
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (67% of modules fit 32k tokens; 1 files over 12k; 34% of code is typed (< 70%))"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (67% of modules fit 32k tokens; 1 files over 12k; 33% of code is typed (< 70%))"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -1055,7 +1055,7 @@
          },
          {
           "path": "test/404s.test.js",
-          "detail": "229 test files"
+          "detail": "232 test files"
          }
         ],
         "note": ""
@@ -1159,7 +1159,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "67% of modules fit 32k tokens; 1 files over 12k; 34% of code is typed (< 70%)"
+        "note": "67% of modules fit 32k tokens; 1 files over 12k; 33% of code is typed (< 70%)"
        },
        {
         "level": 4,
@@ -1182,17 +1182,17 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 15.7,
+   "retrofit_person_days": 16.1,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 1.4,
-    "events": 2.7,
-    "identity": 2.7,
+    "events": 2.8,
+    "identity": 2.8,
     "ergonomics": 2.1,
     "embeddability": 0.7,
-    "extensibility": 2.7,
+    "extensibility": 2.8,
     "observability": 0.7,
-    "legibility": 2.7
+    "legibility": 2.8
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
@@ -1204,11 +1204,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 10.45,
+   "ksloc": 10.61,
    "classic": {
-    "person_months": 28.21,
+    "person_months": 28.66,
     "schedule_months": 8.9,
-    "cost": 317574
+    "cost": 322616
    },
    "capture": {
     "tests": 1.0,
@@ -1217,21 +1217,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 3.58,
+   "reproduce_pm": 3.64,
    "history": {
-    "commits": 4510,
-    "fix_commits": 901,
-    "authors": 975,
-    "age_months": 122.3,
+    "commits": 4546,
+    "fix_commits": 910,
+    "authors": 989,
+    "age_months": 122.5,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 40.57,
-   "rediscover_pm": 2.43,
-   "replacement_pm": 6.02,
+   "knowledge_pm": 40.93,
+   "rediscover_pm": 2.46,
+   "replacement_pm": 6.1,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 5.4,
-   "value_cost": 60773,
+   "value_pm": 5.47,
+   "value_cost": 61565,
    "knowledge_at_risk": 0.4,
    "assumptions": {
     "salary": 56286,
@@ -1245,26 +1245,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 59.9086,
+   "make_buy_ratio": 60.8803,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 16339.54,
+   "break_even_price_per_year": 16609.06,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1738190,
-     "input": 43454750,
-     "cached_input": 36936537
+     "output": 1792599,
+     "input": 44814975,
+     "cached_input": 38092728
     },
-    "final_tokens": 579396,
-    "model_cost": 68.22,
-    "agent_hours": 19.31,
-    "human_days": 64.01,
-    "review_days": 12.98,
-    "rediscover_days": 51.03,
-    "calendar_days": 64.01,
-    "build_cost": 34379.82,
-    "yearly_cost": 5156.97,
-    "total_cost": 49850.74
+    "final_tokens": 597533,
+    "model_cost": 70.36,
+    "agent_hours": 19.92,
+    "human_days": 65.04,
+    "review_days": 13.38,
+    "rediscover_days": 51.66,
+    "calendar_days": 65.04,
+    "build_cost": 34937.44,
+    "yearly_cost": 5240.62,
+    "total_cost": 50659.28
    },
    "buy": {
     "via": {

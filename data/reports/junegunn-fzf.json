@@ -4,21 +4,21 @@
   "url": "https://github.com/junegunn/fzf",
   "slug": "junegunn-fzf",
   "host": "github.com",
-  "commit": "4ed1e6e8ce1d92845c2639cd7a6c7d8246f46238",
-  "committed_at": "2026-12-01T10:36:29+09:00",
-  "evaluated_at": "2026-12-07T15:24:54+00:00",
+  "commit": "96b2a98076a60bfd837fff21ffa57ca4c671c3ef",
+  "committed_at": "2026-12-14T21:48:22+09:00",
+  "evaluated_at": "2026-12-14T20:56:05+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/junegunn/fzf",
   "inventory": {
-   "files": 163,
+   "files": 164,
    "source_files": 61,
-   "source_tokens": 183645,
+   "source_tokens": 188624,
    "languages": {
-    "go": 182095,
-    "shell": 1550
+    "go": 187053,
+    "shell": 1571
    },
    "git": true
   },
@@ -211,7 +211,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "181 semver tags, latest v0.75.0",
+      "detail": "182 semver tags, latest v0.76.0",
       "path": null,
       "weight": 1
      },
@@ -241,7 +241,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "181 semver tags, latest v0.75.0"
+          "detail": "182 semver tags, latest v0.76.0"
          }
         ],
         "note": ""
@@ -1046,19 +1046,20 @@
     ],
     "metrics": {
      "source_files": 61,
-     "source_tokens": 183645,
-     "test_files": 43,
-     "test_tokens": 138142,
-     "test_ratio": 0.75,
+     "source_tokens": 188624,
+     "test_files": 44,
+     "test_tokens": 145165,
+     "test_ratio": 0.77,
      "modules": 8,
      "modules_within_budget": 0.75,
      "oversized_files": [
       "src/terminal.go",
-      "src/options.go"
+      "src/options.go",
+      "src/tui/light.go"
      ],
      "largest_module": {
       "path": "src",
-      "tokens": 124854
+      "tokens": 127360
      },
      "typed_ratio": 0.99,
      "python_functions": 0,
@@ -1069,12 +1070,12 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 182095,
-      "shell": 1550
+      "go": 187053,
+      "shell": 1571
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (75% of modules fit 32k tokens; 2 files over 12k)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (75% of modules fit 32k tokens; 3 files over 12k)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -1095,7 +1096,7 @@
          },
          {
           "path": "src/algo/algo_test.go",
-          "detail": "43 test files"
+          "detail": "44 test files"
          }
         ],
         "note": ""
@@ -1151,7 +1152,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "75% of modules fit 32k tokens; 2 files over 12k"
+        "note": "75% of modules fit 32k tokens; 3 files over 12k"
        },
        {
         "level": 4,
@@ -1175,32 +1176,32 @@
     "events",
     "portability"
    ],
-   "retrofit_person_days": 12.4,
+   "retrofit_person_days": 12.6,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 0.9,
     "identity": 0.0,
     "ergonomics": 1.3,
     "embeddability": 0.0,
-    "extensibility": 5.1,
+    "extensibility": 5.2,
     "observability": 1.7,
-    "legibility": 3.4
+    "legibility": 3.5
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.86,
+    "size_factor": 0.87,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 23.02,
+   "ksloc": 23.53,
    "classic": {
-    "person_months": 64.63,
-    "schedule_months": 12.2,
-    "cost": 727499
+    "person_months": 66.12,
+    "schedule_months": 12.3,
+    "cost": 744366
    },
    "capture": {
     "tests": 1.0,
@@ -1209,22 +1210,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 8.21,
+   "reproduce_pm": 8.4,
    "history": {
-    "commits": 3674,
-    "fix_commits": 744,
+    "commits": 3699,
+    "fix_commits": 745,
     "authors": 351,
-    "age_months": 157.2,
-    "months_since_last": 0.2
+    "age_months": 157.7,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 33.25,
+   "knowledge_pm": 33.39,
    "rediscover_pm": 2.0,
-   "replacement_pm": 10.2,
+   "replacement_pm": 10.4,
    "leverage": 1.02,
    "obsolescence": 0.95,
-   "value_pm": 9.84,
-   "value_cost": 110813,
-   "knowledge_at_risk": 0.2,
+   "value_pm": 10.04,
+   "value_cost": 112974,
+   "knowledge_at_risk": 0.19,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -1237,26 +1238,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 92.4821,
+   "make_buy_ratio": 92.9926,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 12635.94,
+   "break_even_price_per_year": 12706.45,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 968666,
-     "input": 24216650,
-     "cached_input": 20584152
+     "output": 1004762,
+     "input": 25119050,
+     "cached_input": 21351192
     },
-    "final_tokens": 322888,
-    "model_cost": 38.02,
-    "agent_hours": 10.76,
-    "human_days": 49.23,
-    "review_days": 7.23,
+    "final_tokens": 334920,
+    "model_cost": 39.44,
+    "agent_hours": 11.16,
+    "human_days": 49.5,
+    "review_days": 7.5,
     "rediscover_days": 42.0,
-    "calendar_days": 49.23,
-    "build_cost": 26429.1,
-    "yearly_cost": 3964.36,
-    "total_cost": 38322.19
+    "calendar_days": 49.5,
+    "build_cost": 26574.99,
+    "yearly_cost": 3986.25,
+    "total_cost": 38533.73
    },
    "buy": {
     "via": {

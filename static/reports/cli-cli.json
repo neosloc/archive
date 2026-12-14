@@ -4,20 +4,20 @@
   "url": "https://github.com/cli/cli",
   "slug": "cli-cli",
   "host": "github.com",
-  "commit": "a62be38a08cb820b6d771839521e00dc97753706",
-  "committed_at": "2026-12-07T12:02:28Z",
-  "evaluated_at": "2026-12-07T15:25:14+00:00",
+  "commit": "46f1565c7f32772bc99abba1602d2919135b154e",
+  "committed_at": "2026-12-14T13:18:48-05:00",
+  "evaluated_at": "2026-12-14T20:56:20+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/cli/cli",
   "inventory": {
-   "files": 1704,
-   "source_files": 694,
-   "source_tokens": 1101266,
+   "files": 1717,
+   "source_files": 695,
+   "source_tokens": 1104176,
    "languages": {
-    "go": 994703,
+    "go": 997613,
     "javascript": 42801,
     "typescript": 36537,
     "shell": 27225
@@ -404,7 +404,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "214 semver tags, latest v2.106.1",
+      "detail": "215 semver tags, latest v2.107.0",
       "path": null,
       "weight": 1
      }
@@ -428,7 +428,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "214 semver tags, latest v2.106.1"
+          "detail": "215 semver tags, latest v2.107.0"
          }
         ],
         "note": ""
@@ -1850,8 +1850,12 @@
           "detail": "1 match"
          },
          {
+          "path": "internal/config/refreshable_log.go",
+          "detail": "1 match"
+         },
+         {
           "path": null,
-          "detail": "6 of 8 environment variables named in the docs"
+          "detail": "6 of 9 environment variables named in the docs"
          }
         ],
         "note": ""
@@ -2500,10 +2504,10 @@
      }
     ],
     "metrics": {
-     "source_files": 694,
-     "source_tokens": 1101266,
-     "test_files": 493,
-     "test_tokens": 1569470,
+     "source_files": 695,
+     "source_tokens": 1104176,
+     "test_files": 494,
+     "test_tokens": 1573639,
      "test_ratio": 1.43,
      "modules": 346,
      "modules_within_budget": 0.99,
@@ -2525,7 +2529,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 994703,
+      "go": 997613,
       "javascript": 42801,
       "typescript": 36537,
       "shell": 27225
@@ -2553,7 +2557,7 @@
          },
          {
           "path": ".github/codeql/tests/unsanitized-response-to-terminal/hits_base64_after_json.go",
-          "detail": "493 test files"
+          "detail": "494 test files"
          }
         ],
         "note": ""
@@ -2687,34 +2691,34 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 114.86,
+   "ksloc": 115.05,
    "classic": {
-    "person_months": 349.44,
-    "schedule_months": 23.1,
-    "cost": 3933752
+    "person_months": 350.07,
+    "schedule_months": 23.2,
+    "cost": 3940837
    },
    "capture": {
     "tests": 1.0,
     "contract": 1.0,
-    "docs": 0.87,
+    "docs": 0.89,
     "capture": 0.97
    },
    "agent_factor": 0.11,
-   "reproduce_pm": 39.66,
+   "reproduce_pm": 39.73,
    "history": {
-    "commits": 9359,
-    "fix_commits": 1321,
+    "commits": 9380,
+    "fix_commits": 1327,
     "authors": 727,
-    "age_months": 86.1,
+    "age_months": 86.3,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 73.22,
+   "knowledge_pm": 73.44,
    "rediscover_pm": 2.2,
-   "replacement_pm": 41.86,
+   "replacement_pm": 41.94,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 41.97,
-   "value_cost": 472516,
+   "value_pm": 42.05,
+   "value_cost": 473398,
    "knowledge_at_risk": 0.05,
    "assumptions": {
     "salary": 56286,
@@ -2728,26 +2732,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 99.6109,
+   "make_buy_ratio": 99.7571,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26540.69,
+   "break_even_price_per_year": 26580.02,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 8022119,
-     "input": 200552975,
-     "cached_input": 170470028
+     "output": 8043382,
+     "input": 201084550,
+     "cached_input": 170921867
     },
-    "final_tokens": 2674039,
-    "model_cost": 314.87,
-    "agent_hours": 89.13,
-    "human_days": 102.89,
-    "review_days": 56.69,
+    "final_tokens": 2681127,
+    "model_cost": 315.7,
+    "agent_hours": 89.37,
+    "human_days": 103.04,
+    "review_days": 56.84,
     "rediscover_days": 46.2,
-    "calendar_days": 102.89,
-    "build_cost": 55468.62,
-    "yearly_cost": 8320.29,
-    "total_cost": 80429.49
+    "calendar_days": 103.04,
+    "build_cost": 55550.0,
+    "yearly_cost": 8332.5,
+    "total_cost": 80547.5
    },
    "buy": {
     "via": {
