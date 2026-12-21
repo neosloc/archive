@@ -4,9 +4,9 @@
   "url": "https://github.com/marktext/marktext",
   "slug": "marktext-marktext",
   "host": "github.com",
-  "commit": "285d14d72eea79c3f223c48517670ac779bf9edc",
-  "committed_at": "2026-12-14T03:37:34Z",
-  "evaluated_at": "2026-12-14T20:56:33+00:00",
+  "commit": "b35418715b83cc1f83b66014a1d12c52886966fb",
+  "committed_at": "2026-12-16T03:27:16Z",
+  "evaluated_at": "2026-12-21T11:52:03+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -2065,11 +2065,11 @@
    "agent_factor": 0.13,
    "reproduce_pm": 36.55,
    "history": {
-    "commits": 2444,
+    "commits": 2445,
     "fix_commits": 1124,
     "authors": 237,
-    "age_months": 109.0,
-    "months_since_last": 0.0
+    "age_months": 109.1,
+    "months_since_last": 0.2
    },
    "knowledge_pm": 34.7,
    "rediscover_pm": 2.08,
@@ -2077,7 +2077,7 @@
    "leverage": 1.06,
    "obsolescence": 0.95,
    "value_pm": 39.0,
-   "value_cost": 438976,
+   "value_cost": 438980,
    "knowledge_at_risk": 0.05,
    "assumptions": {
     "salary": 56286,

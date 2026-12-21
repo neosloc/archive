@@ -4,9 +4,9 @@
   "url": "https://github.com/google/gson",
   "slug": "google-gson",
   "host": "github.com",
-  "commit": "b222bd63834fe33649c621ecf25b8b1d1f9b0640",
-  "committed_at": "2026-12-08T10:29:22-08:00",
-  "evaluated_at": "2026-12-14T20:56:55+00:00",
+  "commit": "e44a74aa314719656369f5f6773fe0d358f8a8cd",
+  "committed_at": "2026-12-15T06:48:42-08:00",
+  "evaluated_at": "2026-12-21T11:52:27+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -362,10 +362,10 @@
    "agent_factor": 0.24,
    "reproduce_pm": 9.15,
    "history": {
-    "commits": 2149,
+    "commits": 2150,
     "fix_commits": 324,
     "authors": 213,
-    "age_months": 219.2,
+    "age_months": 219.4,
     "months_since_last": 0.2
    },
    "knowledge_pm": 17.23,
@@ -373,8 +373,8 @@
    "replacement_pm": 14.66,
    "leverage": 0.79,
    "obsolescence": 0.9,
-   "value_pm": 10.44,
-   "value_cost": 117578,
+   "value_pm": 10.45,
+   "value_cost": 117591,
    "knowledge_at_risk": 0.38,
    "assumptions": {
     "salary": 56286,

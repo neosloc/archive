@@ -4,20 +4,20 @@
   "url": "https://github.com/fastapi/fastapi",
   "slug": "fastapi-fastapi",
   "host": "github.com",
-  "commit": "37949d8ed5ff3be17e3ef776e8dd41f991707001",
-  "committed_at": "2026-12-14T19:07:52+01:00",
-  "evaluated_at": "2026-12-14T20:54:53+00:00",
+  "commit": "a667b69cae38ac7bfb8cf63c6d1ab4fa06967afe",
+  "committed_at": "2026-12-21T07:34:12Z",
+  "evaluated_at": "2026-12-21T11:51:08+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/fastapi/fastapi",
   "inventory": {
-   "files": 3302,
+   "files": 3304,
    "source_files": 568,
-   "source_tokens": 303799,
+   "source_tokens": 304541,
    "languages": {
-    "python": 303392,
+    "python": 304134,
     "javascript": 266,
     "shell": 141
    },
@@ -295,7 +295,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "365 semver tags, latest 0.168.1",
+      "detail": "367 semver tags, latest 0.168.3",
       "path": null,
       "weight": 1
      }
@@ -319,7 +319,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "365 semver tags, latest 0.168.1"
+          "detail": "367 semver tags, latest 0.168.3"
          }
         ],
         "note": ""
@@ -3769,15 +3769,15 @@
      {
       "signal": "L2 ci-pinned",
       "detail": "",
-      "path": ".github/workflows/add-to-project.yml",
+      "path": ".github/workflows/build-docs.yml",
       "weight": 1
      }
     ],
     "metrics": {
      "source_files": 568,
-     "source_tokens": 303799,
-     "test_files": 681,
-     "test_tokens": 897544,
+     "source_tokens": 304541,
+     "test_files": 683,
+     "test_tokens": 898769,
      "test_ratio": 2.95,
      "modules": 109,
      "modules_within_budget": 0.99,
@@ -3789,11 +3789,11 @@
      ],
      "largest_module": {
       "path": "fastapi",
-      "tokens": 160146
+      "tokens": 160303
      },
      "typed_ratio": 0.84,
-     "python_functions": 1255,
-     "python_annotated": 1054,
+     "python_functions": 1257,
+     "python_annotated": 1056,
      "import_edges": 622,
      "import_graph": true,
      "max_fan_out": 15,
@@ -3810,7 +3810,7 @@
       "fastapi/utils.py"
      ],
      "languages": {
-      "python": 303392,
+      "python": 304134,
       "javascript": 266,
       "shell": 141
      }
@@ -3837,7 +3837,7 @@
          },
          {
           "path": "docs_src/app_testing/app_a/test_main.py",
-          "detail": "681 test files"
+          "detail": "683 test files"
          }
         ],
         "note": ""
@@ -3848,10 +3848,6 @@
         "text": "CI runs the tests; applications pin dependencies (libraries and zero-dependency projects are exempt).",
         "met": true,
         "evidence": [
-         {
-          "path": ".github/workflows/add-to-project.yml",
-          "detail": ""
-         },
          {
           "path": ".github/workflows/build-docs.yml",
           "detail": ""
@@ -3978,11 +3974,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 29.69,
+   "ksloc": 29.73,
    "classic": {
-    "person_months": 84.42,
+    "person_months": 84.55,
     "schedule_months": 13.5,
-    "cost": 950314
+    "cost": 951759
    },
    "capture": {
     "tests": 1.0,
@@ -3991,21 +3987,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 10.72,
+   "reproduce_pm": 10.74,
    "history": {
-    "commits": 8193,
-    "fix_commits": 571,
+    "commits": 8215,
+    "fix_commits": 573,
     "authors": 920,
-    "age_months": 96.3,
+    "age_months": 96.5,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 52.38,
-   "rediscover_pm": 3.14,
-   "replacement_pm": 13.86,
+   "knowledge_pm": 52.54,
+   "rediscover_pm": 3.15,
+   "replacement_pm": 13.89,
    "leverage": 1.0,
    "obsolescence": 0.95,
-   "value_pm": 13.17,
-   "value_cost": 148269,
+   "value_pm": 13.2,
+   "value_cost": 148539,
    "knowledge_at_risk": 0.23,
    "assumptions": {
     "salary": 56286,
@@ -4019,26 +4015,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 88.6891,
+   "make_buy_ratio": 88.9315,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23863.42,
+   "break_even_price_per_year": 23929.38,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3609497,
-     "input": 90237425,
-     "cached_input": 76701811
+     "output": 3615411,
+     "input": 90385275,
+     "cached_input": 76827483
     },
-    "final_tokens": 1203165,
-    "model_cost": 141.67,
-    "agent_hours": 40.11,
-    "human_days": 92.89,
-    "review_days": 26.95,
-    "rediscover_days": 65.94,
-    "calendar_days": 92.89,
-    "build_cost": 49935.63,
-    "yearly_cost": 7490.34,
-    "total_cost": 72406.66
+    "final_tokens": 1205137,
+    "model_cost": 141.9,
+    "agent_hours": 40.17,
+    "human_days": 93.15,
+    "review_days": 27.0,
+    "rediscover_days": 66.15,
+    "calendar_days": 93.15,
+    "build_cost": 50072.1,
+    "yearly_cost": 7510.82,
+    "total_cost": 72604.55
    },
    "buy": {
     "via": {

@@ -4,9 +4,9 @@
   "url": "https://github.com/geopython/pygeoapi",
   "slug": "geopython-pygeoapi",
   "host": "github.com",
-  "commit": "848ee744bf25a67ce8a8d224b5f83e81cbb35eb0",
-  "committed_at": "2026-12-14T11:51:59-05:00",
-  "evaluated_at": "2026-12-14T20:54:39+00:00",
+  "commit": "697e3b2185c7fab718c2473bcdfa82fdac6063ab",
+  "committed_at": "2026-12-20T13:11:31-05:00",
+  "evaluated_at": "2026-12-21T11:50:57+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 492,
    "source_files": 98,
-   "source_tokens": 293281,
+   "source_tokens": 293367,
    "languages": {
-    "python": 291555,
+    "python": 291641,
     "shell": 1328,
     "javascript": 398
    },
@@ -1694,7 +1694,7 @@
     ],
     "metrics": {
      "source_files": 98,
-     "source_tokens": 293281,
+     "source_tokens": 293367,
      "test_files": 78,
      "test_tokens": 160625,
      "test_ratio": 0.55,
@@ -1706,7 +1706,7 @@
      ],
      "largest_module": {
       "path": "pygeoapi/provider",
-      "tokens": 125419
+      "tokens": 125505
      },
      "typed_ratio": 0.45,
      "python_functions": 818,
@@ -1733,7 +1733,7 @@
       "pygeoapi/util.py"
      ],
      "languages": {
-      "python": 291555,
+      "python": 291641,
       "shell": 1328,
       "javascript": 398
      }
@@ -1823,11 +1823,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 23.75,
+   "ksloc": 23.76,
    "classic": {
-    "person_months": 66.79,
+    "person_months": 66.81,
     "schedule_months": 12.3,
-    "cost": 751876
+    "cost": 752142
    },
    "capture": {
     "tests": 1.0,
@@ -1838,10 +1838,10 @@
    "agent_factor": 0.1,
    "reproduce_pm": 6.68,
    "history": {
-    "commits": 1559,
+    "commits": 1560,
     "fix_commits": 372,
     "authors": 148,
-    "age_months": 105.9,
+    "age_months": 106.1,
     "months_since_last": 0.0
    },
    "knowledge_pm": 15.24,
@@ -1850,7 +1850,7 @@
    "leverage": 0.91,
    "obsolescence": 0.9,
    "value_pm": 5.49,
-   "value_cost": 61748,
+   "value_cost": 61770,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -1864,26 +1864,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 8.6664,
+   "make_buy_ratio": 8.668,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 2103.5,
+   "break_even_price_per_year": 2103.95,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1361718,
-     "input": 34042950,
-     "cached_input": 28936507
+     "output": 1361976,
+     "input": 34049400,
+     "cached_input": 28941990
     },
-    "final_tokens": 453906,
-    "model_cost": 53.45,
+    "final_tokens": 453992,
+    "model_cost": 53.46,
     "agent_hours": 15.13,
     "human_days": 9.08,
     "review_days": 9.08,
     "rediscover_days": 0.0,
     "calendar_days": 9.08,
-    "build_cost": 4919.75,
-    "yearly_cost": 737.96,
-    "total_cost": 7133.64
+    "build_cost": 4920.68,
+    "yearly_cost": 738.1,
+    "total_cost": 7134.99
    },
    "buy": {
     "via": {

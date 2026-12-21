@@ -1,7 +1,7 @@
 {
  "title": "marktext/marktext",
  "slug": "marktext-marktext",
- "date": "2026-12-14T20:56:33+00:00",
+ "date": "2026-12-21T11:52:03+00:00",
  "repo_url": "https://github.com/marktext/marktext",
  "index": 2.5,
  "assessed": 8,
@@ -19,6 +19,6 @@
  ],
  "cocomo_cost": 3239856,
  "cocomo_pm": 287.8,
- "value_cost": 438976,
+ "value_cost": 438980,
  "value_pm": 39.0
 }

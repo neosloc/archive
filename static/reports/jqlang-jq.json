@@ -4,9 +4,9 @@
   "url": "https://github.com/jqlang/jq",
   "slug": "jqlang-jq",
   "host": "github.com",
-  "commit": "0ae0618cff9e563f53e8f8da7e8a0faddd82e2bf",
-  "committed_at": "2026-12-11T16:58:59+09:00",
-  "evaluated_at": "2026-12-14T20:57:05+00:00",
+  "commit": "9ec630989563aa53c5f9f3af31f82c07cba7b926",
+  "committed_at": "2026-12-21T09:45:16+09:00",
+  "evaluated_at": "2026-12-21T11:52:34+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 405,
    "source_files": 46,
-   "source_tokens": 197784,
+   "source_tokens": 197961,
    "languages": {
-    "c": 196727,
+    "c": 196904,
     "shell": 807,
     "python": 250
    },
@@ -242,7 +242,7 @@
     ],
     "metrics": {
      "source_files": 46,
-     "source_tokens": 197784,
+     "source_tokens": 197961,
      "test_files": 8,
      "test_tokens": 3372,
      "test_ratio": 0.02,
@@ -257,7 +257,7 @@
      ],
      "largest_module": {
       "path": "src",
-      "tokens": 196727
+      "tokens": 196904
      },
      "typed_ratio": 0.99,
      "python_functions": 2,
@@ -268,7 +268,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "c": 196727,
+      "c": 196904,
       "shell": 807,
       "python": 250
      }
@@ -396,11 +396,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 18.82,
+   "ksloc": 18.83,
    "classic": {
-    "person_months": 52.31,
+    "person_months": 52.33,
     "schedule_months": 11.2,
-    "cost": 588899
+    "cost": 589063
    },
    "capture": {
     "tests": 0.04,
@@ -411,19 +411,19 @@
    "agent_factor": 0.43,
    "reproduce_pm": 22.42,
    "history": {
-    "commits": 1935,
-    "fix_commits": 594,
-    "authors": 306,
-    "age_months": 172.7,
-    "months_since_last": 0.1
+    "commits": 1947,
+    "fix_commits": 597,
+    "authors": 315,
+    "age_months": 173.1,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 21.55,
-   "rediscover_pm": 15.74,
-   "replacement_pm": 38.15,
+   "knowledge_pm": 21.68,
+   "rediscover_pm": 15.82,
+   "replacement_pm": 38.25,
    "leverage": 0.83,
    "obsolescence": 0.95,
-   "value_pm": 30.2,
-   "value_cost": 340003,
+   "value_pm": 30.28,
+   "value_cost": 340839,
    "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,
@@ -437,26 +437,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 106.4295,
+   "make_buy_ratio": 106.9075,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 88279.23,
+   "break_even_price_per_year": 88717.25,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 814672,
-     "input": 20366800,
-     "cached_input": 17311780
+     "output": 815401,
+     "input": 20385025,
+     "cached_input": 17327271
     },
-    "final_tokens": 271557,
-    "model_cost": 31.98,
-    "agent_hours": 9.05,
-    "human_days": 343.9,
-    "review_days": 13.36,
-    "rediscover_days": 330.54,
-    "calendar_days": 343.9,
-    "build_cost": 184379.09,
-    "yearly_cost": 27656.86,
-    "total_cost": 267349.68
+    "final_tokens": 271800,
+    "model_cost": 32.0,
+    "agent_hours": 9.06,
+    "human_days": 345.59,
+    "review_days": 13.37,
+    "rediscover_days": 332.22,
+    "calendar_days": 345.59,
+    "build_cost": 185286.09,
+    "yearly_cost": 27792.91,
+    "total_cost": 268664.82
    },
    "buy": {
     "via": {
@@ -465,21 +465,21 @@
     },
     "adoption_minutes": {
      "install": 60,
-     "first_use": 2134.7,
-     "total": 2194.7
+     "first_use": 2135.65,
+     "total": 2195.65
     },
     "tokens": {
-     "output": 274337,
-     "input": 6858425,
-     "cached_input": 5829661
+     "output": 274456,
+     "input": 6861400,
+     "cached_input": 5832190
     },
     "model_cost": 10.77,
     "upgrade_minutes_per_year": 15,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 2461.73,
+    "fixed_cost": 2462.8,
     "yearly_cost": 16.75,
-    "total_cost": 2511.99
+    "total_cost": 2513.06
    },
    "assumptions": {
     "day_rate": 536.05,

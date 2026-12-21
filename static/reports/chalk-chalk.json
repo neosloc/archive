@@ -4,9 +4,9 @@
   "url": "https://github.com/chalk/chalk",
   "slug": "chalk-chalk",
   "host": "github.com",
-  "commit": "72110019e147683f60e13fa0ff5c14a0c27cd9fe",
-  "committed_at": "2026-10-23T04:24:38+07:00",
-  "evaluated_at": "2026-10-26T10:09:13+00:00",
+  "commit": "96a79b9fd859b1d0b9e2d2a6ea53803262f22a7f",
+  "committed_at": "2026-12-17T18:03:31+01:00",
+  "evaluated_at": "2026-12-21T11:51:09+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -658,7 +658,7 @@
     "commits": 360,
     "fix_commits": 47,
     "authors": 71,
-    "age_months": 158.6,
+    "age_months": 160.5,
     "months_since_last": 0.1
    },
    "knowledge_pm": 2.74,

@@ -4,21 +4,21 @@
   "url": "https://github.com/pydantic/pydantic",
   "slug": "pydantic-pydantic",
   "host": "github.com",
-  "commit": "42b926def1c5980216035d0144c5f365fbd8791b",
-  "committed_at": "2026-12-14T18:07:09Z",
-  "evaluated_at": "2026-12-14T20:55:15+00:00",
+  "commit": "779f9c03144d2732b0d7ec792b6a6507525ae098",
+  "committed_at": "2026-12-18T15:59:32+01:00",
+  "evaluated_at": "2026-12-21T11:51:26+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/pydantic/pydantic",
   "inventory": {
-   "files": 3590,
+   "files": 3593,
    "source_files": 211,
-   "source_tokens": 812484,
+   "source_tokens": 813019,
    "languages": {
-    "python": 467909,
-    "rust": 343196,
+    "python": 468396,
+    "rust": 343244,
     "javascript": 1092,
     "shell": 287
    },
@@ -833,10 +833,10 @@
     ],
     "metrics": {
      "source_files": 211,
-     "source_tokens": 812484,
-     "test_files": 3098,
-     "test_tokens": 1693640,
-     "test_ratio": 2.08,
+     "source_tokens": 813019,
+     "test_files": 3101,
+     "test_tokens": 1696350,
+     "test_ratio": 2.09,
      "modules": 20,
      "modules_within_budget": 0.6,
      "oversized_files": [
@@ -852,7 +852,7 @@
      ],
      "largest_module": {
       "path": "pydantic",
-      "tokens": 177990
+      "tokens": 178439
      },
      "typed_ratio": 0.99,
      "python_functions": 1352,
@@ -890,8 +890,8 @@
       "pydantic/types.py"
      ],
      "languages": {
-      "python": 467909,
-      "rust": 343196,
+      "python": 468396,
+      "rust": 343244,
       "javascript": 1092,
       "shell": 287
      }
@@ -918,7 +918,7 @@
          },
          {
           "path": "pydantic-core/tests/benchmarks/complete_schema.py",
-          "detail": "3098 test files"
+          "detail": "3101 test files"
          }
         ],
         "note": ""
@@ -1027,11 +1027,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 67.19,
+   "ksloc": 67.22,
    "classic": {
-    "person_months": 199.01,
+    "person_months": 199.12,
     "schedule_months": 18.7,
-    "cost": 2240327
+    "cost": 2241518
    },
    "capture": {
     "tests": 1.0,
@@ -1040,21 +1040,21 @@
     "capture": 1.0
    },
    "agent_factor": 0.1,
-   "reproduce_pm": 19.9,
+   "reproduce_pm": 19.91,
    "history": {
-    "commits": 5998,
-    "fix_commits": 1267,
-    "authors": 869,
-    "age_months": 115.4,
-    "months_since_last": 0.0
+    "commits": 6008,
+    "fix_commits": 1271,
+    "authors": 871,
+    "age_months": 115.5,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 55.33,
+   "knowledge_pm": 55.46,
    "rediscover_pm": 0.0,
-   "replacement_pm": 19.9,
+   "replacement_pm": 19.91,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 18.02,
-   "value_cost": 202855,
+   "value_pm": 18.03,
+   "value_cost": 202962,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -1068,26 +1068,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 379.1763,
+   "make_buy_ratio": 379.6673,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 13094.22,
+   "break_even_price_per_year": 13111.22,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 7518372,
-     "input": 187959300,
-     "cached_input": 159765405
+     "output": 7528107,
+     "input": 188202675,
+     "cached_input": 159972273
     },
-    "final_tokens": 2506124,
-    "model_cost": 295.1,
-    "agent_hours": 83.54,
-    "human_days": 50.12,
-    "review_days": 50.12,
+    "final_tokens": 2509369,
+    "model_cost": 295.48,
+    "agent_hours": 83.65,
+    "human_days": 50.19,
+    "review_days": 50.19,
     "rediscover_days": 0.0,
-    "calendar_days": 50.12,
-    "build_cost": 27163.13,
-    "yearly_cost": 4074.47,
-    "total_cost": 39386.54
+    "calendar_days": 50.19,
+    "build_cost": 27198.3,
+    "yearly_cost": 4079.75,
+    "total_cost": 39437.54
    },
    "buy": {
     "via": {

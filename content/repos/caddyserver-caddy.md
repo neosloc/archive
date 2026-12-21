@@ -1,7 +1,7 @@
 {
  "title": "caddyserver/caddy",
  "slug": "caddyserver-caddy",
- "date": "2026-12-07T15:25:17+00:00",
+ "date": "2026-12-21T11:52:03+00:00",
  "repo_url": "https://github.com/caddyserver/caddy",
  "index": 1.56,
  "assessed": 9,
@@ -11,14 +11,14 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 177.6263,
+ "make_buy_ratio": 178.0596,
  "languages": [
   "go",
   "shell",
   "javascript"
  ],
- "cocomo_cost": 1673078,
- "cocomo_pm": 148.62,
- "value_cost": 412628,
- "value_pm": 36.65
+ "cocomo_cost": 1674044,
+ "cocomo_pm": 148.71,
+ "value_cost": 412993,
+ "value_pm": 36.69
 }

@@ -4,9 +4,9 @@
   "url": "https://github.com/gin-gonic/gin",
   "slug": "gin-gonic-gin",
   "host": "github.com",
-  "commit": "c46982bef4e631cd6e8af239a581325625c73dcc",
-  "committed_at": "2026-12-14T10:25:17+08:00",
-  "evaluated_at": "2026-12-14T20:55:12+00:00",
+  "commit": "fb80bbdcf8d22f4e2fdc49adaae49ea2b58509f7",
+  "committed_at": "2026-12-19T12:18:28+08:00",
+  "evaluated_at": "2026-12-21T11:51:21+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -1009,11 +1009,11 @@
    "agent_factor": 0.13,
    "reproduce_pm": 1.85,
    "history": {
-    "commits": 1813,
+    "commits": 1814,
     "fix_commits": 394,
     "authors": 555,
-    "age_months": 149.9,
-    "months_since_last": 0.0
+    "age_months": 150.0,
+    "months_since_last": 0.1
    },
    "knowledge_pm": 16.95,
    "rediscover_pm": 1.02,
@@ -1021,7 +1021,7 @@
    "leverage": 0.9,
    "obsolescence": 0.95,
    "value_pm": 2.45,
-   "value_cost": 27585,
+   "value_cost": 27588,
    "knowledge_at_risk": 0.35,
    "assumptions": {
     "salary": 56286,

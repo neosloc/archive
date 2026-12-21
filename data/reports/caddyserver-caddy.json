@@ -4,9 +4,9 @@
   "url": "https://github.com/caddyserver/caddy",
   "slug": "caddyserver-caddy",
   "host": "github.com",
-  "commit": "23ef0d17ecbf79da414e48e2918886d4d1356d34",
-  "committed_at": "2026-12-02T09:22:20-07:00",
-  "evaluated_at": "2026-12-07T15:25:17+00:00",
+  "commit": "5e8b49ad6fd12e6509f48b92b66b8c1416917f09",
+  "committed_at": "2026-12-20T08:50:17Z",
+  "evaluated_at": "2026-12-21T11:52:03+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 780,
    "source_files": 235,
-   "source_tokens": 623116,
+   "source_tokens": 623441,
    "languages": {
-    "go": 620386,
+    "go": 620711,
     "shell": 1606,
     "javascript": 1124
    },
@@ -2394,9 +2394,9 @@
     ],
     "metrics": {
      "source_files": 235,
-     "source_tokens": 623116,
+     "source_tokens": 623441,
      "test_files": 202,
-     "test_tokens": 453252,
+     "test_tokens": 454057,
      "test_ratio": 0.73,
      "modules": 50,
      "modules_within_budget": 0.9,
@@ -2410,7 +2410,7 @@
      ],
      "largest_module": {
       "path": "modules/caddyhttp",
-      "tokens": 110566
+      "tokens": 110642
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -2421,7 +2421,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 620386,
+      "go": 620711,
       "shell": 1606,
       "javascript": 1124
      }
@@ -2554,11 +2554,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 50.88,
+   "ksloc": 50.91,
    "classic": {
-    "person_months": 148.62,
+    "person_months": 148.71,
     "schedule_months": 16.7,
-    "cost": 1673078
+    "cost": 1674044
    },
    "capture": {
     "tests": 1.0,
@@ -2567,21 +2567,21 @@
     "capture": 0.72
    },
    "agent_factor": 0.23,
-   "reproduce_pm": 33.59,
+   "reproduce_pm": 33.61,
    "history": {
-    "commits": 2877,
-    "fix_commits": 578,
-    "authors": 509,
-    "age_months": 92.2,
-    "months_since_last": 0.2
+    "commits": 2885,
+    "fix_commits": 579,
+    "authors": 514,
+    "age_months": 92.8,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 25.95,
-   "rediscover_pm": 7.26,
-   "replacement_pm": 40.85,
+   "knowledge_pm": 26.01,
+   "rediscover_pm": 7.28,
+   "replacement_pm": 40.89,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 36.65,
-   "value_cost": 412628,
+   "value_pm": 36.69,
+   "value_cost": 412993,
    "knowledge_at_risk": 0.18,
    "assumptions": {
     "salary": 56286,
@@ -2595,26 +2595,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 177.6263,
+   "make_buy_ratio": 178.0596,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 48132.52,
+   "break_even_price_per_year": 48250.61,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3281445,
-     "input": 82036125,
-     "cached_input": 69730706
+     "output": 3284863,
+     "input": 82121575,
+     "cached_input": 69803338
     },
-    "final_tokens": 1093815,
-    "model_cost": 128.8,
-    "agent_hours": 36.46,
-    "human_days": 186.59,
-    "review_days": 34.13,
-    "rediscover_days": 152.46,
-    "calendar_days": 186.59,
-    "build_cost": 100148.33,
-    "yearly_cost": 15022.25,
-    "total_cost": 145215.08
+    "final_tokens": 1094954,
+    "model_cost": 128.93,
+    "agent_hours": 36.5,
+    "human_days": 187.04,
+    "review_days": 34.16,
+    "rediscover_days": 152.88,
+    "calendar_days": 187.04,
+    "build_cost": 100392.66,
+    "yearly_cost": 15058.9,
+    "total_cost": 145569.35
    },
    "buy": {
     "via": {

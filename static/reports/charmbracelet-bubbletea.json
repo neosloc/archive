@@ -4,20 +4,20 @@
   "url": "https://github.com/charmbracelet/bubbletea",
   "slug": "charmbracelet-bubbletea",
   "host": "github.com",
-  "commit": "d3088547ee5f02a3760694fa954d99cc8bf03ecc",
-  "committed_at": "2026-12-14T15:41:07+04:00",
-  "evaluated_at": "2026-12-14T20:56:06+00:00",
+  "commit": "5fa601554ac54b88b389c6a313866229d1f07bac",
+  "committed_at": "2026-12-16T12:22:57+04:00",
+  "evaluated_at": "2026-12-21T11:51:58+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/charmbracelet/bubbletea",
   "inventory": {
-   "files": 266,
-   "source_files": 42,
-   "source_tokens": 55249,
+   "files": 269,
+   "source_files": 43,
+   "source_tokens": 60749,
    "languages": {
-    "go": 55249
+    "go": 60749
    },
    "git": true
   },
@@ -141,7 +141,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "115 semver tags, latest v2.3.0",
+      "detail": "117 semver tags, latest v2.4.1",
       "path": null,
       "weight": 1
      }
@@ -165,7 +165,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "115 semver tags, latest v2.3.0"
+          "detail": "117 semver tags, latest v2.4.1"
          }
         ],
         "note": ""
@@ -525,10 +525,10 @@
      }
     ],
     "metrics": {
-     "source_files": 42,
-     "source_tokens": 55249,
-     "test_files": 21,
-     "test_tokens": 44721,
+     "source_files": 43,
+     "source_tokens": 60749,
+     "test_files": 22,
+     "test_tokens": 49194,
      "test_ratio": 0.81,
      "modules": 3,
      "modules_within_budget": 0.67,
@@ -537,7 +537,7 @@
      ],
      "largest_module": {
       "path": ".",
-      "tokens": 54485
+      "tokens": 59985
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -548,7 +548,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 55249
+      "go": 60749
      }
     },
     "gaps": [
@@ -573,7 +573,7 @@
          },
          {
           "path": "commands_test.go",
-          "detail": "21 test files"
+          "detail": "22 test files"
          }
         ],
         "note": ""
@@ -670,11 +670,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 4.19,
+   "ksloc": 4.59,
    "classic": {
-    "person_months": 10.81,
-    "schedule_months": 6.2,
-    "cost": 121731
+    "person_months": 11.88,
+    "schedule_months": 6.4,
+    "cost": 133766
    },
    "capture": {
     "tests": 1.0,
@@ -683,22 +683,22 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 1.37,
+   "reproduce_pm": 1.51,
    "history": {
-    "commits": 1861,
-    "fix_commits": 572,
-    "authors": 196,
-    "age_months": 83.1,
-    "months_since_last": 0.0
+    "commits": 1872,
+    "fix_commits": 576,
+    "authors": 198,
+    "age_months": 83.2,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 20.75,
-   "rediscover_pm": 1.24,
-   "replacement_pm": 2.62,
+   "knowledge_pm": 20.88,
+   "rediscover_pm": 1.25,
+   "replacement_pm": 2.76,
    "leverage": 0.91,
    "obsolescence": 0.95,
-   "value_pm": 2.27,
-   "value_cost": 25498,
-   "knowledge_at_risk": 0.48,
+   "value_pm": 2.39,
+   "value_cost": 26900,
+   "knowledge_at_risk": 0.45,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -711,26 +711,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 26.9146,
+   "make_buy_ratio": 27.3295,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 7062.0,
+   "break_even_price_per_year": 7175.05,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 300904,
-     "input": 7522600,
-     "cached_input": 6394210
+     "output": 330922,
+     "input": 8273050,
+     "cached_input": 7032092
     },
-    "final_tokens": 100301,
-    "model_cost": 11.81,
-    "agent_hours": 3.34,
-    "human_days": 28.29,
-    "review_days": 2.25,
-    "rediscover_days": 26.04,
-    "calendar_days": 28.29,
-    "build_cost": 15174.86,
-    "yearly_cost": 2276.23,
-    "total_cost": 22003.54
+    "final_tokens": 110307,
+    "model_cost": 12.99,
+    "agent_hours": 3.68,
+    "human_days": 28.72,
+    "review_days": 2.47,
+    "rediscover_days": 26.25,
+    "calendar_days": 28.72,
+    "build_cost": 15408.75,
+    "yearly_cost": 2311.31,
+    "total_cost": 22342.69
    },
    "buy": {
     "via": {

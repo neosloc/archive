@@ -4,21 +4,22 @@
   "url": "https://github.com/vapor/vapor",
   "slug": "vapor-vapor",
   "host": "github.com",
-  "commit": "a49e8c8a157f2b86e61709d1eb2a53d5877b1340",
-  "committed_at": "2026-12-13T17:07:51Z",
-  "evaluated_at": "2026-12-14T20:56:52+00:00",
+  "commit": "7bb6ad2c83fd7e9b2f68306c2255dd0e5e14f7f0",
+  "committed_at": "2026-12-17T13:54:54Z",
+  "evaluated_at": "2026-12-21T11:52:24+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/vapor/vapor",
   "inventory": {
-   "files": 920,
-   "source_files": 235,
-   "source_tokens": 242990,
+   "files": 929,
+   "source_files": 237,
+   "source_tokens": 247127,
    "languages": {
-    "swift": 242382,
-    "shell": 608
+    "swift": 246515,
+    "shell": 608,
+    "c": 4
    },
    "git": true
   },
@@ -281,7 +282,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "640 semver tags, latest 5.0.0-beta.6",
+      "detail": "641 semver tags, latest 5.0.0-beta.7",
       "path": null,
       "weight": 1
      }
@@ -305,7 +306,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "640 semver tags, latest 5.0.0-beta.6"
+          "detail": "641 semver tags, latest 5.0.0-beta.7"
          }
         ],
         "note": ""
@@ -843,9 +844,18 @@
         "level": 3,
         "id": "container",
         "text": "A container image.",
-        "met": false,
-        "evidence": [],
-        "note": "no Dockerfile"
+        "met": true,
+        "evidence": [
+         {
+          "path": ".oss-scanner/Dockerfile",
+          "detail": ""
+         },
+         {
+          "path": ".oss-scanner/Dockerfile.dockerignore",
+          "detail": ""
+         }
+        ],
+        "note": ""
        },
        {
         "level": 4,
@@ -915,9 +925,18 @@
         "level": 4,
         "id": "container-or-binary",
         "text": "Also shipped as a container image or a single binary.",
-        "met": false,
-        "evidence": [],
-        "note": "no container image or binary"
+        "met": true,
+        "evidence": [
+         {
+          "path": ".oss-scanner/Dockerfile",
+          "detail": ""
+         },
+         {
+          "path": ".oss-scanner/Dockerfile.dockerignore",
+          "detail": ""
+         }
+        ],
+        "note": ""
        }
       ]
      },
@@ -1190,19 +1209,19 @@
      }
     ],
     "metrics": {
-     "source_files": 235,
-     "source_tokens": 242990,
-     "test_files": 66,
-     "test_tokens": 231932,
-     "test_ratio": 0.95,
-     "modules": 39,
-     "modules_within_budget": 0.97,
+     "source_files": 237,
+     "source_tokens": 247127,
+     "test_files": 70,
+     "test_tokens": 221970,
+     "test_ratio": 0.9,
+     "modules": 41,
+     "modules_within_budget": 0.98,
      "oversized_files": [
       "Sources/Vapor/HTTP/Headers/HTTPMediaType.swift"
      ],
      "largest_module": {
       "path": "Sources/Vapor/HTTP/Headers",
-      "tokens": 33699
+      "tokens": 33264
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -1213,12 +1232,13 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 242382,
-      "shell": 608
+      "swift": 246515,
+      "shell": 608,
+      "c": 4
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (97% of modules fit 32k tokens; 1 files over 12k)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (98% of modules fit 32k tokens; 1 files over 12k)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -1239,7 +1259,7 @@
          },
          {
           "path": "Tests/VaporMacroIntegrationTests/AuthMiddlewareIntegrationTests.swift",
-          "detail": "66 test files"
+          "detail": "70 test files"
          }
         ],
         "note": ""
@@ -1291,7 +1311,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "97% of modules fit 32k tokens; 1 files over 12k"
+        "note": "98% of modules fit 32k tokens; 1 files over 12k"
        },
        {
         "level": 4,
@@ -1319,17 +1339,17 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 25.7,
+   "retrofit_person_days": 26.0,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 2.0,
     "events": 2.0,
-    "identity": 5.9,
+    "identity": 6.0,
     "ergonomics": 3.0,
     "embeddability": 0.0,
-    "extensibility": 5.9,
+    "extensibility": 6.0,
     "observability": 3.0,
-    "legibility": 3.9
+    "legibility": 4.0
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
@@ -1341,11 +1361,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 16.69,
+   "ksloc": 16.97,
    "classic": {
-    "person_months": 46.11,
-    "schedule_months": 10.7,
-    "cost": 519031
+    "person_months": 46.93,
+    "schedule_months": 10.8,
+    "cost": 528342
    },
    "capture": {
     "tests": 1.0,
@@ -1354,21 +1374,21 @@
     "capture": 1.0
    },
    "agent_factor": 0.1,
-   "reproduce_pm": 4.61,
+   "reproduce_pm": 4.69,
    "history": {
-    "commits": 4751,
-    "fix_commits": 801,
-    "authors": 296,
-    "age_months": 130.8,
-    "months_since_last": 0.0
+    "commits": 4759,
+    "fix_commits": 802,
+    "authors": 297,
+    "age_months": 130.9,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 39.78,
+   "knowledge_pm": 39.84,
    "rediscover_pm": 0.0,
-   "replacement_pm": 4.61,
+   "replacement_pm": 4.69,
    "leverage": 0.93,
    "obsolescence": 0.95,
-   "value_pm": 4.08,
-   "value_cost": 45884,
+   "value_pm": 4.15,
+   "value_cost": 46707,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -1382,26 +1402,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 9.2312,
+   "make_buy_ratio": 9.1179,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 2218.46,
+   "break_even_price_per_year": 2187.94,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1424766,
-     "input": 35619150,
-     "cached_input": 30276277
+     "output": 1407291,
+     "input": 35182275,
+     "cached_input": 29904933
     },
-    "final_tokens": 474922,
-    "model_cost": 55.92,
-    "agent_hours": 15.83,
-    "human_days": 9.5,
-    "review_days": 9.5,
+    "final_tokens": 469097,
+    "model_cost": 55.24,
+    "agent_hours": 15.64,
+    "human_days": 9.38,
+    "review_days": 9.38,
     "rediscover_days": 0.0,
-    "calendar_days": 9.5,
-    "build_cost": 5147.54,
-    "yearly_cost": 772.13,
-    "total_cost": 7463.93
+    "calendar_days": 9.38,
+    "build_cost": 5084.4,
+    "yearly_cost": 762.66,
+    "total_cost": 7372.38
    },
    "buy": {
     "via": {

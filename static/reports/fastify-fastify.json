@@ -4,21 +4,21 @@
   "url": "https://github.com/fastify/fastify",
   "slug": "fastify-fastify",
   "host": "github.com",
-  "commit": "99ebcf0b14aa159a65ba5a47f653d4bca22dad87",
-  "committed_at": "2026-12-14T21:34:06+01:00",
-  "evaluated_at": "2026-12-14T20:54:49+00:00",
+  "commit": "780cf49b660e916baa11987846d081b24f49f24f",
+  "committed_at": "2026-12-20T15:21:53+01:00",
+  "evaluated_at": "2026-12-21T11:51:01+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/fastify/fastify",
   "inventory": {
-   "files": 397,
+   "files": 399,
    "source_files": 54,
-   "source_tokens": 120672,
+   "source_tokens": 122632,
    "languages": {
-    "javascript": 80249,
-    "typescript": 40196,
+    "javascript": 82198,
+    "typescript": 40207,
     "shell": 227
    },
    "git": true
@@ -198,7 +198,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "340 semver tags, latest v5.12.9",
+      "detail": "341 semver tags, latest v5.12.10",
       "path": null,
       "weight": 1
      }
@@ -222,7 +222,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "340 semver tags, latest v5.12.9"
+          "detail": "341 semver tags, latest v5.12.10"
          }
         ],
         "note": ""
@@ -568,6 +568,10 @@
         "text": "Inputs are validated with messages naming the bad argument.",
         "met": true,
         "evidence": [
+         {
+          "path": "lib/error-serializer.js",
+          "detail": "5 matches"
+         },
          {
           "path": "lib/four-oh-four.js",
           "detail": "1 match"
@@ -998,10 +1002,10 @@
     ],
     "metrics": {
      "source_files": 54,
-     "source_tokens": 120672,
-     "test_files": 232,
-     "test_tokens": 476137,
-     "test_ratio": 3.95,
+     "source_tokens": 122632,
+     "test_files": 233,
+     "test_tokens": 482488,
+     "test_ratio": 3.93,
      "modules": 6,
      "modules_within_budget": 0.67,
      "oversized_files": [
@@ -1009,12 +1013,12 @@
      ],
      "largest_module": {
       "path": "lib",
-      "tokens": 68970
+      "tokens": 70909
      },
      "typed_ratio": 0.33,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 121,
+     "import_edges": 122,
      "import_graph": true,
      "max_fan_out": 18,
      "import_cycles": 1,
@@ -1028,8 +1032,8 @@
       "lib/route.js"
      ],
      "languages": {
-      "javascript": 80249,
-      "typescript": 40196,
+      "javascript": 82198,
+      "typescript": 40207,
       "shell": 227
      }
     },
@@ -1055,7 +1059,7 @@
          },
          {
           "path": "test/404s.test.js",
-          "detail": "232 test files"
+          "detail": "233 test files"
          }
         ],
         "note": ""
@@ -1197,18 +1201,18 @@
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 0.69,
+    "size_factor": 0.7,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 10.61,
+   "ksloc": 10.7,
    "classic": {
-    "person_months": 28.66,
-    "schedule_months": 8.9,
-    "cost": 322616
+    "person_months": 28.92,
+    "schedule_months": 9.0,
+    "cost": 325554
    },
    "capture": {
     "tests": 1.0,
@@ -1217,21 +1221,21 @@
     "capture": 0.94
    },
    "agent_factor": 0.13,
-   "reproduce_pm": 3.64,
+   "reproduce_pm": 3.67,
    "history": {
-    "commits": 4546,
-    "fix_commits": 910,
-    "authors": 989,
-    "age_months": 122.5,
+    "commits": 4555,
+    "fix_commits": 911,
+    "authors": 990,
+    "age_months": 122.7,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 40.93,
+   "knowledge_pm": 41.0,
    "rediscover_pm": 2.46,
-   "replacement_pm": 6.1,
+   "replacement_pm": 6.13,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 5.47,
-   "value_cost": 61565,
+   "value_pm": 5.5,
+   "value_cost": 61939,
    "knowledge_at_risk": 0.4,
    "assumptions": {
     "salary": 56286,
@@ -1245,26 +1249,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 60.8803,
+   "make_buy_ratio": 61.0561,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 16609.06,
+   "break_even_price_per_year": 16657.83,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1792599,
-     "input": 44814975,
-     "cached_input": 38092728
+     "output": 1817567,
+     "input": 45439175,
+     "cached_input": 38623298
     },
-    "final_tokens": 597533,
-    "model_cost": 70.36,
-    "agent_hours": 19.92,
-    "human_days": 65.04,
-    "review_days": 13.38,
+    "final_tokens": 605855,
+    "model_cost": 71.34,
+    "agent_hours": 20.2,
+    "human_days": 65.23,
+    "review_days": 13.57,
     "rediscover_days": 51.66,
-    "calendar_days": 65.04,
-    "build_cost": 34937.44,
-    "yearly_cost": 5240.62,
-    "total_cost": 50659.28
+    "calendar_days": 65.23,
+    "build_cost": 35038.35,
+    "yearly_cost": 5255.75,
+    "total_cost": 50805.61
    },
    "buy": {
     "via": {

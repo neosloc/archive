@@ -4,9 +4,9 @@
   "url": "https://github.com/alacritty/alacritty",
   "slug": "alacritty-alacritty",
   "host": "github.com",
-  "commit": "3eb15387addf2861e07fbc02c3aa628725199333",
-  "committed_at": "2026-12-10T20:02:46+01:00",
-  "evaluated_at": "2026-12-14T20:56:49+00:00",
+  "commit": "407c3980a89f5e938d0bc3facfa2222fe0af2a79",
+  "committed_at": "2026-12-20T23:00:22+01:00",
+  "evaluated_at": "2026-12-21T11:52:24+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 334,
    "source_files": 91,
-   "source_tokens": 286618,
+   "source_tokens": 287102,
    "languages": {
-    "rust": 284492,
+    "rust": 284976,
     "shell": 2126
    },
    "git": true
@@ -1006,7 +1006,7 @@
     ],
     "metrics": {
      "source_files": 91,
-     "source_tokens": 286618,
+     "source_tokens": 287102,
      "test_files": 2,
      "test_tokens": 2498,
      "test_ratio": 0.01,
@@ -1021,7 +1021,7 @@
      ],
      "largest_module": {
       "path": "alacritty_terminal/src/term",
-      "tokens": 42505
+      "tokens": 42985
      },
      "typed_ratio": 0.99,
      "python_functions": 0,
@@ -1032,7 +1032,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 284492,
+      "rust": 284976,
       "shell": 2126
      }
     },
@@ -1135,11 +1135,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 23.45,
+   "ksloc": 23.48,
    "classic": {
-    "person_months": 65.91,
+    "person_months": 66.0,
     "schedule_months": 12.3,
-    "cost": 741908
+    "cost": 742971
    },
    "capture": {
     "tests": 0.02,
@@ -1148,21 +1148,21 @@
     "capture": 0.37
    },
    "agent_factor": 0.38,
-   "reproduce_pm": 25.27,
+   "reproduce_pm": 25.31,
    "history": {
-    "commits": 2464,
-    "fix_commits": 774,
+    "commits": 2466,
+    "fix_commits": 776,
     "authors": 504,
-    "age_months": 129.6,
-    "months_since_last": 0.1
+    "age_months": 129.9,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 27.8,
-   "rediscover_pm": 17.51,
-   "replacement_pm": 42.79,
+   "knowledge_pm": 27.85,
+   "rediscover_pm": 17.55,
+   "replacement_pm": 42.86,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 38.74,
-   "value_cost": 436146,
+   "value_pm": 38.81,
+   "value_cost": 436837,
    "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,
@@ -1176,26 +1176,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 696.6214,
+   "make_buy_ratio": 698.1937,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 99723.71,
+   "break_even_price_per_year": 99949.11,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1171981,
-     "input": 29299525,
-     "cached_input": 24904596
+     "output": 1173960,
+     "input": 29349000,
+     "cached_input": 24946650
     },
-    "final_tokens": 390660,
-    "model_cost": 46.0,
-    "agent_hours": 13.02,
-    "human_days": 385.37,
-    "review_days": 17.66,
-    "rediscover_days": 367.71,
-    "calendar_days": 385.37,
-    "build_cost": 206621.52,
-    "yearly_cost": 30993.23,
-    "total_cost": 299601.2
+    "final_tokens": 391320,
+    "model_cost": 46.08,
+    "agent_hours": 13.04,
+    "human_days": 386.24,
+    "review_days": 17.69,
+    "rediscover_days": 368.55,
+    "calendar_days": 386.24,
+    "build_cost": 207087.86,
+    "yearly_cost": 31063.18,
+    "total_cost": 300277.4
    },
    "buy": {
     "via": {

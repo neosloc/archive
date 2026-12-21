@@ -1,7 +1,7 @@
 {
  "title": "chalk/chalk",
  "slug": "chalk-chalk",
- "date": "2026-10-26T10:09:13+00:00",
+ "date": "2026-12-21T11:51:09+00:00",
  "repo_url": "https://github.com/chalk/chalk",
  "index": 1.14,
  "assessed": 7,

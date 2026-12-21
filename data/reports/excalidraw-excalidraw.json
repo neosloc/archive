@@ -4,20 +4,20 @@
   "url": "https://github.com/excalidraw/excalidraw",
   "slug": "excalidraw-excalidraw",
   "host": "github.com",
-  "commit": "3eeb6026bc7f25884491fbadc1941aaffe0ed104",
-  "committed_at": "2026-12-13T19:59:51+01:00",
-  "evaluated_at": "2026-12-14T20:56:02+00:00",
+  "commit": "9743fa54f920249a594305c9306e8204b6dbeaf7",
+  "committed_at": "2026-12-18T15:38:34+01:00",
+  "evaluated_at": "2026-12-21T11:51:48+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/excalidraw/excalidraw",
   "inventory": {
-   "files": 1468,
-   "source_files": 631,
-   "source_tokens": 1331589,
+   "files": 1479,
+   "source_files": 636,
+   "source_tokens": 1347808,
    "languages": {
-    "typescript": 1291109,
+    "typescript": 1307328,
     "javascript": 40480
    },
    "git": true
@@ -738,6 +738,10 @@
           "detail": "4 matches"
          },
          {
+          "path": "packages/excalidraw/data/image.ts",
+          "detail": "4 matches"
+         },
+         {
           "path": "packages/excalidraw/fonts/Fonts.ts",
           "detail": "4 matches"
          },
@@ -759,10 +763,6 @@
          },
          {
           "path": "packages/excalidraw/collabMessageFormat.ts",
-          "detail": "3 matches"
-         },
-         {
-          "path": "packages/excalidraw/data/image.ts",
           "detail": "3 matches"
          },
          {
@@ -854,11 +854,11 @@
           "detail": "1 match"
          },
          {
-          "path": "packages/excalidraw/components/ImageExportDialog.tsx",
+          "path": "packages/excalidraw/components/Minimap/minimap-controller.chunk.ts",
           "detail": "1 match"
          },
          {
-          "path": "packages/excalidraw/components/Minimap/minimap-controller.chunk.ts",
+          "path": "packages/excalidraw/data/filesystem.ts",
           "detail": "1 match"
          },
          {
@@ -1379,11 +1379,11 @@
      }
     ],
     "metrics": {
-     "source_files": 631,
-     "source_tokens": 1331589,
-     "test_files": 197,
-     "test_tokens": 735865,
-     "test_ratio": 0.55,
+     "source_files": 636,
+     "source_tokens": 1347808,
+     "test_files": 200,
+     "test_tokens": 754660,
+     "test_ratio": 0.56,
      "modules": 88,
      "modules_within_budget": 0.92,
      "oversized_files": [
@@ -1401,17 +1401,17 @@
       "packages/history/src/delta.ts",
       "packages/element/src/bounds.ts",
       "packages/excalidraw/components/App.selectionTool.ts",
-      "packages/excalidraw/wysiwyg/textWysiwyg.tsx",
-      "packages/excalidraw/scene/export.ts"
+      "packages/excalidraw/scene/export.ts",
+      "packages/excalidraw/wysiwyg/textWysiwyg.tsx"
      ],
      "largest_module": {
       "path": "packages/excalidraw/components",
-      "tokens": 309770
+      "tokens": 317557
      },
      "typed_ratio": 0.97,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 2388,
+     "import_edges": 2417,
      "import_graph": true,
      "max_fan_out": 210,
      "import_cycles": 6,
@@ -1475,6 +1475,7 @@
       "packages/excalidraw/components/ElementCanvasButtons.tsx",
       "packages/excalidraw/components/ElementLinkDialog.tsx",
       "packages/excalidraw/components/ErrorDialog.tsx",
+      "packages/excalidraw/components/ExportPrompt.tsx",
       "packages/excalidraw/components/EyeDropper.tsx",
       "packages/excalidraw/components/FileDropOverlay.tsx",
       "packages/excalidraw/components/FontPicker/FontPicker.tsx",
@@ -1509,6 +1510,7 @@
       "packages/excalidraw/components/OverwriteConfirm/OverwriteConfirm.tsx",
       "packages/excalidraw/components/OverwriteConfirm/OverwriteConfirmActions.tsx",
       "packages/excalidraw/components/PasteChartDialog.tsx",
+      "packages/excalidraw/components/PngExportButton.tsx",
       "packages/excalidraw/components/ProjectName.tsx",
       "packages/excalidraw/components/PropertiesPopover.tsx",
       "packages/excalidraw/components/PublishLibrary.tsx",
@@ -1620,6 +1622,7 @@
       "packages/excalidraw/scene/export.ts",
       "packages/excalidraw/scene/normalize.ts",
       "packages/excalidraw/scene/scrollbars.ts",
+      "packages/excalidraw/scene/tiledPng.ts",
       "packages/excalidraw/scene/types.ts",
       "packages/excalidraw/snapping.ts",
       "packages/excalidraw/types.ts",
@@ -1627,7 +1630,7 @@
       "packages/excalidraw/wysiwyg/textWysiwyg.tsx"
      ],
      "languages": {
-      "typescript": 1291109,
+      "typescript": 1307328,
       "javascript": 40480
      }
     },
@@ -1653,7 +1656,7 @@
          },
          {
           "path": "excalidraw-app/tests/LanguageList.test.tsx",
-          "detail": "197 test files"
+          "detail": "200 test files"
          }
         ],
         "note": ""
@@ -1748,33 +1751,33 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 49.5,
+   "retrofit_person_days": 49.8,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 2.3,
     "events": 4.6,
-    "identity": 9.2,
+    "identity": 9.3,
     "ergonomics": 10.4,
     "embeddability": 0.0,
-    "extensibility": 9.2,
+    "extensibility": 9.3,
     "observability": 4.6,
-    "legibility": 9.2
+    "legibility": 9.3
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 2.31,
+    "size_factor": 2.32,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 140.38,
+   "ksloc": 142.13,
    "classic": {
-    "person_months": 431.39,
-    "schedule_months": 25.1,
-    "cost": 4856192
+    "person_months": 437.04,
+    "schedule_months": 25.2,
+    "cost": 4919852
    },
    "capture": {
     "tests": 1.0,
@@ -1783,21 +1786,21 @@
     "capture": 0.78
    },
    "agent_factor": 0.2,
-   "reproduce_pm": 85.85,
+   "reproduce_pm": 86.97,
    "history": {
-    "commits": 4168,
-    "fix_commits": 1323,
+    "commits": 4178,
+    "fix_commits": 1328,
     "authors": 402,
-    "age_months": 83.4,
-    "months_since_last": 0.0
+    "age_months": 83.5,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 47.3,
-   "rediscover_pm": 10.41,
-   "replacement_pm": 96.25,
+   "knowledge_pm": 47.45,
+   "rediscover_pm": 10.44,
+   "replacement_pm": 97.41,
    "leverage": 0.97,
    "obsolescence": 0.95,
-   "value_pm": 88.9,
-   "value_cost": 1000755,
+   "value_pm": 89.97,
+   "value_cost": 1012799,
    "knowledge_at_risk": 0.11,
    "assumptions": {
     "salary": 56286,
@@ -1811,26 +1814,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 518.581,
+   "make_buy_ratio": 521.6548,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 72264.79,
+   "break_even_price_per_year": 72693.96,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 6290246,
-     "input": 157256150,
-     "cached_input": 133667727
+     "output": 6396359,
+     "input": 159908975,
+     "cached_input": 135922628
     },
-    "final_tokens": 2096748,
-    "model_cost": 246.89,
-    "agent_hours": 69.89,
-    "human_days": 279.0,
-    "review_days": 60.39,
-    "rediscover_days": 218.61,
-    "calendar_days": 279.0,
-    "build_cost": 149802.23,
-    "yearly_cost": 22470.33,
-    "total_cost": 217213.24
+    "final_tokens": 2132119,
+    "model_cost": 251.06,
+    "agent_hours": 71.07,
+    "human_days": 280.65,
+    "review_days": 61.41,
+    "rediscover_days": 219.24,
+    "calendar_days": 280.65,
+    "build_cost": 150690.17,
+    "yearly_cost": 22603.53,
+    "total_cost": 218500.74
    },
    "buy": {
     "via": {

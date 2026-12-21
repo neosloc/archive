@@ -1,20 +1,20 @@
 {
  "title": "jqlang/jq",
  "slug": "jqlang-jq",
- "date": "2026-12-14T20:57:05+00:00",
+ "date": "2026-12-21T11:52:34+00:00",
  "repo_url": "https://github.com/jqlang/jq",
  "index": 0.67,
  "assessed": 3,
  "surfaces": [],
  "verdict": "buy",
- "make_buy_ratio": 106.4295,
+ "make_buy_ratio": 106.9075,
  "languages": [
   "c",
   "shell",
   "python"
  ],
- "cocomo_cost": 588899,
- "cocomo_pm": 52.31,
- "value_cost": 340003,
- "value_pm": 30.2
+ "cocomo_cost": 589063,
+ "cocomo_pm": 52.33,
+ "value_cost": 340839,
+ "value_pm": 30.28
 }

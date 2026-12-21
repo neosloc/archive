@@ -4,23 +4,23 @@
   "url": "https://github.com/cli/cli",
   "slug": "cli-cli",
   "host": "github.com",
-  "commit": "46f1565c7f32772bc99abba1602d2919135b154e",
-  "committed_at": "2026-12-14T13:18:48-05:00",
-  "evaluated_at": "2026-12-14T20:56:20+00:00",
+  "commit": "c74e78b8edd6d50cc41e4db2be4865513e43ee9b",
+  "committed_at": "2026-12-18T16:53:40Z",
+  "evaluated_at": "2026-12-21T11:52:03+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/cli/cli",
   "inventory": {
-   "files": 1717,
-   "source_files": 695,
-   "source_tokens": 1104176,
+   "files": 1719,
+   "source_files": 696,
+   "source_tokens": 1121197,
    "languages": {
-    "go": 997613,
+    "go": 1014643,
     "javascript": 42801,
     "typescript": 36537,
-    "shell": 27225
+    "shell": 27216
    },
    "git": true
   },
@@ -34,7 +34,7 @@
     "service": [
      {
       "path": "api/client.go",
-      "detail": "go-http: 37 route declarations"
+      "detail": "go-http: 38 route declarations"
      },
      {
       "path": ".github/extensions/terminal-mockup/extension.mjs",
@@ -97,7 +97,7 @@
     "evidence": [
      {
       "signal": "L1 routes",
-      "detail": "go-http: 37 route declarations",
+      "detail": "go-http: 38 route declarations",
       "path": "api/client.go",
       "weight": 1
      },
@@ -121,9 +121,9 @@
      }
     ],
     "metrics": {
-     "route_declarations": 37,
+     "route_declarations": 38,
      "routes_by_framework": {
-      "go-http": 37
+      "go-http": 38
      },
      "spec_files": 3,
      "spec_operations": 0,
@@ -148,7 +148,7 @@
         "evidence": [
          {
           "path": "api/client.go",
-          "detail": "go-http: 37 route declarations"
+          "detail": "go-http: 38 route declarations"
          },
          {
           "path": "internal/codespaces/connection/tunnels_api_server_mock.go",
@@ -404,7 +404,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "215 semver tags, latest v2.107.0",
+      "detail": "216 semver tags, latest v2.108.0",
       "path": null,
       "weight": 1
      }
@@ -428,7 +428,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "215 semver tags, latest v2.107.0"
+          "detail": "216 semver tags, latest v2.108.0"
          }
         ],
         "note": ""
@@ -765,6 +765,10 @@
           "detail": "2 matches"
          },
          {
+          "path": "pkg/cmd/skills/install/install.go",
+          "detail": "2 matches"
+         },
+         {
           "path": "internal/authflow/flow.go",
           "detail": "1 match"
          },
@@ -778,10 +782,6 @@
          },
          {
           "path": "pkg/cmd/auth/shared/oauth_scopes.go",
-          "detail": "1 match"
-         },
-         {
-          "path": "pkg/cmd/skills/install/install.go",
           "detail": "1 match"
          }
         ],
@@ -2504,16 +2504,17 @@
      }
     ],
     "metrics": {
-     "source_files": 695,
-     "source_tokens": 1104176,
-     "test_files": 494,
-     "test_tokens": 1573639,
-     "test_ratio": 1.43,
+     "source_files": 696,
+     "source_tokens": 1121197,
+     "test_files": 495,
+     "test_tokens": 1594382,
+     "test_ratio": 1.42,
      "modules": 346,
      "modules_within_budget": 0.99,
      "oversized_files": [
       ".github/scripts/issue-triage-report.test.cjs",
       "pkg/cmd/project/shared/queries/queries.go",
+      "internal/config/refreshable.go",
       "pkg/cmd/pr/create/create.go"
      ],
      "largest_module": {
@@ -2529,14 +2530,14 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 997613,
+      "go": 1014643,
       "javascript": 42801,
       "typescript": 36537,
-      "shell": 27225
+      "shell": 27216
      }
     },
     "gaps": [
-     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (99% of modules fit 32k tokens; 3 files over 12k)"
+     "L3 At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed. (99% of modules fit 32k tokens; 4 files over 12k)"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
@@ -2557,7 +2558,7 @@
          },
          {
           "path": ".github/codeql/tests/unsanitized-response-to-terminal/hits_base64_after_json.go",
-          "detail": "494 test files"
+          "detail": "495 test files"
          }
         ],
         "note": ""
@@ -2641,7 +2642,7 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "99% of modules fit 32k tokens; 3 files over 12k"
+        "note": "99% of modules fit 32k tokens; 4 files over 12k"
        },
        {
         "level": 4,
@@ -2669,7 +2670,7 @@
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 31.5,
+   "retrofit_person_days": 31.7,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 4.2,
@@ -2677,48 +2678,48 @@
     "identity": 0.0,
     "ergonomics": 0.0,
     "embeddability": 0.0,
-    "extensibility": 12.6,
+    "extensibility": 12.7,
     "observability": 2.1,
-    "legibility": 8.4
+    "legibility": 8.5
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 2.1,
+    "size_factor": 2.12,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 115.05,
+   "ksloc": 116.78,
    "classic": {
-    "person_months": 350.07,
-    "schedule_months": 23.2,
-    "cost": 3940837
+    "person_months": 355.6,
+    "schedule_months": 23.3,
+    "cost": 4003079
    },
    "capture": {
     "tests": 1.0,
     "contract": 1.0,
-    "docs": 0.89,
+    "docs": 0.88,
     "capture": 0.97
    },
    "agent_factor": 0.11,
-   "reproduce_pm": 39.73,
+   "reproduce_pm": 40.36,
    "history": {
-    "commits": 9380,
-    "fix_commits": 1327,
+    "commits": 9406,
+    "fix_commits": 1331,
     "authors": 727,
-    "age_months": 86.3,
-    "months_since_last": 0.0
+    "age_months": 86.5,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 73.44,
-   "rediscover_pm": 2.2,
-   "replacement_pm": 41.94,
+   "knowledge_pm": 73.65,
+   "rediscover_pm": 2.21,
+   "replacement_pm": 42.57,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 42.05,
-   "value_cost": 473398,
+   "value_pm": 42.69,
+   "value_cost": 480553,
    "knowledge_at_risk": 0.05,
    "assumptions": {
     "salary": 56286,
@@ -2732,26 +2733,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 99.7571,
+   "make_buy_ratio": 100.739,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26580.02,
+   "break_even_price_per_year": 26844.29,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 8043382,
-     "input": 201084550,
-     "cached_input": 170921867
+     "output": 8156827,
+     "input": 203920675,
+     "cached_input": 173332573
     },
-    "final_tokens": 2681127,
-    "model_cost": 315.7,
-    "agent_hours": 89.37,
-    "human_days": 103.04,
-    "review_days": 56.84,
-    "rediscover_days": 46.2,
-    "calendar_days": 103.04,
-    "build_cost": 55550.0,
-    "yearly_cost": 8332.5,
-    "total_cost": 80547.5
+    "final_tokens": 2718942,
+    "model_cost": 320.16,
+    "agent_hours": 90.63,
+    "human_days": 104.05,
+    "review_days": 57.64,
+    "rediscover_days": 46.41,
+    "calendar_days": 104.05,
+    "build_cost": 56096.76,
+    "yearly_cost": 8414.51,
+    "total_cost": 81340.3
    },
    "buy": {
     "via": {

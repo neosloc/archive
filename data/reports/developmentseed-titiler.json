@@ -4,9 +4,9 @@
   "url": "https://github.com/developmentseed/titiler",
   "slug": "developmentseed-titiler",
   "host": "github.com",
-  "commit": "6fc44952e7024f8427d557d50544f5fae5cfccbe",
-  "committed_at": "2026-12-14T14:39:24+01:00",
-  "evaluated_at": "2026-12-14T20:54:41+00:00",
+  "commit": "381a120b74cb07c7495b4ae2c53b11d1f67e0619",
+  "committed_at": "2026-12-21T06:19:39-05:00",
+  "evaluated_at": "2026-12-21T11:50:55+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 529,
    "source_files": 52,
-   "source_tokens": 103190,
+   "source_tokens": 103456,
    "languages": {
-    "python": 103190
+    "python": 103456
    },
    "git": true
   },
@@ -897,9 +897,9 @@
     ],
     "metrics": {
      "source_files": 52,
-     "source_tokens": 103190,
+     "source_tokens": 103456,
      "test_files": 45,
-     "test_tokens": 74622,
+     "test_tokens": 74901,
      "test_ratio": 0.72,
      "modules": 14,
      "modules_within_budget": 0.93,
@@ -909,7 +909,7 @@
      ],
      "largest_module": {
       "path": "src/titiler/core/titiler/core",
-      "tokens": 38545
+      "tokens": 38802
      },
      "typed_ratio": 0.69,
      "python_functions": 247,
@@ -924,7 +924,7 @@
       "src/titiler/core/titiler/core/telemetry.py"
      ],
      "languages": {
-      "python": 103190
+      "python": 103456
      }
     },
     "gaps": [
@@ -1065,11 +1065,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 9.52,
+   "ksloc": 9.54,
    "classic": {
-    "person_months": 25.56,
+    "person_months": 25.62,
     "schedule_months": 8.6,
-    "cost": 287752
+    "cost": 288451
    },
    "capture": {
     "tests": 1.0,
@@ -1080,19 +1080,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 3.25,
    "history": {
-    "commits": 1106,
+    "commits": 1108,
     "fix_commits": 162,
-    "authors": 103,
-    "age_months": 84.3,
+    "authors": 104,
+    "age_months": 84.5,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 8.77,
+   "knowledge_pm": 8.78,
    "rediscover_pm": 0.53,
-   "replacement_pm": 3.77,
+   "replacement_pm": 3.78,
    "leverage": 0.95,
    "obsolescence": 0.95,
-   "value_pm": 3.4,
-   "value_cost": 38327,
+   "value_pm": 3.41,
+   "value_cost": 38414,
    "knowledge_at_risk": 0.14,
    "assumptions": {
     "salary": 56286,
@@ -1106,26 +1106,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 351.0812,
+   "make_buy_ratio": 351.3674,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 3918.18,
+   "break_even_price_per_year": 3921.38,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 535293,
-     "input": 13382325,
-     "cached_input": 11374976
+     "output": 536933,
+     "input": 13423325,
+     "cached_input": 11409826
     },
-    "final_tokens": 178431,
-    "model_cost": 21.01,
-    "agent_hours": 5.95,
-    "human_days": 15.13,
-    "review_days": 4.0,
+    "final_tokens": 178977,
+    "model_cost": 21.07,
+    "agent_hours": 5.97,
+    "human_days": 15.14,
+    "review_days": 4.01,
     "rediscover_days": 11.13,
-    "calendar_days": 15.13,
-    "build_cost": 8129.73,
-    "yearly_cost": 1219.46,
-    "total_cost": 11788.1
+    "calendar_days": 15.14,
+    "build_cost": 8136.35,
+    "yearly_cost": 1220.45,
+    "total_cost": 11797.71
    },
    "buy": {
     "via": {
