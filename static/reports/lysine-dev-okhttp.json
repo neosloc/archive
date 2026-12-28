@@ -4,9 +4,9 @@
   "url": "https://github.com/lysine-dev/okhttp",
   "slug": "lysine-dev-okhttp",
   "host": "github.com",
-  "commit": "bd178c3dd74b97dafe28c276295403fa475e0e78",
-  "committed_at": "2026-12-20T16:39:56Z",
-  "evaluated_at": "2026-12-21T11:52:36+00:00",
+  "commit": "f07c3a9000bb1bbdad767111f3b40be142a42c7f",
+  "committed_at": "2026-12-28T20:27:34+13:00",
+  "evaluated_at": "2026-12-28T13:11:22+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 843,
    "source_files": 358,
-   "source_tokens": 479580,
+   "source_tokens": 479422,
    "languages": {
-    "kotlin": 477360,
+    "kotlin": 477202,
     "java": 1460,
     "shell": 760
    },
@@ -242,9 +242,9 @@
     ],
     "metrics": {
      "source_files": 358,
-     "source_tokens": 479580,
+     "source_tokens": 479422,
      "test_files": 216,
-     "test_tokens": 634096,
+     "test_tokens": 634928,
      "test_ratio": 1.32,
      "modules": 92,
      "modules_within_budget": 0.97,
@@ -254,7 +254,7 @@
      ],
      "largest_module": {
       "path": "okhttp/src/commonJvmAndroid/kotlin/okhttp3",
-      "tokens": 120042
+      "tokens": 119825
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -265,7 +265,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "kotlin": 477360,
+      "kotlin": 477202,
       "java": 1460,
       "shell": 760
      }
@@ -366,18 +366,18 @@
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.39,
+    "size_factor": 1.38,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 38.16,
+   "ksloc": 38.15,
    "classic": {
-    "person_months": 109.88,
+    "person_months": 109.84,
     "schedule_months": 14.9,
-    "cost": 1236990
+    "cost": 1236446
    },
    "capture": {
     "tests": 1.0,
@@ -386,21 +386,21 @@
     "capture": 0.75
    },
    "agent_factor": 0.21,
-   "reproduce_pm": 23.35,
+   "reproduce_pm": 23.34,
    "history": {
-    "commits": 4696,
+    "commits": 4707,
     "fix_commits": 516,
-    "authors": 381,
-    "age_months": 186.9,
+    "authors": 382,
+    "age_months": 187.1,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 33.8,
-   "rediscover_pm": 8.45,
+   "knowledge_pm": 33.86,
+   "rediscover_pm": 8.46,
    "replacement_pm": 31.8,
    "leverage": 0.83,
    "obsolescence": 0.95,
    "value_pm": 25.18,
-   "value_cost": 283404,
+   "value_cost": 283435,
    "knowledge_at_risk": 0.27,
    "assumptions": {
     "salary": 56286,
@@ -414,26 +414,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 42.7362,
+   "make_buy_ratio": 42.7895,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 53506.95,
+   "break_even_price_per_year": 53566.81,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3376996,
-     "input": 84424900,
-     "cached_input": 71761165
+     "output": 3379006,
+     "input": 84475150,
+     "cached_input": 71803877
     },
-    "final_tokens": 1125665,
-    "model_cost": 132.55,
-    "agent_hours": 37.52,
-    "human_days": 211.22,
-    "review_days": 33.77,
-    "rediscover_days": 177.45,
-    "calendar_days": 211.22,
-    "build_cost": 113356.51,
-    "yearly_cost": 17003.48,
-    "total_cost": 164366.93
+    "final_tokens": 1126335,
+    "model_cost": 132.63,
+    "agent_hours": 37.54,
+    "human_days": 211.45,
+    "review_days": 33.79,
+    "rediscover_days": 177.66,
+    "calendar_days": 211.45,
+    "build_cost": 113479.93,
+    "yearly_cost": 17021.99,
+    "total_cost": 164545.9
    },
    "buy": {
     "via": {
@@ -442,21 +442,21 @@
     },
     "adoption_minutes": {
      "install": 60,
-     "first_use": 3324.08,
-     "total": 3384.08
+     "first_use": 3323.53,
+     "total": 3383.53
     },
     "tokens": {
-     "output": 423010,
-     "input": 10575250,
-     "cached_input": 8988962
+     "output": 422941,
+     "input": 10573525,
+     "cached_input": 8987496
     },
     "model_cost": 16.6,
     "upgrade_minutes_per_year": 15,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 3795.83,
+    "fixed_cost": 3795.22,
     "yearly_cost": 16.75,
-    "total_cost": 3846.09
+    "total_cost": 3845.47
    },
    "assumptions": {
     "day_rate": 536.05,

@@ -1,7 +1,7 @@
 {
  "title": "excalidraw/excalidraw",
  "slug": "excalidraw-excalidraw",
- "date": "2026-12-21T11:51:48+00:00",
+ "date": "2026-12-28T13:10:35+00:00",
  "repo_url": "https://github.com/excalidraw/excalidraw",
  "index": 1.78,
  "assessed": 9,
@@ -10,13 +10,13 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 521.6548,
+ "make_buy_ratio": 543.071,
  "languages": [
   "typescript",
   "javascript"
  ],
- "cocomo_cost": 4919852,
- "cocomo_pm": 437.04,
- "value_cost": 1012799,
- "value_pm": 89.97
+ "cocomo_cost": 4927521,
+ "cocomo_pm": 437.72,
+ "value_cost": 1039754,
+ "value_pm": 92.36
 }

@@ -4,9 +4,9 @@
   "url": "https://github.com/honojs/hono",
   "slug": "honojs-hono",
   "host": "github.com",
-  "commit": "f740898a125172f74040fcbd6d75f3f5d1ea624e",
-  "committed_at": "2026-12-21T15:54:45+09:00",
-  "evaluated_at": "2026-12-21T11:51:09+00:00",
+  "commit": "e5918fd32b515eae9fdc6660b2213e301ff51aaf",
+  "committed_at": "2026-12-26T13:09:30+09:00",
+  "evaluated_at": "2026-12-28T13:09:22+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 540,
    "source_files": 216,
-   "source_tokens": 216995,
+   "source_tokens": 218026,
    "languages": {
-    "typescript": 216995
+    "typescript": 218026
    },
    "git": true
   },
@@ -319,7 +319,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "475 semver tags, latest v5.0.4",
+      "detail": "478 semver tags, latest v5.0.6",
       "path": null,
       "weight": 1
      }
@@ -343,7 +343,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "475 semver tags, latest v5.0.4"
+          "detail": "478 semver tags, latest v5.0.6"
          }
         ],
         "note": ""
@@ -773,6 +773,10 @@
          {
           "path": "src/request.ts",
           "detail": "2 matches"
+         },
+         {
+          "path": "src/helper/ssg/ssg.ts",
+          "detail": "1 match"
          }
         ],
         "note": ""
@@ -887,6 +891,10 @@
           "detail": "2 matches"
          },
          {
+          "path": "src/helper/ssg/ssg.ts",
+          "detail": "2 matches"
+         },
+         {
           "path": "src/jsx/signal/index.ts",
           "detail": "2 matches"
          },
@@ -928,10 +936,6 @@
          },
          {
           "path": "src/context.ts",
-          "detail": "1 match"
-         },
-         {
-          "path": "src/helper/ssg/ssg.ts",
           "detail": "1 match"
          },
          {
@@ -1416,10 +1420,10 @@
     ],
     "metrics": {
      "source_files": 216,
-     "source_tokens": 216995,
+     "source_tokens": 218026,
      "test_files": 154,
-     "test_tokens": 541972,
-     "test_ratio": 2.5,
+     "test_tokens": 548810,
+     "test_ratio": 2.52,
      "modules": 86,
      "modules_within_budget": 0.99,
      "oversized_files": [
@@ -1427,12 +1431,12 @@
      ],
      "largest_module": {
       "path": "src",
-      "tokens": 37892
+      "tokens": 37921
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
      "python_annotated": 0,
-     "import_edges": 425,
+     "import_edges": 428,
      "import_graph": true,
      "max_fan_out": 10,
      "import_cycles": 5,
@@ -1446,7 +1450,7 @@
       "src/jsx/types.ts"
      ],
      "languages": {
-      "typescript": 216995
+      "typescript": 218026
      }
     },
     "gaps": [
@@ -1568,11 +1572,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 21.43,
+   "ksloc": 21.52,
    "classic": {
-    "person_months": 59.94,
-    "schedule_months": 11.8,
-    "cost": 674796
+    "person_months": 60.2,
+    "schedule_months": 11.9,
+    "cost": 677739
    },
    "capture": {
     "tests": 1.0,
@@ -1581,21 +1585,21 @@
     "capture": 0.74
    },
    "agent_factor": 0.22,
-   "reproduce_pm": 13.01,
+   "reproduce_pm": 13.06,
    "history": {
-    "commits": 2977,
-    "fix_commits": 999,
+    "commits": 3007,
+    "fix_commits": 1017,
     "authors": 401,
-    "age_months": 60.2,
-    "months_since_last": 0.0
+    "age_months": 60.4,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 34.87,
-   "rediscover_pm": 9.06,
-   "replacement_pm": 22.07,
+   "knowledge_pm": 35.38,
+   "rediscover_pm": 9.2,
+   "replacement_pm": 22.26,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 19.8,
-   "value_cost": 222938,
+   "value_pm": 19.97,
+   "value_cost": 224851,
    "knowledge_at_risk": 0.41,
    "assumptions": {
     "salary": 56286,
@@ -1609,26 +1613,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 199.589,
+   "make_buy_ratio": 202.5611,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 55082.86,
+   "break_even_price_per_year": 55907.22,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 2293826,
-     "input": 57345650,
-     "cached_input": 48743802
+     "output": 2317514,
+     "input": 57937850,
+     "cached_input": 49247172
     },
-    "final_tokens": 764608,
-    "model_cost": 90.03,
-    "agent_hours": 25.49,
-    "human_days": 213.5,
-    "review_days": 23.24,
-    "rediscover_days": 190.26,
-    "calendar_days": 213.5,
-    "build_cost": 114538.4,
-    "yearly_cost": 17180.76,
-    "total_cost": 166080.68
+    "final_tokens": 772504,
+    "model_cost": 90.96,
+    "agent_hours": 25.75,
+    "human_days": 216.68,
+    "review_days": 23.48,
+    "rediscover_days": 193.2,
+    "calendar_days": 216.68,
+    "build_cost": 116243.98,
+    "yearly_cost": 17436.6,
+    "total_cost": 168553.77
    },
    "buy": {
     "via": {

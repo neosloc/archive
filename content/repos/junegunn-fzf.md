@@ -1,7 +1,7 @@
 {
  "title": "junegunn/fzf",
  "slug": "junegunn-fzf",
- "date": "2026-12-21T11:51:54+00:00",
+ "date": "2026-12-28T13:10:33+00:00",
  "repo_url": "https://github.com/junegunn/fzf",
  "index": 2.12,
  "assessed": 8,
@@ -10,13 +10,13 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 93.5382,
+ "make_buy_ratio": 97.3747,
  "languages": [
   "go",
   "shell"
  ],
- "cocomo_cost": 748320,
- "cocomo_pm": 66.47,
- "value_cost": 113543,
- "value_pm": 10.09
+ "cocomo_cost": 776423,
+ "cocomo_pm": 68.97,
+ "value_cost": 117453,
+ "value_pm": 10.43
 }

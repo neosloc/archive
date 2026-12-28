@@ -4,20 +4,20 @@
   "url": "https://github.com/exelban/stats",
   "slug": "exelban-stats",
   "host": "github.com",
-  "commit": "f89eceb0295fadd7c3f55aaf0e77c4a63171d6d1",
-  "committed_at": "2026-12-20T12:00:33+01:00",
-  "evaluated_at": "2026-12-21T11:52:34+00:00",
+  "commit": "15584a028df8278ac7941f8afa215fb946d40d9a",
+  "committed_at": "2026-12-27T12:09:34+01:00",
+  "evaluated_at": "2026-12-28T13:11:24+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/exelban/stats",
   "inventory": {
-   "files": 306,
-   "source_files": 148,
-   "source_tokens": 518837,
+   "files": 308,
+   "source_files": 149,
+   "source_tokens": 525482,
    "languages": {
-    "swift": 477868,
+    "swift": 484513,
     "c": 20326,
     "python": 15314,
     "shell": 5329
@@ -146,7 +146,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "370 semver tags, latest v3.1.5",
+      "detail": "371 semver tags, latest v3.1.6",
       "path": null,
       "weight": 1
      }
@@ -170,7 +170,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "370 semver tags, latest v3.1.5"
+          "detail": "371 semver tags, latest v3.1.6"
          }
         ],
         "note": ""
@@ -601,10 +601,10 @@
      }
     ],
     "metrics": {
-     "source_files": 148,
-     "source_tokens": 518837,
+     "source_files": 149,
+     "source_tokens": 525482,
      "test_files": 5,
-     "test_tokens": 15666,
+     "test_tokens": 16014,
      "test_ratio": 0.03,
      "modules": 24,
      "modules_within_budget": 0.71,
@@ -629,7 +629,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "swift": 477868,
+      "swift": 484513,
       "c": 20326,
       "python": 15314,
       "shell": 5329
@@ -700,32 +700,32 @@
     "events",
     "portability"
    ],
-   "retrofit_person_days": 72.5,
+   "retrofit_person_days": 73.0,
    "retrofit_by_dimension": {
-    "interface": 13.8,
+    "interface": 13.9,
     "stability": 4.6,
-    "identity": 9.2,
+    "identity": 9.3,
     "ergonomics": 10.4,
     "embeddability": 2.3,
-    "extensibility": 13.8,
-    "observability": 6.9,
-    "legibility": 11.5
+    "extensibility": 13.9,
+    "observability": 7.0,
+    "legibility": 11.6
    },
    "wrappability": "replace or wrap externally",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.44,
+    "size_factor": 1.45,
     "legibility_multiplier": 1.6,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 41.98,
+   "ksloc": 42.57,
    "classic": {
-    "person_months": 121.47,
-    "schedule_months": 15.5,
-    "cost": 1367384
+    "person_months": 123.25,
+    "schedule_months": 15.6,
+    "cost": 1387430
    },
    "capture": {
     "tests": 0.06,
@@ -734,21 +734,21 @@
     "capture": 0.1
    },
    "agent_factor": 0.51,
-   "reproduce_pm": 61.34,
+   "reproduce_pm": 62.24,
    "history": {
-    "commits": 2564,
-    "fix_commits": 741,
-    "authors": 205,
-    "age_months": 90.7,
+    "commits": 2580,
+    "fix_commits": 750,
+    "authors": 208,
+    "age_months": 91.0,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 27.64,
-   "rediscover_pm": 24.88,
-   "replacement_pm": 86.22,
+   "knowledge_pm": 27.9,
+   "rediscover_pm": 25.11,
+   "replacement_pm": 87.35,
    "leverage": 0.84,
    "obsolescence": 0.9,
-   "value_pm": 65.47,
-   "value_cost": 737021,
+   "value_pm": 66.33,
+   "value_cost": 746709,
    "knowledge_at_risk": 0.29,
    "assumptions": {
     "salary": 56286,
@@ -762,26 +762,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 533.1021,
+   "make_buy_ratio": 538.1671,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 145600.26,
+   "break_even_price_per_year": 146986.2,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 2163550,
-     "input": 54088750,
-     "cached_input": 45975437
+     "output": 2191259,
+     "input": 54781475,
+     "cached_input": 46564253
     },
-    "final_tokens": 721183,
-    "model_cost": 84.92,
-    "agent_hours": 24.04,
-    "human_days": 562.87,
-    "review_days": 40.39,
-    "rediscover_days": 522.48,
-    "calendar_days": 562.87,
-    "build_cost": 301808.04,
-    "yearly_cost": 45271.21,
-    "total_cost": 437621.66
+    "final_tokens": 730419,
+    "model_cost": 86.01,
+    "agent_hours": 24.35,
+    "human_days": 568.21,
+    "review_days": 40.9,
+    "rediscover_days": 527.31,
+    "calendar_days": 568.21,
+    "build_cost": 304675.51,
+    "yearly_cost": 45701.33,
+    "total_cost": 441779.49
    },
    "buy": {
     "via": {

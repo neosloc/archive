@@ -4,9 +4,9 @@
   "url": "https://github.com/tokio-rs/axum",
   "slug": "tokio-rs-axum",
   "host": "github.com",
-  "commit": "b04b2988591c79793d964ebdac2b50e88eccc648",
-  "committed_at": "2026-12-17T10:00:06+01:00",
-  "evaluated_at": "2026-12-21T11:52:15+00:00",
+  "commit": "3c0aff4607290cf7b9b5a6165ead1b2bb991322b",
+  "committed_at": "2026-12-28T11:43:34+01:00",
+  "evaluated_at": "2026-12-28T13:11:01+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 516,
    "source_files": 119,
-   "source_tokens": 288066,
+   "source_tokens": 289363,
    "languages": {
-    "rust": 288062,
+    "rust": 289359,
     "javascript": 4
    },
    "git": true
@@ -32,7 +32,7 @@
     "service": [
      {
       "path": "axum/src/extract/path/mod.rs",
-      "detail": "rust-axum/actix: 190 route declarations"
+      "detail": "rust-axum/actix: 193 route declarations"
      },
      {
       "path": "axum/benches/benches.rs",
@@ -118,9 +118,9 @@
      }
     ],
     "metrics": {
-     "route_declarations": 190,
+     "route_declarations": 193,
      "routes_by_framework": {
-      "rust-axum/actix": 190
+      "rust-axum/actix": 193
      },
      "spec_files": 0,
      "spec_operations": 0,
@@ -145,7 +145,7 @@
         "evidence": [
          {
           "path": "axum/src/extract/path/mod.rs",
-          "detail": "rust-axum/actix: 190 route declarations"
+          "detail": "rust-axum/actix: 193 route declarations"
          }
         ],
         "note": ""
@@ -1776,9 +1776,9 @@
     ],
     "metrics": {
      "source_files": 119,
-     "source_tokens": 288066,
+     "source_tokens": 289363,
      "test_files": 132,
-     "test_tokens": 37298,
+     "test_tokens": 37413,
      "test_ratio": 0.13,
      "modules": 28,
      "modules_within_budget": 0.96,
@@ -1788,7 +1788,7 @@
      ],
      "largest_module": {
       "path": "axum/src/routing",
-      "tokens": 35797
+      "tokens": 35836
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -1799,7 +1799,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "rust": 288062,
+      "rust": 289359,
       "javascript": 4
      }
     },
@@ -1878,34 +1878,34 @@
    "integrability_index": 1.4,
    "assessed_dimensions": 10,
    "not_applicable": [],
-   "retrofit_person_days": 31.0,
+   "retrofit_person_days": 31.3,
    "retrofit_by_dimension": {
     "interface": 0.0,
-    "stability": 2.1,
-    "events": 2.1,
+    "stability": 2.2,
+    "events": 2.2,
     "identity": 4.3,
     "portability": 4.3,
     "ergonomics": 3.2,
     "embeddability": 1.1,
-    "extensibility": 6.4,
+    "extensibility": 6.5,
     "observability": 3.2,
     "legibility": 4.3
    },
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.07,
+    "size_factor": 1.08,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 22.95,
+   "ksloc": 23.08,
    "classic": {
-    "person_months": 64.42,
+    "person_months": 64.81,
     "schedule_months": 12.2,
-    "cost": 725143
+    "cost": 729523
    },
    "capture": {
     "tests": 0.26,
@@ -1914,21 +1914,21 @@
     "capture": 0.63
    },
    "agent_factor": 0.27,
-   "reproduce_pm": 17.17,
+   "reproduce_pm": 17.27,
    "history": {
-    "commits": 2055,
+    "commits": 2061,
     "fix_commits": 305,
-    "authors": 485,
-    "age_months": 66.6,
-    "months_since_last": 0.1
+    "authors": 488,
+    "age_months": 67.0,
+    "months_since_last": 0.0
    },
-   "knowledge_pm": 16.38,
-   "rediscover_pm": 6.06,
-   "replacement_pm": 23.23,
+   "knowledge_pm": 16.41,
+   "rediscover_pm": 6.07,
+   "replacement_pm": 23.34,
    "leverage": 0.93,
    "obsolescence": 0.95,
-   "value_pm": 20.41,
-   "value_cost": 229754,
+   "value_pm": 20.51,
+   "value_cost": 230889,
    "knowledge_at_risk": 0.26,
    "assumptions": {
     "salary": 56286,
@@ -1942,26 +1942,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 132.9042,
+   "make_buy_ratio": 133.1599,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 36191.88,
+   "break_even_price_per_year": 36262.02,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1155432,
-     "input": 28885800,
-     "cached_input": 24552930
+     "output": 1160634,
+     "input": 29015850,
+     "cached_input": 24663472
     },
-    "final_tokens": 385144,
-    "model_cost": 45.35,
-    "agent_hours": 12.84,
-    "human_days": 140.66,
-    "review_days": 13.4,
-    "rediscover_days": 127.26,
-    "calendar_days": 140.66,
-    "build_cost": 75447.43,
-    "yearly_cost": 11317.11,
-    "total_cost": 109398.77
+    "final_tokens": 386878,
+    "model_cost": 45.55,
+    "agent_hours": 12.9,
+    "human_days": 140.93,
+    "review_days": 13.46,
+    "rediscover_days": 127.47,
+    "calendar_days": 140.93,
+    "build_cost": 75592.55,
+    "yearly_cost": 11338.88,
+    "total_cost": 109609.2
    },
    "buy": {
     "via": {

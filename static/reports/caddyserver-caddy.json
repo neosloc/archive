@@ -4,20 +4,20 @@
   "url": "https://github.com/caddyserver/caddy",
   "slug": "caddyserver-caddy",
   "host": "github.com",
-  "commit": "5e8b49ad6fd12e6509f48b92b66b8c1416917f09",
-  "committed_at": "2026-12-20T08:50:17Z",
-  "evaluated_at": "2026-12-21T11:52:03+00:00",
+  "commit": "5d7ae8cad6598afddddab8fe68dcae058d67b0d6",
+  "committed_at": "2026-12-24T08:40:13-05:00",
+  "evaluated_at": "2026-12-28T13:10:16+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/caddyserver/caddy",
   "inventory": {
-   "files": 780,
-   "source_files": 235,
-   "source_tokens": 623441,
+   "files": 789,
+   "source_files": 236,
+   "source_tokens": 628546,
    "languages": {
-    "go": 620711,
+    "go": 625816,
     "shell": 1606,
     "javascript": 1124
    },
@@ -775,6 +775,10 @@
           "detail": "1 match"
          },
          {
+          "path": "modules/logging/otlpcore.go",
+          "detail": "1 match"
+         },
+         {
           "path": "notify/notify_windows.go",
           "detail": "1 match"
          },
@@ -1401,6 +1405,10 @@
           "detail": "2 matches"
          },
          {
+          "path": "modules/logging/otlpcore.go",
+          "detail": "2 matches"
+         },
+         {
           "path": "caddy.go",
           "detail": "1 match"
          },
@@ -1639,6 +1647,10 @@
           "detail": "9 matches"
          },
          {
+          "path": "modules/logging/otlpcore.go",
+          "detail": "6 matches"
+         },
+         {
           "path": "modules/caddyhttp/metrics.go",
           "detail": "5 matches"
          },
@@ -1652,7 +1664,7 @@
          },
          {
           "path": "go.mod",
-          "detail": "8 matches"
+          "detail": "11 matches"
          }
         ],
         "note": ""
@@ -1763,6 +1775,10 @@
          },
          {
           "path": "modules/logging/filewriter.go",
+          "detail": "1 match"
+         },
+         {
+          "path": "modules/logging/otlpcore.go",
           "detail": "1 match"
          },
          {
@@ -2051,6 +2067,10 @@
           "detail": "2 matches"
          },
          {
+          "path": "modules/logging/otlpcore.go",
+          "detail": "2 matches"
+         },
+         {
           "path": "caddy.go",
           "detail": "1 match"
          },
@@ -2244,6 +2264,10 @@
           "detail": "9 matches"
          },
          {
+          "path": "modules/logging/otlpcore.go",
+          "detail": "6 matches"
+         },
+         {
           "path": "modules/caddyhttp/metrics.go",
           "detail": "5 matches"
          },
@@ -2257,7 +2281,7 @@
          },
          {
           "path": "go.mod",
-          "detail": "8 matches"
+          "detail": "11 matches"
          }
         ],
         "note": ""
@@ -2306,6 +2330,10 @@
          {
           "path": "modules/caddyhttp/tracing/tracer.go",
           "detail": "9 matches"
+         },
+         {
+          "path": "modules/logging/otlpcore.go",
+          "detail": "6 matches"
          },
          {
           "path": "modules/caddyhttp/metrics.go",
@@ -2362,7 +2390,7 @@
         "evidence": [
          {
           "path": "go.mod",
-          "detail": "8 matches"
+          "detail": "11 matches"
          }
         ],
         "note": ""
@@ -2393,24 +2421,24 @@
      }
     ],
     "metrics": {
-     "source_files": 235,
-     "source_tokens": 623441,
-     "test_files": 202,
-     "test_tokens": 454057,
-     "test_ratio": 0.73,
+     "source_files": 236,
+     "source_tokens": 628546,
+     "test_files": 209,
+     "test_tokens": 470923,
+     "test_ratio": 0.75,
      "modules": 50,
      "modules_within_budget": 0.9,
      "oversized_files": [
       "modules/caddyhttp/reverseproxy/reverseproxy.go",
       "modules/caddyhttp/server.go",
-      "caddyconfig/httpcaddyfile/httptype.go",
       "modules/caddyhttp/matchers.go",
+      "caddyconfig/httpcaddyfile/httptype.go",
       "admin.go",
       "caddyconfig/httpcaddyfile/tlsapp.go"
      ],
      "largest_module": {
       "path": "modules/caddyhttp",
-      "tokens": 110642
+      "tokens": 112118
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -2421,7 +2449,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 620711,
+      "go": 625816,
       "shell": 1606,
       "javascript": 1124
      }
@@ -2448,7 +2476,7 @@
          },
          {
           "path": "admin_checkhost_case_test.go",
-          "detail": "202 test files"
+          "detail": "209 test files"
          }
         ],
         "note": ""
@@ -2547,41 +2575,41 @@
    "wrappability": "expensive retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.58,
+    "size_factor": 1.59,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 50.91,
+   "ksloc": 51.32,
    "classic": {
-    "person_months": 148.71,
-    "schedule_months": 16.7,
-    "cost": 1674044
+    "person_months": 149.97,
+    "schedule_months": 16.8,
+    "cost": 1688204
    },
    "capture": {
     "tests": 1.0,
     "contract": 0.75,
-    "docs": 0.12,
+    "docs": 0.11,
     "capture": 0.72
    },
    "agent_factor": 0.23,
-   "reproduce_pm": 33.61,
+   "reproduce_pm": 33.89,
    "history": {
-    "commits": 2885,
-    "fix_commits": 579,
-    "authors": 514,
-    "age_months": 92.8,
-    "months_since_last": 0.0
+    "commits": 2903,
+    "fix_commits": 582,
+    "authors": 524,
+    "age_months": 93.0,
+    "months_since_last": 0.1
    },
-   "knowledge_pm": 26.01,
-   "rediscover_pm": 7.28,
-   "replacement_pm": 40.89,
+   "knowledge_pm": 26.16,
+   "rediscover_pm": 7.32,
+   "replacement_pm": 41.22,
    "leverage": 0.94,
    "obsolescence": 0.95,
-   "value_pm": 36.69,
-   "value_cost": 412993,
+   "value_pm": 36.98,
+   "value_cost": 416289,
    "knowledge_at_risk": 0.18,
    "assumptions": {
     "salary": 56286,
@@ -2595,26 +2623,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 178.0596,
+   "make_buy_ratio": 179.5189,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 48250.61,
+   "break_even_price_per_year": 48648.26,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3284863,
-     "input": 82121575,
-     "cached_input": 69803338
+     "output": 3351204,
+     "input": 83780100,
+     "cached_input": 71213085
     },
-    "final_tokens": 1094954,
-    "model_cost": 128.93,
-    "agent_hours": 36.5,
-    "human_days": 187.04,
-    "review_days": 34.16,
-    "rediscover_days": 152.88,
-    "calendar_days": 187.04,
-    "build_cost": 100392.66,
-    "yearly_cost": 15058.9,
-    "total_cost": 145569.35
+    "final_tokens": 1117068,
+    "model_cost": 131.53,
+    "agent_hours": 37.24,
+    "human_days": 188.57,
+    "review_days": 34.85,
+    "rediscover_days": 153.72,
+    "calendar_days": 188.57,
+    "build_cost": 101215.39,
+    "yearly_cost": 15182.31,
+    "total_cost": 146762.32
    },
    "buy": {
     "via": {

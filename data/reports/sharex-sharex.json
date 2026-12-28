@@ -4,20 +4,21 @@
   "url": "https://github.com/ShareX/ShareX",
   "slug": "sharex-sharex",
   "host": "github.com",
-  "commit": "9a806cad31da045b8d474f406a2ddc20280a86df",
-  "committed_at": "2026-11-30T03:33:47+03:00",
-  "evaluated_at": "2026-11-30T15:31:41+00:00",
+  "commit": "f37106affc5753ffee424b78fdd45c4a698e9bd4",
+  "committed_at": "2026-12-28T10:13:06+08:00",
+  "evaluated_at": "2026-12-28T13:12:16+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/ShareX/ShareX",
   "inventory": {
-   "files": 3110,
-   "source_files": 1469,
-   "source_tokens": 2921180,
+   "files": 3536,
+   "source_files": 1676,
+   "source_tokens": 3258956,
    "languages": {
-    "csharp": 2921180
+    "csharp": 3251311,
+    "shell": 7645
    },
    "git": true
   },
@@ -41,9 +42,28 @@
    {
     "key": "interface",
     "title": "Interface surface",
-    "level": 0,
-    "rationale": "Not yet: Launchable by other programs with input: command-line arguments, a URL scheme or file associations.",
-    "evidence": [],
+    "level": 3,
+    "rationale": "Its functions run without the GUI (a headless/batch mode or a companion CLI).",
+    "evidence": [
+     {
+      "signal": "L1 launch",
+      "detail": "4 matches",
+      "path": "Scripts/package-macos.sh",
+      "weight": 1
+     },
+     {
+      "signal": "L2 automation",
+      "detail": "6 matches",
+      "path": "ShareX.Platform.Windows/Media/WindowsVideoOnlySource.cs",
+      "weight": 1
+     },
+     {
+      "signal": "L3 headless",
+      "detail": "1 match",
+      "path": "ShareX.Platform.Linux/Desktop/HyprlandDispatcher.cs",
+      "weight": 1
+     }
+    ],
     "metrics": {
      "route_declarations": 0,
      "routes_by_framework": {},
@@ -52,22 +72,35 @@
      "spec_coverage": null
     },
     "gaps": [
-     "L1 Launchable by other programs with input: command-line arguments, a URL scheme or file associations. (no arguments, URL scheme or file associations)"
+     "L4 The automation interface is specified machine-readably (an AppleScript sdef, D-Bus introspection XML, App Intents, an OpenAPI spec, MCP). (no machine-readable automation contract)"
     ],
     "question": "Can another program use it through a documented, machine-readable surface?",
     "best_surface": "desktop",
     "surfaces": {
      "desktop": {
-      "level": 0,
-      "first_missing": "launch",
+      "level": 3,
+      "first_missing": "automation-contract",
       "requirements": [
        {
         "level": 1,
         "id": "launch",
         "text": "Launchable by other programs with input: command-line arguments, a URL scheme or file associations.",
-        "met": false,
-        "evidence": [],
-        "note": "no arguments, URL scheme or file associations"
+        "met": true,
+        "evidence": [
+         {
+          "path": "Scripts/package-macos.sh",
+          "detail": "4 matches"
+         },
+         {
+          "path": "Scripts/package-macos.sh",
+          "detail": "2 matches"
+         },
+         {
+          "path": "Scripts/smoke-test-linux.sh",
+          "detail": "1 match"
+         }
+        ],
+        "note": ""
        },
        {
         "level": 2,
@@ -76,11 +109,15 @@
         "met": true,
         "evidence": [
          {
-          "path": "ShareX.Tools/Controls/Media/WindowsVideoOnlySource.cs",
+          "path": "ShareX.Platform.Windows/Media/WindowsVideoOnlySource.cs",
           "detail": "6 matches"
          },
          {
-          "path": "ShareX.HelpersLib/Native/WshShell.cs",
+          "path": "Scripts/smoke-test-linux.sh",
+          "detail": "3 matches"
+         },
+         {
+          "path": "ShareX.Platform.Windows/Native/ShellLink.cs",
           "detail": "2 matches"
          },
          {
@@ -90,6 +127,10 @@
          {
           "path": "ShareX.ScreenRecordingLib/Native/SourceReaderCallback.cs",
           "detail": "2 matches"
+         },
+         {
+          "path": ".github/workflows/packages.yml",
+          "detail": "1 match"
          }
         ],
         "note": ""
@@ -98,9 +139,14 @@
         "level": 3,
         "id": "headless",
         "text": "Its functions run without the GUI (a headless/batch mode or a companion CLI).",
-        "met": false,
-        "evidence": [],
-        "note": "nothing runs without the GUI"
+        "met": true,
+        "evidence": [
+         {
+          "path": "ShareX.Platform.Linux/Desktop/HyprlandDispatcher.cs",
+          "detail": "1 match"
+         }
+        ],
+        "note": ""
        },
        {
         "level": 4,
@@ -113,7 +159,7 @@
       ]
      }
     },
-    "level_name": "absent",
+    "level_name": "solid",
     "applicable": true
    },
    {
@@ -165,14 +211,9 @@
         "level": 3,
         "id": "deprecation",
         "text": "A deprecation mechanism is used in code (warnings, @deprecated, Deprecation/Sunset headers) or the API is versioned.",
-        "met": true,
-        "evidence": [
-         {
-          "path": "ShareX.HelpersLib/Native/NativeEnums.cs",
-          "detail": "2 matches"
-         }
-        ],
-        "note": ""
+        "met": false,
+        "evidence": [],
+        "note": "no deprecation mechanism or API versioning"
        },
        {
         "level": 4,
@@ -210,16 +251,82 @@
    {
     "key": "identity",
     "title": "Identity",
-    "level": null,
-    "rationale": "Not applicable: uses no credentials and has no service surface.",
-    "evidence": [],
+    "level": 1,
+    "rationale": "Credentials are kept in the OS credential store (Keychain, Credential Manager, Secret Service), not in plain files.",
+    "evidence": [
+     {
+      "signal": "L1 credential-store",
+      "detail": "5 matches",
+      "path": "ShareX.Platform.Linux/SecretServiceCredentialService.cs",
+      "weight": 1
+     }
+    ],
     "metrics": {},
-    "gaps": [],
+    "gaps": [
+     "L2 Automation and headless runs can authenticate without the GUI (credentials from the environment). (only the GUI can authenticate)"
+    ],
     "question": "Can a machine act with its own revocable, least-privilege identity?",
-    "best_surface": null,
-    "surfaces": {},
-    "level_name": "n/a",
-    "applicable": false
+    "best_surface": "desktop",
+    "surfaces": {
+     "desktop": {
+      "level": 1,
+      "first_missing": "automation-auth",
+      "requirements": [
+       {
+        "level": 1,
+        "id": "credential-store",
+        "text": "Credentials are kept in the OS credential store (Keychain, Credential Manager, Secret Service), not in plain files.",
+        "met": true,
+        "evidence": [
+         {
+          "path": "ShareX.Platform.Linux/SecretServiceCredentialService.cs",
+          "detail": "5 matches"
+         },
+         {
+          "path": "ShareX.Platform.Linux/DBus/SecretService.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Platform.Linux/LinuxPlatformServices.cs",
+          "detail": "1 match"
+         }
+        ],
+        "note": ""
+       },
+       {
+        "level": 2,
+        "id": "automation-auth",
+        "text": "Automation and headless runs can authenticate without the GUI (credentials from the environment).",
+        "met": false,
+        "evidence": [],
+        "note": "only the GUI can authenticate"
+       },
+       {
+        "level": 3,
+        "id": "secrets-not-logged",
+        "text": "No output or log statement includes a credential.",
+        "met": true,
+        "evidence": [
+         {
+          "path": null,
+          "detail": "no credential in print/log statements"
+         }
+        ],
+        "note": ""
+       },
+       {
+        "level": 4,
+        "id": "profiles",
+        "text": "Several profiles or scoped credentials per target.",
+        "met": false,
+        "evidence": [],
+        "note": "no credential profiles"
+       }
+      ]
+     }
+    },
+    "level_name": "ad hoc",
+    "applicable": true
    },
    {
     "key": "portability",
@@ -238,27 +345,143 @@
    {
     "key": "ergonomics",
     "title": "Agent ergonomics",
-    "level": 0,
-    "rationale": "Not yet: In headless mode, failures end with a non-zero exit status instead of a dialog.",
-    "evidence": [],
+    "level": 1,
+    "rationale": "In headless mode, failures end with a non-zero exit status instead of a dialog.",
+    "evidence": [
+     {
+      "signal": "L1 headless-failures",
+      "detail": "4 matches",
+      "path": "Scripts/package-macos.sh",
+      "weight": 1
+     }
+    ],
     "metrics": {},
     "gaps": [
-     "L1 In headless mode, failures end with a non-zero exit status instead of a dialog. (no headless mode for automated callers)"
+     "L2 In headless mode, data goes to stdout and diagnostics to stderr. (diagnostics aren't written to stderr)"
     ],
     "question": "Can an automated caller use it without guessing, and recover from failure?",
     "best_surface": "desktop",
     "surfaces": {
      "desktop": {
-      "level": 0,
-      "first_missing": "headless-failures",
+      "level": 1,
+      "first_missing": "streams-and-status",
       "requirements": [
        {
         "level": 1,
         "id": "headless-failures",
         "text": "In headless mode, failures end with a non-zero exit status instead of a dialog.",
-        "met": false,
-        "evidence": [],
-        "note": "no headless mode for automated callers"
+        "met": true,
+        "evidence": [
+         {
+          "path": "Scripts/package-macos.sh",
+          "detail": "4 matches"
+         },
+         {
+          "path": "ShareX.HistoryLib/Views/StatsCharts.cs",
+          "detail": "4 matches"
+         },
+         {
+          "path": "ShareX.Platform/Diagnostics/CommandRunner.cs",
+          "detail": "4 matches"
+         },
+         {
+          "path": "ShareX.ImageEditor/Presentation/Emoji/EmojiCatalogEntry.cs",
+          "detail": "3 matches"
+         },
+         {
+          "path": "ShareX.PhotoEditor/Tools/TransformTools.cs",
+          "detail": "3 matches"
+         },
+         {
+          "path": "ShareX.ImageEditor.Tests/NativeProcessFixture.cs",
+          "detail": "2 matches"
+         },
+         {
+          "path": "ShareX.PhotoEditor/Tools/CropTools.cs",
+          "detail": "2 matches"
+         },
+         {
+          "path": "ShareX.Platform.Windows/Media/WindowsVideoPlayback.cs",
+          "detail": "2 matches"
+         },
+         {
+          "path": "ShareX.Platform.Windows/WindowsWindowService.cs",
+          "detail": "2 matches"
+         },
+         {
+          "path": "ShareX.Tools/Rendering/MouseHighlighterRenderer.cs",
+          "detail": "2 matches"
+         },
+         {
+          "path": "ShareX.Avalonia/Windows/WindowScaling.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.HelpersLib/CLI/ExternalCLIManager.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.HelpersLib/Extensions/Extensions.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.HelpersLib/SevenZipManager.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.HistoryLib.Tests.ExitProbe/Program.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.PhotoEditor/Core/BlendModes.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.PhotoEditor/Core/Compositor.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.PhotoEditor/Core/PhotoDocument.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.PixelEditor/Core/Argb.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Platform.Linux/Desktop/CompositorWindowBackends.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Platform.Linux/LinuxShellService.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Platform.Linux/Wayland/WaylandOverlayGeometry.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Platform.MacOS/MacScreenCaptureService.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Platform.Windows/WindowsScreenCaptureService.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.ScreenCaptureLib/Presentation/RegionCapture/RegionCaptureWindow.axaml.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Tools/Tools/VideoTrimmer/VideoTrimmerService.cs",
+          "detail": "1 match"
+         },
+         {
+          "path": "ShareX/EasterEggs/ShareXClicker/ShareXClickerGame.cs",
+          "detail": "1 match"
+         }
+        ],
+        "note": ""
        },
        {
         "level": 2,
@@ -266,7 +489,7 @@
         "text": "In headless mode, data goes to stdout and diagnostics to stderr.",
         "met": false,
         "evidence": [],
-        "note": "no headless mode for automated callers"
+        "note": "diagnostics aren't written to stderr"
        },
        {
         "level": 3,
@@ -274,7 +497,7 @@
         "text": "Documented exit statuses distinguish error classes, and headless output is machine-readable (JSON).",
         "met": false,
         "evidence": [],
-        "note": "no headless mode for automated callers"
+        "note": "exit statuses aren't documented"
        },
        {
         "level": 4,
@@ -282,12 +505,12 @@
         "text": "Dry-run for side-effecting operations, and agent docs.",
         "met": false,
         "evidence": [],
-        "note": "no headless mode for automated callers"
+        "note": "no dry-run"
        }
       ]
      }
     },
-    "level_name": "absent",
+    "level_name": "ad hoc",
     "applicable": true
    },
    {
@@ -324,6 +547,18 @@
          {
           "path": "ShareX.Setup/InnoSetup/ShareX-setup.iss",
           "detail": ""
+         },
+         {
+          "path": "Scripts/package-macos.sh",
+          "detail": "9 matches"
+         },
+         {
+          "path": ".github/workflows/packages.yml",
+          "detail": "1 match"
+         },
+         {
+          "path": ".github/workflows/packages.yml",
+          "detail": "1 match"
          }
         ],
         "note": ""
@@ -470,8 +705,12 @@
         "met": true,
         "evidence": [
          {
-          "path": "ShareX.ImageEditor/Integration/LinuxDesktopWallpaperService.cs",
+          "path": "ShareX.Platform.Linux/LinuxDesktopWallpaperService.cs",
           "detail": "1 match"
+         },
+         {
+          "path": "ShareX.Platform.Linux/Desktop/PipeWireRecording.cs",
+          "detail": "3 matches"
          }
         ],
         "note": ""
@@ -510,39 +749,46 @@
    {
     "key": "legibility",
     "title": "Change legibility",
-    "level": 0,
-    "rationale": "Not yet: A README and some tests.",
-    "evidence": [],
+    "level": 1,
+    "rationale": "A README and some tests.",
+    "evidence": [
+     {
+      "signal": "L1 readme-tests",
+      "detail": "",
+      "path": "README.md",
+      "weight": 1
+     }
+    ],
     "metrics": {
-     "source_files": 1469,
-     "source_tokens": 2921180,
-     "test_files": 0,
-     "test_tokens": 0,
-     "test_ratio": 0.0,
-     "modules": 195,
+     "source_files": 1676,
+     "source_tokens": 3258956,
+     "test_files": 90,
+     "test_tokens": 220853,
+     "test_ratio": 0.07,
+     "modules": 220,
      "modules_within_budget": 0.87,
      "oversized_files": [
-      "ShareX.HelpersLib/Native/NativeEnums.cs",
       "ShareX/TaskHelpers.cs",
       "ShareX/Presentation/TaskSettings/TaskSettingsPageBuilder.cs",
-      "ShareX/Presentation/MainWindow/MainWindow.axaml.cs",
       "ShareX.ScreenCaptureLib/Presentation/RegionCapture/RegionCaptureWindow.axaml.cs",
+      "ShareX/Presentation/MainWindow/MainWindow.axaml.cs",
       "ShareX.ImageEditor/Presentation/Views/EditorView.axaml.cs",
       "ShareX.HelpersLib/Helpers/SkiaImageHelpers.Operations.cs",
       "ShareX.ImageEditor/Presentation/Controllers/EditorInputController.cs",
       "ShareX.ImageEditor/Presentation/Controllers/EditorSelectionController.cs",
+      "ShareX.Platform.Linux/Wayland/WaylandLayerOverlayWindow.cs",
       "ShareX.ImageEditor/Core/Editor/EditorCore.cs",
       "ShareX.ImageEditor/Presentation/ViewModels/MainViewModel.ToolOptions.cs",
+      "ShareX/Presentation/ApplicationSettings/ApplicationSettingsViewModel.cs",
       "ShareX.HelpersLib/MimeTypes.cs",
       "ShareX.PhotoEditor/Imaging/Filters.cs",
-      "ShareX/Presentation/ApplicationSettings/ApplicationSettingsViewModel.cs",
       "ShareX.UploadersLib/Presentation/DestinationSettings/DestinationSettingsPageBuilder.cs",
       "ShareX.HistoryLib/Views/ImageHistoryWindow.axaml.cs",
       "ShareX.ImageEditor/Presentation/ViewModels/MainViewModel.cs"
      ],
      "largest_module": {
       "path": "ShareX.ImageEditor/Core/ImageEffects/Filters",
-      "tokens": 257131
+      "tokens": 257160
      },
      "typed_ratio": 1.0,
      "python_functions": 0,
@@ -553,26 +799,36 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "csharp": 2921180
+      "csharp": 3251311,
+      "shell": 7645
      }
     },
     "gaps": [
-     "L1 A README and some tests. (no tests)"
+     "L2 CI runs the tests; applications pin dependencies (libraries and zero-dependency projects are exempt). (no lockfile (applications should pin dependencies))"
     ],
     "question": "Can an agent change it safely with limited context?",
     "best_surface": "all",
     "surfaces": {
      "all": {
-      "level": 0,
-      "first_missing": "readme-tests",
+      "level": 1,
+      "first_missing": "ci-pinned",
       "requirements": [
        {
         "level": 1,
         "id": "readme-tests",
         "text": "A README and some tests.",
-        "met": false,
-        "evidence": [],
-        "note": "no tests"
+        "met": true,
+        "evidence": [
+         {
+          "path": "README.md",
+          "detail": ""
+         },
+         {
+          "path": "ShareX.HistoryLib.Tests/HistoryExitTests.cs",
+          "detail": "90 test files"
+         }
+        ],
+        "note": ""
        },
        {
         "level": 2,
@@ -588,80 +844,85 @@
         "text": "At least 90% of modules fit 32k tokens and no file exceeds 12k; test/source token ratio at least 0.3; at least 70% of the code is typed.",
         "met": false,
         "evidence": [],
-        "note": "87% of modules fit 32k tokens; 17 files over 12k; test/source token ratio 0.00 < 0.3"
+        "note": "87% of modules fit 32k tokens; 17 files over 12k; test/source token ratio 0.07 < 0.3"
        },
        {
         "level": 4,
         "id": "acyclic-documented",
         "text": "No import cycles, and agent docs (AGENTS.md, CLAUDE.md, llms.txt).",
-        "met": false,
-        "evidence": [],
-        "note": "no agent docs (AGENTS.md, CLAUDE.md, llms.txt)"
+        "met": true,
+        "evidence": [
+         {
+          "path": "AGENTS.md",
+          "detail": ""
+         }
+        ],
+        "note": ""
        }
       ]
      }
     },
-    "level_name": "absent",
+    "level_name": "ad hoc",
     "applicable": true
    }
   ],
   "estimate": {
-   "integrability_index": 0.29,
-   "assessed_dimensions": 7,
+   "integrability_index": 1.0,
+   "assessed_dimensions": 8,
    "not_applicable": [
     "events",
-    "identity",
     "portability"
    ],
-   "retrofit_person_days": 258.9,
+   "retrofit_person_days": 138.6,
    "retrofit_by_dimension": {
-    "interface": 76.9,
-    "stability": 17.1,
-    "ergonomics": 38.5,
-    "embeddability": 25.6,
-    "extensibility": 34.2,
-    "observability": 25.6,
-    "legibility": 41.0
+    "interface": 0.0,
+    "stability": 11.6,
+    "identity": 23.1,
+    "ergonomics": 17.3,
+    "embeddability": 17.3,
+    "extensibility": 23.1,
+    "observability": 17.3,
+    "legibility": 28.9
    },
    "wrappability": "replace or wrap externally",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 3.42,
-    "legibility_multiplier": 2.5,
+    "size_factor": 3.61,
+    "legibility_multiplier": 1.6,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 235.03,
+   "ksloc": 261.04,
    "classic": {
-    "person_months": 741.11,
-    "schedule_months": 30.8,
-    "cost": 8342829
+    "person_months": 827.46,
+    "schedule_months": 32.1,
+    "cost": 9314838
    },
    "capture": {
-    "tests": 0.0,
-    "contract": 0.0,
-    "docs": 0.16,
-    "capture": 0.04
+    "tests": 0.14,
+    "contract": 0.75,
+    "docs": 0.33,
+    "capture": 0.34
    },
-   "agent_factor": 0.53,
-   "reproduce_pm": 394.27,
+   "agent_factor": 0.4,
+   "reproduce_pm": 328.5,
    "history": {
-    "commits": 9209,
-    "fix_commits": 1429,
-    "authors": 327,
-    "age_months": 157.7,
+    "commits": 9596,
+    "fix_commits": 1497,
+    "authors": 330,
+    "age_months": 158.6,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 74.62,
-   "rediscover_pm": 71.64,
-   "replacement_pm": 465.91,
-   "leverage": 0.79,
-   "obsolescence": 0.85,
-   "value_pm": 311.16,
-   "value_cost": 3502811,
-   "knowledge_at_risk": 0.15,
+   "knowledge_pm": 77.92,
+   "rediscover_pm": 51.43,
+   "replacement_pm": 379.93,
+   "leverage": 0.88,
+   "obsolescence": 0.9,
+   "value_pm": 299.19,
+   "value_cost": 3368072,
+   "knowledge_at_risk": 0.14,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -674,26 +935,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 1005.2502,
+   "make_buy_ratio": 742.3782,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 451270.67,
+   "break_even_price_per_year": 333146.31,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 12233901,
-     "input": 305847525,
-     "cached_input": 259970396
+     "output": 13355201,
+     "input": 333880025,
+     "cached_input": 283798021
     },
-    "final_tokens": 4077967,
-    "model_cost": 480.18,
-    "agent_hours": 135.93,
-    "human_days": 1742.59,
-    "review_days": 238.15,
-    "rediscover_days": 1504.44,
-    "calendar_days": 1742.59,
-    "build_cost": 934593.16,
-    "yearly_cost": 140188.97,
-    "total_cost": 1355160.09
+    "final_tokens": 4451733,
+    "model_cost": 524.19,
+    "agent_hours": 148.39,
+    "human_days": 1286.59,
+    "review_days": 206.56,
+    "rediscover_days": 1080.03,
+    "calendar_days": 1286.59,
+    "build_cost": 690197.94,
+    "yearly_cost": 103529.69,
+    "total_cost": 1000787.01
    },
    "buy": {
     "via": {

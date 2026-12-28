@@ -4,20 +4,20 @@
   "url": "https://github.com/fastapi/fastapi",
   "slug": "fastapi-fastapi",
   "host": "github.com",
-  "commit": "a667b69cae38ac7bfb8cf63c6d1ab4fa06967afe",
-  "committed_at": "2026-12-21T07:34:12Z",
-  "evaluated_at": "2026-12-21T11:51:08+00:00",
+  "commit": "daed8bb9bb6b89cfff877aa7014fe82d6352add1",
+  "committed_at": "2026-12-27T21:42:30+01:00",
+  "evaluated_at": "2026-12-28T13:09:29+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/fastapi/fastapi",
   "inventory": {
-   "files": 3304,
-   "source_files": 568,
-   "source_tokens": 304541,
+   "files": 3316,
+   "source_files": 573,
+   "source_tokens": 307910,
    "languages": {
-    "python": 304134,
+    "python": 307503,
     "javascript": 266,
     "shell": 141
    },
@@ -33,7 +33,7 @@
     "service": [
      {
       "path": "docs_src/stream_data/tutorial001.py",
-      "detail": "fastapi/flask: 472 route declarations"
+      "detail": "fastapi/flask: 474 route declarations"
      },
      {
       "path": "docs_src/debugging/tutorial001.py",
@@ -69,12 +69,12 @@
    {
     "key": "interface",
     "title": "Interface surface",
-    "level": 3,
-    "rationale": "[service] A contract covers its transport: an HTTP contract covers at least 80% of declared routes (generated contracts do), or the application layer over a standard protocol (commands, topics, payloads) is specified in a protocol document or AsyncAPI.",
+    "level": 4,
+    "rationale": "[service] A second surface: another transport (HTTP and a protocol, two protocols), an MCP server, a CLI with JSON output, or an SDK.",
     "evidence": [
      {
       "signal": "L1 routes",
-      "detail": "fastapi/flask: 472 route declarations",
+      "detail": "fastapi/flask: 474 route declarations",
       "path": "docs_src/stream_data/tutorial001.py",
       "weight": 1
      },
@@ -89,19 +89,24 @@
       "detail": "generated from code: FastAPI (auto OpenAPI)",
       "path": "docs_src/sub_applications/tutorial001.py",
       "weight": 1
+     },
+     {
+      "signal": "L4 second-surface",
+      "detail": "HTTP",
+      "path": "docs_src/stream_data/tutorial001.py",
+      "weight": 1
      }
     ],
     "metrics": {
-     "route_declarations": 472,
+     "route_declarations": 474,
      "routes_by_framework": {
-      "fastapi/flask": 472
+      "fastapi/flask": 474
      },
      "spec_files": 0,
      "spec_operations": 0,
      "spec_coverage": null
     },
     "gaps": [
-     "[service] L4 A second surface: another transport (HTTP and a protocol, two protocols), an MCP server, a CLI with JSON output, or an SDK. (only one programmatic surface)",
      "[cli] L3 Machine-readable output (--json/--format) and documented exit statuses. (no --json/--format option)",
      "[library] L2 The public API is delimited (__all__, an exports map, exported identifiers). (no __all__/exports defining the public API)"
     ],
@@ -109,8 +114,8 @@
     "best_surface": "service",
     "surfaces": {
      "service": {
-      "level": 3,
-      "first_missing": "second-surface",
+      "level": 4,
+      "first_missing": null,
       "requirements": [
        {
         "level": 1,
@@ -120,7 +125,11 @@
         "evidence": [
          {
           "path": "docs_src/stream_data/tutorial001.py",
-          "detail": "fastapi/flask: 472 route declarations"
+          "detail": "fastapi/flask: 474 route declarations"
+         },
+         {
+          "path": "fastapi/_mcp.py",
+          "detail": "1 match"
          }
         ],
         "note": ""
@@ -138,6 +147,10 @@
          {
           "path": "pyproject.toml",
           "detail": "graphql server"
+         },
+         {
+          "path": "fastapi/_mcp.py",
+          "detail": "1 match"
          }
         ],
         "note": ""
@@ -163,9 +176,18 @@
         "level": 4,
         "id": "second-surface",
         "text": "A second surface: another transport (HTTP and a protocol, two protocols), an MCP server, a CLI with JSON output, or an SDK.",
-        "met": false,
-        "evidence": [],
-        "note": "only one programmatic surface"
+        "met": true,
+        "evidence": [
+         {
+          "path": "docs_src/stream_data/tutorial001.py",
+          "detail": "HTTP"
+         },
+         {
+          "path": "fastapi/_mcp.py",
+          "detail": "MCP"
+         }
+        ],
+        "note": ""
        }
       ]
      },
@@ -284,7 +306,7 @@
       ]
      }
     },
-    "level_name": "solid",
+    "level_name": "exemplary",
     "applicable": true
    },
    {
@@ -295,7 +317,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "367 semver tags, latest 0.168.3",
+      "detail": "371 semver tags, latest 0.169.1",
       "path": null,
       "weight": 1
      }
@@ -319,7 +341,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "367 semver tags, latest 0.168.3"
+          "detail": "371 semver tags, latest 0.169.1"
          }
         ],
         "note": ""
@@ -698,7 +720,7 @@
      },
      {
       "signal": "L3 scopes",
-      "detail": "69 matches",
+      "detail": "72 matches",
       "path": "fastapi/routing.py",
       "weight": 1
      }
@@ -768,7 +790,7 @@
         "evidence": [
          {
           "path": "fastapi/routing.py",
-          "detail": "69 matches"
+          "detail": "72 matches"
          },
          {
           "path": "fastapi/telemetry/_asgi.py",
@@ -852,6 +874,10 @@
          },
          {
           "path": "docs_src/sql_databases/tutorial002_non_an.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "fastapi/_mcp.py",
           "detail": "1 match"
          },
          {
@@ -1721,6 +1747,18 @@
          },
          {
           "path": "docs_src/json_base64_bytes/tutorial001.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/mcp_/tutorial001.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/mcp_/tutorial002.py",
+          "detail": "1 match"
+         },
+         {
+          "path": "docs_src/mcp_/tutorial003.py",
           "detail": "1 match"
          },
          {
@@ -3180,6 +3218,10 @@
           "detail": "4 matches"
          },
          {
+          "path": "fastapi/_mcp.py",
+          "detail": "3 matches"
+         },
+         {
           "path": "fastapi/sse.py",
           "detail": "3 matches"
          },
@@ -3774,12 +3816,12 @@
      }
     ],
     "metrics": {
-     "source_files": 568,
-     "source_tokens": 304541,
-     "test_files": 683,
-     "test_tokens": 898769,
-     "test_ratio": 2.95,
-     "modules": 109,
+     "source_files": 573,
+     "source_tokens": 307910,
+     "test_files": 688,
+     "test_tokens": 904403,
+     "test_ratio": 2.94,
+     "modules": 110,
      "modules_within_budget": 0.99,
      "oversized_files": [
       "fastapi/routing.py",
@@ -3789,12 +3831,12 @@
      ],
      "largest_module": {
       "path": "fastapi",
-      "tokens": 160303
+      "tokens": 163341
      },
      "typed_ratio": 0.84,
-     "python_functions": 1257,
-     "python_annotated": 1056,
-     "import_edges": 622,
+     "python_functions": 1274,
+     "python_annotated": 1073,
+     "import_edges": 626,
      "import_graph": true,
      "max_fan_out": 15,
      "import_cycles": 2,
@@ -3810,7 +3852,7 @@
       "fastapi/utils.py"
      ],
      "languages": {
-      "python": 304134,
+      "python": 307503,
       "javascript": 266,
       "shell": 141
      }
@@ -3837,7 +3879,7 @@
          },
          {
           "path": "docs_src/app_testing/app_a/test_main.py",
-          "detail": "683 test files"
+          "detail": "688 test files"
          }
         ],
         "note": ""
@@ -3947,12 +3989,12 @@
    }
   ],
   "estimate": {
-   "integrability_index": 2.0,
+   "integrability_index": 2.11,
    "assessed_dimensions": 9,
    "not_applicable": [
     "portability"
    ],
-   "retrofit_person_days": 19.3,
+   "retrofit_person_days": 19.4,
    "retrofit_by_dimension": {
     "interface": 0.0,
     "stability": 2.2,
@@ -3960,49 +4002,49 @@
     "identity": 0.0,
     "ergonomics": 1.7,
     "embeddability": 0.0,
-    "extensibility": 6.6,
+    "extensibility": 6.7,
     "observability": 2.2,
     "legibility": 4.4
    },
    "wrappability": "moderate retrofit",
    "assumptions": {
     "target_level": 3,
-    "size_factor": 1.1,
+    "size_factor": 1.11,
     "legibility_multiplier": 1.0,
     "reference_tokens": 250000
    }
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 29.73,
+   "ksloc": 30.02,
    "classic": {
-    "person_months": 84.55,
+    "person_months": 85.41,
     "schedule_months": 13.5,
-    "cost": 951759
+    "cost": 961441
    },
    "capture": {
     "tests": 1.0,
-    "contract": 0.75,
+    "contract": 1.0,
     "docs": 1.0,
-    "capture": 0.94
+    "capture": 1.0
    },
-   "agent_factor": 0.13,
-   "reproduce_pm": 10.74,
+   "agent_factor": 0.1,
+   "reproduce_pm": 8.54,
    "history": {
-    "commits": 8215,
+    "commits": 8253,
     "fix_commits": 573,
     "authors": 920,
-    "age_months": 96.5,
+    "age_months": 96.7,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 52.54,
-   "rediscover_pm": 3.15,
-   "replacement_pm": 13.89,
-   "leverage": 1.0,
+   "knowledge_pm": 52.73,
+   "rediscover_pm": 0.0,
+   "replacement_pm": 8.54,
+   "leverage": 1.01,
    "obsolescence": 0.95,
-   "value_pm": 13.2,
-   "value_cost": 148539,
-   "knowledge_at_risk": 0.23,
+   "value_pm": 8.23,
+   "value_cost": 92606,
+   "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
     "overhead": 2.4,
@@ -4015,26 +4057,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 88.9315,
+   "make_buy_ratio": 23.5967,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 23929.38,
+   "break_even_price_per_year": 6081.81,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 3615411,
-     "input": 90385275,
-     "cached_input": 76827483
+     "output": 3636939,
+     "input": 90923475,
+     "cached_input": 77284953
     },
-    "final_tokens": 1205137,
-    "model_cost": 141.9,
-    "agent_hours": 40.17,
-    "human_days": 93.15,
-    "review_days": 27.0,
-    "rediscover_days": 66.15,
-    "calendar_days": 93.15,
-    "build_cost": 50072.1,
-    "yearly_cost": 7510.82,
-    "total_cost": 72604.55
+    "final_tokens": 1212313,
+    "model_cost": 142.75,
+    "agent_hours": 40.41,
+    "human_days": 24.25,
+    "review_days": 24.25,
+    "rediscover_days": 0.0,
+    "calendar_days": 24.25,
+    "build_cost": 13139.9,
+    "yearly_cost": 1970.98,
+    "total_cost": 19052.85
    },
    "buy": {
     "via": {
@@ -4043,21 +4085,21 @@
     },
     "adoption_minutes": {
      "install": 1,
-     "first_use": 10.0,
-     "total": 11.0
+     "first_use": 2.0,
+     "total": 3.0
     },
     "tokens": {
-     "output": 1375,
-     "input": 34375,
-     "cached_input": 29218
+     "output": 375,
+     "input": 9375,
+     "cached_input": 7968
     },
-    "model_cost": 0.05,
+    "model_cost": 0.01,
     "upgrade_minutes_per_year": 240,
     "measured": null,
     "price_per_year": 0.0,
-    "fixed_cost": 12.34,
+    "fixed_cost": 3.37,
     "yearly_cost": 268.02,
-    "total_cost": 816.41
+    "total_cost": 807.44
    },
    "assumptions": {
     "day_rate": 536.05,

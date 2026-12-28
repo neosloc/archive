@@ -4,9 +4,9 @@
   "url": "https://github.com/axios/axios",
   "slug": "axios-axios",
   "host": "github.com",
-  "commit": "ff6f62894640782779f6aeefdc752f02acbed3b4",
-  "committed_at": "2026-12-20T19:35:30+02:00",
-  "evaluated_at": "2026-12-21T11:51:02+00:00",
+  "commit": "c110cd3d7d5c99a4af1d8f9c65d28c5686c143cd",
+  "committed_at": "2026-12-28T12:36:11+02:00",
+  "evaluated_at": "2026-12-28T13:09:17+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 535,
    "source_files": 83,
-   "source_tokens": 91569,
+   "source_tokens": 91838,
    "languages": {
-    "javascript": 85155,
+    "javascript": 85424,
     "typescript": 6414
    },
    "git": true
@@ -188,7 +188,7 @@
     "evidence": [
      {
       "signal": "L1 versioned-releases",
-      "detail": "152 semver tags, latest v1.22.0",
+      "detail": "153 semver tags, latest v1.23.0",
       "path": null,
       "weight": 1
      },
@@ -218,7 +218,7 @@
         "evidence": [
          {
           "path": null,
-          "detail": "152 semver tags, latest v1.22.0"
+          "detail": "153 semver tags, latest v1.23.0"
          }
         ],
         "note": ""
@@ -865,10 +865,10 @@
     ],
     "metrics": {
      "source_files": 83,
-     "source_tokens": 91569,
+     "source_tokens": 91838,
      "test_files": 190,
-     "test_tokens": 339403,
-     "test_ratio": 3.71,
+     "test_tokens": 341404,
+     "test_ratio": 3.72,
      "modules": 15,
      "modules_within_budget": 1.0,
      "oversized_files": [
@@ -876,7 +876,7 @@
      ],
      "largest_module": {
       "path": "lib/adapters",
-      "tokens": 27850
+      "tokens": 28076
      },
      "typed_ratio": 0.07,
      "python_functions": 0,
@@ -887,7 +887,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "javascript": 85155,
+      "javascript": 85424,
       "typescript": 6414
      }
     },
@@ -1027,7 +1027,7 @@
    "classic": {
     "person_months": 22.53,
     "schedule_months": 8.2,
-    "cost": 253594
+    "cost": 253626
    },
    "capture": {
     "tests": 1.0,
@@ -1038,19 +1038,19 @@
    "agent_factor": 0.13,
    "reproduce_pm": 2.86,
    "history": {
-    "commits": 2121,
-    "fix_commits": 530,
-    "authors": 728,
-    "age_months": 148.1,
+    "commits": 2126,
+    "fix_commits": 532,
+    "authors": 729,
+    "age_months": 148.3,
     "months_since_last": 0.0
    },
-   "knowledge_pm": 21.2,
-   "rediscover_pm": 1.27,
-   "replacement_pm": 4.13,
+   "knowledge_pm": 21.27,
+   "rediscover_pm": 1.28,
+   "replacement_pm": 4.14,
    "leverage": 0.92,
    "obsolescence": 0.95,
    "value_pm": 3.6,
-   "value_cost": 40519,
+   "value_cost": 40561,
    "knowledge_at_risk": 0.31,
    "assumptions": {
     "salary": 56286,
@@ -1064,26 +1064,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 65.8407,
+   "make_buy_ratio": 66.313,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 9295.5,
+   "break_even_price_per_year": 9363.22,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 1294564,
-     "input": 32364100,
-     "cached_input": 27509485
+     "output": 1301379,
+     "input": 32534475,
+     "cached_input": 27654303
     },
-    "final_tokens": 431521,
-    "model_cost": 50.81,
-    "agent_hours": 14.38,
-    "human_days": 36.34,
-    "review_days": 9.67,
-    "rediscover_days": 26.67,
-    "calendar_days": 36.34,
-    "build_cost": 19528.68,
-    "yearly_cost": 2929.3,
-    "total_cost": 28316.59
+    "final_tokens": 433793,
+    "model_cost": 51.08,
+    "agent_hours": 14.46,
+    "human_days": 36.6,
+    "review_days": 9.72,
+    "rediscover_days": 26.88,
+    "calendar_days": 36.6,
+    "build_cost": 19668.79,
+    "yearly_cost": 2950.32,
+    "total_cost": 28519.75
    },
    "buy": {
     "via": {

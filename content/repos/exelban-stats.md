@@ -1,7 +1,7 @@
 {
  "title": "exelban/stats",
  "slug": "exelban-stats",
- "date": "2026-12-21T11:52:34+00:00",
+ "date": "2026-12-28T13:11:24+00:00",
  "repo_url": "https://github.com/exelban/stats",
  "index": 0.75,
  "assessed": 8,
@@ -9,15 +9,15 @@
   "desktop"
  ],
  "verdict": "buy",
- "make_buy_ratio": 533.1021,
+ "make_buy_ratio": 538.1671,
  "languages": [
   "swift",
   "c",
   "python",
   "shell"
  ],
- "cocomo_cost": 1367384,
- "cocomo_pm": 121.47,
- "value_cost": 737021,
- "value_pm": 65.47
+ "cocomo_cost": 1387430,
+ "cocomo_pm": 123.25,
+ "value_cost": 746709,
+ "value_pm": 66.33
 }

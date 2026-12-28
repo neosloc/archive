@@ -1,7 +1,7 @@
 {
  "title": "psf/requests",
  "slug": "psf-requests",
- "date": "2026-12-07T15:23:17+00:00",
+ "date": "2026-12-28T13:08:54+00:00",
  "repo_url": "https://github.com/psf/requests",
  "index": 2.0,
  "assessed": 7,
@@ -9,12 +9,12 @@
   "library"
  ],
  "verdict": "buy",
- "make_buy_ratio": 76.1591,
+ "make_buy_ratio": 76.252,
  "languages": [
   "python"
  ],
- "cocomo_cost": 138117,
- "cocomo_pm": 12.27,
- "value_cost": 13121,
+ "cocomo_cost": 138362,
+ "cocomo_pm": 12.29,
+ "value_cost": 13144,
  "value_pm": 1.17
 }

@@ -4,21 +4,21 @@
   "url": "https://github.com/cli/cli",
   "slug": "cli-cli",
   "host": "github.com",
-  "commit": "c74e78b8edd6d50cc41e4db2be4865513e43ee9b",
-  "committed_at": "2026-12-18T16:53:40Z",
-  "evaluated_at": "2026-12-21T11:52:03+00:00",
+  "commit": "0c8853fe5d5b5ec65e967daaf026b1f8ea130771",
+  "committed_at": "2026-12-23T11:26:42-06:00",
+  "evaluated_at": "2026-12-28T13:10:46+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
   "schema_version": 2,
   "target": "https://github.com/cli/cli",
   "inventory": {
-   "files": 1719,
-   "source_files": 696,
-   "source_tokens": 1121197,
+   "files": 1718,
+   "source_files": 697,
+   "source_tokens": 1120941,
    "languages": {
-    "go": 1014643,
-    "javascript": 42801,
+    "go": 1016414,
+    "javascript": 40774,
     "typescript": 36537,
     "shell": 27216
    },
@@ -1101,10 +1101,6 @@
           "detail": "3 matches"
          },
          {
-          "path": ".github/skills/cli-exercise/scripts/package.json",
-          "detail": "1 match"
-         },
-         {
           "path": "pkg/cmd/project/shared/queries/queries.go",
           "detail": "17 matches"
          },
@@ -1118,7 +1114,7 @@
          },
          {
           "path": ".github/skills/cli-exercise/tool/internal/engine/runtime.go",
-          "detail": "10 matches"
+          "detail": "6 matches"
          },
          {
           "path": "pkg/cmd/discussion/view/view.go",
@@ -1329,6 +1325,10 @@
           "detail": "12 matches"
          },
          {
+          "path": ".github/skills/cli-exercise/tool/internal/terminal/worker.go",
+          "detail": "11 matches"
+         },
+         {
           "path": "git/client.go",
           "detail": "10 matches"
          },
@@ -1411,10 +1411,6 @@
          {
           "path": "script/ghmock/run.go",
           "detail": "2 matches"
-         },
-         {
-          "path": ".github/skills/cli-exercise/scripts/terminal.mjs",
-          "detail": "1 match"
          },
          {
           "path": ".github/skills/cli-exercise/tool/internal/engine/runtime.go",
@@ -1964,7 +1960,7 @@
          },
          {
           "path": ".github/workflows/copilot-setup-steps.yml",
-          "detail": "8 matches"
+          "detail": "9 matches"
          },
          {
           "path": ".github/workflows/issue-triage.lock.yml",
@@ -2034,7 +2030,7 @@
          },
          {
           "path": null,
-          "detail": "1 runtime dependencies"
+          "detail": "4 runtime dependencies"
          }
         ],
         "note": ""
@@ -2261,6 +2257,10 @@
           "detail": "12 matches"
          },
          {
+          "path": ".github/skills/cli-exercise/tool/internal/terminal/worker.go",
+          "detail": "11 matches"
+         },
+         {
           "path": "git/client.go",
           "detail": "10 matches"
          },
@@ -2343,10 +2343,6 @@
          {
           "path": "script/ghmock/run.go",
           "detail": "2 matches"
-         },
-         {
-          "path": ".github/skills/cli-exercise/scripts/terminal.mjs",
-          "detail": "1 match"
          },
          {
           "path": ".github/skills/cli-exercise/tool/internal/engine/runtime.go",
@@ -2504,12 +2500,12 @@
      }
     ],
     "metrics": {
-     "source_files": 696,
-     "source_tokens": 1121197,
+     "source_files": 697,
+     "source_tokens": 1120941,
      "test_files": 495,
-     "test_tokens": 1594382,
-     "test_ratio": 1.42,
-     "modules": 346,
+     "test_tokens": 1597383,
+     "test_ratio": 1.43,
+     "modules": 345,
      "modules_within_budget": 0.99,
      "oversized_files": [
       ".github/scripts/issue-triage-report.test.cjs",
@@ -2530,8 +2526,8 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "go": 1014643,
-      "javascript": 42801,
+      "go": 1016414,
+      "javascript": 40774,
       "typescript": 36537,
       "shell": 27216
      }
@@ -2692,11 +2688,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 116.78,
+   "ksloc": 116.89,
    "classic": {
-    "person_months": 355.6,
+    "person_months": 355.95,
     "schedule_months": 23.3,
-    "cost": 4003079
+    "cost": 4007002
    },
    "capture": {
     "tests": 1.0,
@@ -2705,21 +2701,21 @@
     "capture": 0.97
    },
    "agent_factor": 0.11,
-   "reproduce_pm": 40.36,
+   "reproduce_pm": 40.4,
    "history": {
-    "commits": 9406,
-    "fix_commits": 1331,
+    "commits": 9420,
+    "fix_commits": 1333,
     "authors": 727,
-    "age_months": 86.5,
-    "months_since_last": 0.1
+    "age_months": 86.6,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 73.65,
+   "knowledge_pm": 73.76,
    "rediscover_pm": 2.21,
-   "replacement_pm": 42.57,
+   "replacement_pm": 42.61,
    "leverage": 1.06,
    "obsolescence": 0.95,
-   "value_pm": 42.69,
-   "value_cost": 480553,
+   "value_pm": 42.73,
+   "value_cost": 481037,
    "knowledge_at_risk": 0.05,
    "assumptions": {
     "salary": 56286,
@@ -2733,26 +2729,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 100.739,
+   "make_buy_ratio": 100.7955,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 26844.29,
+   "break_even_price_per_year": 26859.52,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 8156827,
-     "input": 203920675,
-     "cached_input": 173332573
+     "output": 8165060,
+     "input": 204126500,
+     "cached_input": 173507525
     },
-    "final_tokens": 2718942,
-    "model_cost": 320.16,
-    "agent_hours": 90.63,
-    "human_days": 104.05,
-    "review_days": 57.64,
+    "final_tokens": 2721686,
+    "model_cost": 320.48,
+    "agent_hours": 90.72,
+    "human_days": 104.11,
+    "review_days": 57.7,
     "rediscover_days": 46.41,
-    "calendar_days": 104.05,
-    "build_cost": 56096.76,
-    "yearly_cost": 8414.51,
-    "total_cost": 81340.3
+    "calendar_days": 104.11,
+    "build_cost": 56128.27,
+    "yearly_cost": 8419.24,
+    "total_cost": 81385.99
    },
    "buy": {
     "via": {

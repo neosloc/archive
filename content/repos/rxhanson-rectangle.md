@@ -1,7 +1,7 @@
 {
  "title": "rxhanson/Rectangle",
  "slug": "rxhanson-rectangle",
- "date": "2026-12-21T11:52:24+00:00",
+ "date": "2026-12-28T13:11:16+00:00",
  "repo_url": "https://github.com/rxhanson/Rectangle",
  "index": 1.14,
  "assessed": 7,
@@ -9,13 +9,13 @@
   "desktop"
  ],
  "verdict": "buy",
- "make_buy_ratio": 94.1655,
+ "make_buy_ratio": 95.4514,
  "languages": [
   "swift",
   "c"
  ],
- "cocomo_cost": 893060,
- "cocomo_pm": 79.33,
- "value_cost": 224838,
- "value_pm": 19.97
+ "cocomo_cost": 901171,
+ "cocomo_pm": 80.05,
+ "value_cost": 226976,
+ "value_pm": 20.16
 }

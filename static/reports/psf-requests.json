@@ -4,9 +4,9 @@
   "url": "https://github.com/psf/requests",
   "slug": "psf-requests",
   "host": "github.com",
-  "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
-  "committed_at": "2026-12-03T15:56:05-07:00",
-  "evaluated_at": "2026-12-07T15:23:17+00:00",
+  "commit": "411597aec6a58dd07c89e27edfd3c092fc5a9cb8",
+  "committed_at": "2026-12-26T14:35:46-07:00",
+  "evaluated_at": "2026-12-28T13:08:54+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 127,
    "source_files": 20,
-   "source_tokens": 54059,
+   "source_tokens": 54145,
    "languages": {
-    "python": 54059
+    "python": 54145
    },
    "git": true
   },
@@ -632,16 +632,16 @@
     ],
     "metrics": {
      "source_files": 20,
-     "source_tokens": 54059,
+     "source_tokens": 54145,
      "test_files": 15,
-     "test_tokens": 43424,
+     "test_tokens": 43457,
      "test_ratio": 0.8,
      "modules": 2,
      "modules_within_budget": 0.5,
      "oversized_files": [],
      "largest_module": {
       "path": "src/requests",
-      "tokens": 54015
+      "tokens": 54101
      },
      "typed_ratio": 0.99,
      "python_functions": 268,
@@ -652,7 +652,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "python": 54059
+      "python": 54145
      }
     },
     "gaps": [
@@ -778,11 +778,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 4.73,
+   "ksloc": 4.74,
    "classic": {
-    "person_months": 12.27,
+    "person_months": 12.29,
     "schedule_months": 6.5,
-    "cost": 138117
+    "cost": 138362
    },
    "capture": {
     "tests": 1.0,
@@ -793,19 +793,19 @@
    "agent_factor": 0.1,
    "reproduce_pm": 1.23,
    "history": {
-    "commits": 4885,
-    "fix_commits": 669,
+    "commits": 4887,
+    "fix_commits": 671,
     "authors": 794,
-    "age_months": 189.6,
+    "age_months": 190.4,
     "months_since_last": 0.1
    },
-   "knowledge_pm": 37.81,
+   "knowledge_pm": 37.86,
    "rediscover_pm": 0.0,
    "replacement_pm": 1.23,
    "leverage": 1.0,
    "obsolescence": 0.95,
    "value_pm": 1.17,
-   "value_cost": 13121,
+   "value_cost": 13144,
    "knowledge_at_risk": 0.0,
    "assumptions": {
     "salary": 56286,
@@ -819,26 +819,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 76.1591,
+   "make_buy_ratio": 76.252,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 503.98,
+   "break_even_price_per_year": 504.6,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 292449,
-     "input": 7311225,
-     "cached_input": 6214541
+     "output": 292806,
+     "input": 7320150,
+     "cached_input": 6222127
     },
-    "final_tokens": 97483,
-    "model_cost": 11.48,
+    "final_tokens": 97602,
+    "model_cost": 11.49,
     "agent_hours": 3.25,
     "human_days": 1.95,
     "review_days": 1.95,
     "rediscover_days": 0.0,
     "calendar_days": 1.95,
-    "build_cost": 1056.59,
-    "yearly_cost": 158.49,
-    "total_cost": 1532.05
+    "build_cost": 1057.88,
+    "yearly_cost": 158.68,
+    "total_cost": 1533.92
    },
    "buy": {
     "via": {

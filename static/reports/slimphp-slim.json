@@ -4,9 +4,9 @@
   "url": "https://github.com/slimphp/Slim",
   "slug": "slimphp-slim",
   "host": "github.com",
-  "commit": "08606f7b0892a232ab199f302961799a5f637bb7",
-  "committed_at": "2026-12-19T10:29:27Z",
-  "evaluated_at": "2026-12-21T11:52:36+00:00",
+  "commit": "ac00f5b242be32668e39e11c72cf301b97bec331",
+  "committed_at": "2026-12-21T21:51:33Z",
+  "evaluated_at": "2026-12-28T13:11:25+00:00",
   "neosloc": "0.8.0"
  },
  "report": {
@@ -15,9 +15,9 @@
   "inventory": {
    "files": 144,
    "source_files": 72,
-   "source_tokens": 41576,
+   "source_tokens": 41971,
    "languages": {
-    "php": 41576
+    "php": 41971
    },
    "git": true
   },
@@ -234,10 +234,10 @@
     ],
     "metrics": {
      "source_files": 72,
-     "source_tokens": 41576,
+     "source_tokens": 41971,
      "test_files": 53,
-     "test_tokens": 99312,
-     "test_ratio": 2.39,
+     "test_tokens": 100095,
+     "test_ratio": 2.38,
      "modules": 11,
      "modules_within_budget": 1.0,
      "oversized_files": [],
@@ -254,7 +254,7 @@
      "import_cycles": 0,
      "largest_cycle": [],
      "languages": {
-      "php": 41576
+      "php": 41971
      }
     },
     "gaps": [
@@ -343,11 +343,11 @@
   },
   "not_implemented": [],
   "value": {
-   "ksloc": 3.19,
+   "ksloc": 3.22,
    "classic": {
-    "person_months": 8.1,
-    "schedule_months": 5.5,
-    "cost": 91212
+    "person_months": 8.18,
+    "schedule_months": 5.6,
+    "cost": 92114
    },
    "capture": {
     "tests": 1.0,
@@ -356,21 +356,21 @@
     "capture": 0.75
    },
    "agent_factor": 0.21,
-   "reproduce_pm": 1.72,
+   "reproduce_pm": 1.74,
    "history": {
-    "commits": 3357,
+    "commits": 3359,
     "fix_commits": 443,
     "authors": 305,
-    "age_months": 194.9,
-    "months_since_last": 0.1
+    "age_months": 195.0,
+    "months_since_last": 0.2
    },
-   "knowledge_pm": 25.65,
+   "knowledge_pm": 25.66,
    "rediscover_pm": 6.41,
-   "replacement_pm": 8.13,
+   "replacement_pm": 8.15,
    "leverage": 0.79,
    "obsolescence": 0.9,
-   "value_pm": 5.79,
-   "value_cost": 65233,
+   "value_pm": 5.81,
+   "value_cost": 65390,
    "knowledge_at_risk": 0.79,
    "assumptions": {
     "salary": 56286,
@@ -384,26 +384,26 @@
   },
   "make_or_buy": {
    "verdict": "buy",
-   "make_buy_ratio": 73.7666,
+   "make_buy_ratio": 73.7856,
    "horizon_years": 3.0,
-   "break_even_price_per_year": 35499.44,
+   "break_even_price_per_year": 35508.74,
    "make": {
     "model": "anthropic:claude-opus-5-5",
     "tokens": {
-     "output": 425782,
-     "input": 10644550,
-     "cached_input": 9047867
+     "output": 429345,
+     "input": 10733625,
+     "cached_input": 9123581
     },
-    "final_tokens": 141927,
-    "model_cost": 16.71,
-    "agent_hours": 4.73,
-    "human_days": 138.87,
-    "review_days": 4.26,
+    "final_tokens": 143115,
+    "model_cost": 16.85,
+    "agent_hours": 4.77,
+    "human_days": 138.9,
+    "review_days": 4.29,
     "rediscover_days": 134.61,
-    "calendar_days": 138.87,
-    "build_cost": 74456.48,
-    "yearly_cost": 11168.47,
-    "total_cost": 107961.89
+    "calendar_days": 138.9,
+    "build_cost": 74475.72,
+    "yearly_cost": 11171.36,
+    "total_cost": 107989.79
    },
    "buy": {
     "via": {
